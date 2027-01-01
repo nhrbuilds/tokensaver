@@ -1,0 +1,77 @@
+# Local builds and release archives
+/tokensaver
+/tokensaver.exe
+/tokensaver-linux-*
+/tokensaver-darwin-*
+/tokensaver-windows-*
+/tokensaver-mac
+/bin/
+/build/
+/dist/
+*.test
+*.test.exe
+
+# Test output, profiles and benchmark runs
+/coverage/
+coverage.out
+coverage.html
+*.prof
+*.trace
+*.log
+!benchmarks/regressions/**/*.log
+/benchmarks/*.jsonl
+__pycache__/
+
+# Local Go workspace
+go.work
+go.work.sum
+
+# Project credentials and generated MCP profiles
+.env
+.env.*
+!.env.example
+.tokensaver/
+.mcp.json
+.codex/
+.zcode/
+.claude/
+.opencode/
+.kiro/settings/mcp.json
+.kiro/settings/mcp.json.bak*
+.kiro/steering/tokensaver.md.bak*
+
+# Local agent planning, specs and credential directories
+/semantic-review/
+/docs/superpowers/
+/docs/github.md
+/docs/roadmap.md
+/docs/release-review.md
+/docs/definition-of-done.md
+/docs/release-readiness.md
+/handovers/
+/handoff*/
+/plans/
+/drafts/
+/.ruff_cache/
+.kiro/
+.aws/
+.agents/
+opencode.json
+opencode.jsonc
+claude_desktop_config.json
+/agents.json
+/*-agents.json
+/*-codex.toml
+/*-zcode.json
+/mcp-configs/
+
+# Editor and desktop metadata
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Verified browser assets prepared for desktop builds
+/desktop/ui/driver/
+/desktop/ui/chart/

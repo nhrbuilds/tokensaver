@@ -1,0 +1,502 @@
+{
+  "encoding": "o200k_base",
+  "totals": {
+    "standard": 225485,
+    "direct": 33377,
+    "focus": 23915,
+    "vs_standard": {
+      "reduction": 89.39,
+      "median": 89.17,
+      "saved_90": 3,
+      "smaller": 24
+    },
+    "vs_direct": {
+      "reduction": 28.35,
+      "median": 28.11,
+      "saved_90": 0,
+      "smaller": 24
+    }
+  },
+  "rows": [
+    {
+      "task": 0,
+      "family": "test-fix",
+      "standard": {
+        "tools": 12,
+        "first": 4582,
+        "second": 4831
+      },
+      "evidence_digest": "b6d94f266621900790c2d48da37d6b53198d25d9a98b3b9a3e6221b5753ef38a",
+      "direct": {
+        "tools": 1,
+        "first": 594,
+        "second": 820
+      },
+      "focus": {
+        "tools": 1,
+        "first": 397,
+        "second": 623
+      }
+    },
+    {
+      "task": 1,
+      "family": "test-fix",
+      "standard": {
+        "tools": 12,
+        "first": 4588,
+        "second": 4838
+      },
+      "evidence_digest": "eb296a8ffd1cfc715ea7c4544dcfb59431903c9e557b94bc84070b0542b335df",
+      "direct": {
+        "tools": 1,
+        "first": 594,
+        "second": 821
+      },
+      "focus": {
+        "tools": 1,
+        "first": 400,
+        "second": 627
+      }
+    },
+    {
+      "task": 2,
+      "family": "test-fix",
+      "standard": {
+        "tools": 12,
+        "first": 4588,
+        "second": 4839
+      },
+      "evidence_digest": "df52662d4a1a8a861045120debf682dd1511eaaf6bf0ba6f23514e39ec7c203f",
+      "direct": {
+        "tools": 1,
+        "first": 591,
+        "second": 819
+      },
+      "focus": {
+        "tools": 1,
+        "first": 400,
+        "second": 628
+      }
+    },
+    {
+      "task": 3,
+      "family": "test-fix",
+      "standard": {
+        "tools": 12,
+        "first": 4585,
+        "second": 4836
+      },
+      "evidence_digest": "322b793ce558b7d147c62851a66c2ee42333c0151c6cefe8f7bb2a7271ca15a9",
+      "direct": {
+        "tools": 1,
+        "first": 591,
+        "second": 819
+      },
+      "focus": {
+        "tools": 1,
+        "first": 394,
+        "second": 622
+      }
+    },
+    {
+      "task": 4,
+      "family": "build",
+      "standard": {
+        "tools": 12,
+        "first": 4583,
+        "second": 4839
+      },
+      "evidence_digest": "b0466ec35596deeeeeeb6ddde8862e2fabc034a0080da3ac61a1334c35de473b",
+      "direct": {
+        "tools": 1,
+        "first": 598,
+        "second": 831
+      },
+      "focus": {
+        "tools": 1,
+        "first": 395,
+        "second": 628
+      }
+    },
+    {
+      "task": 5,
+      "family": "build",
+      "standard": {
+        "tools": 12,
+        "first": 4586,
+        "second": 4842
+      },
+      "evidence_digest": "6f9710c148b4d643b1d9fa7690116a6fd32d5e514f9c385f95efadd0785fad06",
+      "direct": {
+        "tools": 1,
+        "first": 595,
+        "second": 828
+      },
+      "focus": {
+        "tools": 1,
+        "first": 395,
+        "second": 628
+      }
+    },
+    {
+      "task": 6,
+      "family": "build",
+      "standard": {
+        "tools": 12,
+        "first": 4589,
+        "second": 4843
+      },
+      "evidence_digest": "8058979eab62f93a3bc4ddfd04f990a8a1a921de67ec6d1bf7c014cc83186297",
+      "direct": {
+        "tools": 1,
+        "first": 595,
+        "second": 826
+      },
+      "focus": {
+        "tools": 1,
+        "first": 395,
+        "second": 626
+      }
+    },
+    {
+      "task": 7,
+      "family": "build",
+      "standard": {
+        "tools": 12,
+        "first": 4589,
+        "second": 4845
+      },
+      "evidence_digest": "582a41715e71f5981076759a2fe1791a9ed60a32221dde72c668043b9938a06e",
+      "direct": {
+        "tools": 1,
+        "first": 595,
+        "second": 828
+      },
+      "focus": {
+        "tools": 1,
+        "first": 398,
+        "second": 631
+      }
+    },
+    {
+      "task": 8,
+      "family": "logs",
+      "standard": {
+        "tools": 12,
+        "first": 4582,
+        "second": 4831
+      },
+      "evidence_digest": "bf0333a1e3956a81f90686b6c89193cf87ab81bdaf92f224b195757beeec1580",
+      "direct": {
+        "tools": 1,
+        "first": 600,
+        "second": 826
+      },
+      "focus": {
+        "tools": 1,
+        "first": 397,
+        "second": 623
+      }
+    },
+    {
+      "task": 9,
+      "family": "logs",
+      "standard": {
+        "tools": 12,
+        "first": 4585,
+        "second": 4834
+      },
+      "evidence_digest": "86e8fc7bad4ed3da8be4ad72a2b792a4aa44765c8eea476ac06bb8d0a249ec13",
+      "direct": {
+        "tools": 1,
+        "first": 594,
+        "second": 820
+      },
+      "focus": {
+        "tools": 1,
+        "first": 397,
+        "second": 623
+      }
+    },
+    {
+      "task": 10,
+      "family": "diff",
+      "standard": {
+        "tools": 12,
+        "first": 4584,
+        "second": 4863
+      },
+      "evidence_digest": "bcae123cfb8242d1064fe6e62933a11bf0e977fd93d509476d5d2b67d312bdaa",
+      "direct": {
+        "tools": 1,
+        "first": 596,
+        "second": 852
+      },
+      "focus": {
+        "tools": 1,
+        "first": 405,
+        "second": 661
+      }
+    },
+    {
+      "task": 11,
+      "family": "diff",
+      "standard": {
+        "tools": 12,
+        "first": 4587,
+        "second": 4866
+      },
+      "evidence_digest": "4ef86e6cbcbec857be7751aecbb85f028ddcb7d50aa73affa25685c8ead64a67",
+      "direct": {
+        "tools": 1,
+        "first": 599,
+        "second": 855
+      },
+      "focus": {
+        "tools": 1,
+        "first": 399,
+        "second": 655
+      }
+    },
+    {
+      "task": 12,
+      "family": "navigation",
+      "standard": {
+        "tools": 12,
+        "first": 4589,
+        "second": 4773
+      },
+      "evidence_digest": "d17b3894995e102cc6df9549049029ca27f7c621a1d3544115d082f9bc3e482c",
+      "direct": {
+        "tools": 1,
+        "first": 592,
+        "second": 753
+      },
+      "focus": {
+        "tools": 1,
+        "first": 398,
+        "second": 559
+      }
+    },
+    {
+      "task": 13,
+      "family": "navigation",
+      "standard": {
+        "tools": 12,
+        "first": 4586,
+        "second": 4770
+      },
+      "evidence_digest": "01d075b2df861e12e06870d7f311f21c1300e613f038285e7b15ecf242eb55cd",
+      "direct": {
+        "tools": 1,
+        "first": 592,
+        "second": 753
+      },
+      "focus": {
+        "tools": 1,
+        "first": 395,
+        "second": 556
+      }
+    },
+    {
+      "task": 14,
+      "family": "refactor",
+      "standard": {
+        "tools": 12,
+        "first": 4591,
+        "second": 4831
+      },
+      "evidence_digest": "0553748e1c82f79dacbbfe620da4c126d3f7254e5a174c821126f899b66dd670",
+      "direct": {
+        "tools": 1,
+        "first": 603,
+        "second": 820
+      },
+      "focus": {
+        "tools": 1,
+        "first": 403,
+        "second": 620
+      }
+    },
+    {
+      "task": 15,
+      "family": "refactor",
+      "standard": {
+        "tools": 12,
+        "first": 4591,
+        "second": 4831
+      },
+      "evidence_digest": "1f30634a8bdf38dcb1a7db19bd78b1a26d45f0c2142f6a51c0faec4a53b49d71",
+      "direct": {
+        "tools": 1,
+        "first": 597,
+        "second": 814
+      },
+      "focus": {
+        "tools": 1,
+        "first": 400,
+        "second": 617
+      }
+    },
+    {
+      "task": 16,
+      "family": "configuration",
+      "standard": {
+        "tools": 12,
+        "first": 4581,
+        "second": 4738
+      },
+      "evidence_digest": "b5a145dcbf81d4148707b6cd230bad1b29c40c2d5a9579260f702183b9acba6c",
+      "direct": {
+        "tools": 1,
+        "first": 590,
+        "second": 724
+      },
+      "focus": {
+        "tools": 1,
+        "first": 399,
+        "second": 533
+      }
+    },
+    {
+      "task": 17,
+      "family": "configuration",
+      "standard": {
+        "tools": 12,
+        "first": 4584,
+        "second": 4741
+      },
+      "evidence_digest": "7bd183cd1ce468c78b75d7ff7d3a73b25874a56bb14dfbc70777122b8bf55c4e",
+      "direct": {
+        "tools": 1,
+        "first": 593,
+        "second": 727
+      },
+      "focus": {
+        "tools": 1,
+        "first": 396,
+        "second": 530
+      }
+    },
+    {
+      "task": 18,
+      "family": "docs",
+      "standard": {
+        "tools": 12,
+        "first": 4590,
+        "second": 4848
+      },
+      "evidence_digest": "6585db4897ab96cb0a29e0f62189db2091003e90455a72bcee854fe8c60700ab",
+      "direct": {
+        "tools": 1,
+        "first": 596,
+        "second": 831
+      },
+      "focus": {
+        "tools": 1,
+        "first": 399,
+        "second": 634
+      }
+    },
+    {
+      "task": 19,
+      "family": "docs",
+      "standard": {
+        "tools": 12,
+        "first": 4590,
+        "second": 4848
+      },
+      "evidence_digest": "9bfd92a2f51d1d39ebccd1d0d5b41be5031174bd9fd2c6177286589d2ef69750",
+      "direct": {
+        "tools": 1,
+        "first": 596,
+        "second": 831
+      },
+      "focus": {
+        "tools": 1,
+        "first": 402,
+        "second": 637
+      }
+    },
+    {
+      "task": 20,
+      "family": "implementation",
+      "standard": {
+        "tools": 12,
+        "first": 4579,
+        "second": 4755
+      },
+      "evidence_digest": "a97899f770a737fcc40acba82d827ba258abcc911184067b882ad7b5cc4779ea",
+      "direct": {
+        "tools": 1,
+        "first": 594,
+        "second": 747
+      },
+      "focus": {
+        "tools": 1,
+        "first": 391,
+        "second": 544
+      }
+    },
+    {
+      "task": 21,
+      "family": "implementation",
+      "standard": {
+        "tools": 12,
+        "first": 4579,
+        "second": 4755
+      },
+      "evidence_digest": "28ffe11e756a0ba7eb9731abed22cd4e6baf0acc8ea0fc298181afd257266d56",
+      "direct": {
+        "tools": 1,
+        "first": 594,
+        "second": 747
+      },
+      "focus": {
+        "tools": 1,
+        "first": 394,
+        "second": 547
+      }
+    },
+    {
+      "task": 22,
+      "family": "small-file",
+      "standard": {
+        "tools": 12,
+        "first": 4580,
+        "second": 4720
+      },
+      "evidence_digest": "fbfc855323b97df49e8555f527ebca1aabf9cd7a0834913728c394e02d2fd3e3",
+      "direct": {
+        "tools": 1,
+        "first": 595,
+        "second": 712
+      },
+      "focus": {
+        "tools": 1,
+        "first": 392,
+        "second": 509
+      }
+    },
+    {
+      "task": 23,
+      "family": "small-file",
+      "standard": {
+        "tools": 12,
+        "first": 4580,
+        "second": 4720
+      },
+      "evidence_digest": "3c20f5a47155373b234b75417a63dd9c4e8d0124a758c6b2c78f23b9e7f1eb27",
+      "direct": {
+        "tools": 1,
+        "first": 586,
+        "second": 703
+      },
+      "focus": {
+        "tools": 1,
+        "first": 398,
+        "second": 515
+      }
+    }
+  ]
+}

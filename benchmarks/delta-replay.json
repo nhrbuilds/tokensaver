@@ -1,0 +1,233 @@
+{
+  "encoding": "o200k_base",
+  "files": 30,
+  "python": "3.14",
+  "scenarios": {
+    "cold": {
+      "delta_args_plus_responses": 33563,
+      "delta_args_tokens": 839,
+      "delta_requests": 30,
+      "delta_response_tokens": 32724,
+      "files_per_request": 1,
+      "lines_per_file": 100,
+      "raw_args_plus_responses": 32453,
+      "raw_args_tokens": 719,
+      "raw_requests": 30,
+      "raw_response_tokens": 31734,
+      "reads_saving_at_least_90_percent": 0,
+      "requests_per_group": 1,
+      "responses": {
+        "full": 30
+      },
+      "savings_percent": -3.42
+    },
+    "one_edit_five": {
+      "delta_args_plus_responses": 46548,
+      "delta_args_tokens": 7758,
+      "delta_requests": 150,
+      "delta_response_tokens": 38790,
+      "files_per_request": 1,
+      "lines_per_file": 100,
+      "raw_args_plus_responses": 162948,
+      "raw_args_tokens": 3595,
+      "raw_requests": 150,
+      "raw_response_tokens": 159353,
+      "reads_saving_at_least_90_percent": 64,
+      "requests_per_group": 5,
+      "responses": {
+        "edits": 120,
+        "full": 30
+      },
+      "savings_percent": 71.43
+    },
+    "one_edit_ten": {
+      "delta_args_plus_responses": 62758,
+      "delta_args_tokens": 16377,
+      "delta_requests": 300,
+      "delta_response_tokens": 46381,
+      "files_per_request": 1,
+      "lines_per_file": 100,
+      "raw_args_plus_responses": 327390,
+      "raw_args_tokens": 7190,
+      "raw_requests": 300,
+      "raw_response_tokens": 320200,
+      "reads_saving_at_least_90_percent": 144,
+      "requests_per_group": 10,
+      "responses": {
+        "edits": 270,
+        "full": 30
+      },
+      "savings_percent": 80.83
+    },
+    "one_edit_twenty": {
+      "delta_args_plus_responses": 95370,
+      "delta_args_tokens": 33731,
+      "delta_requests": 600,
+      "delta_response_tokens": 61639,
+      "files_per_request": 1,
+      "lines_per_file": 100,
+      "raw_args_plus_responses": 658590,
+      "raw_args_tokens": 14380,
+      "raw_requests": 600,
+      "raw_response_tokens": 644210,
+      "reads_saving_at_least_90_percent": 302,
+      "requests_per_group": 20,
+      "responses": {
+        "edits": 570,
+        "full": 30
+      },
+      "savings_percent": 85.52
+    },
+    "one_edit_twice": {
+      "delta_args_plus_responses": 36810,
+      "delta_args_tokens": 2578,
+      "delta_requests": 60,
+      "delta_response_tokens": 34232,
+      "files_per_request": 1,
+      "lines_per_file": 100,
+      "raw_args_plus_responses": 64967,
+      "raw_args_tokens": 1438,
+      "raw_requests": 60,
+      "raw_response_tokens": 63529,
+      "reads_saving_at_least_90_percent": 16,
+      "requests_per_group": 2,
+      "responses": {
+        "edits": 30,
+        "full": 30
+      },
+      "savings_percent": 43.34
+    },
+    "rewrite_all_five": {
+      "delta_args_plus_responses": 188809,
+      "delta_args_tokens": 7945,
+      "delta_requests": 150,
+      "delta_response_tokens": 180864,
+      "files_per_request": 1,
+      "lines_per_file": 100,
+      "raw_args_plus_responses": 179329,
+      "raw_args_tokens": 3595,
+      "raw_requests": 150,
+      "raw_response_tokens": 175734,
+      "reads_saving_at_least_90_percent": 0,
+      "requests_per_group": 5,
+      "responses": {
+        "full": 150
+      },
+      "savings_percent": -5.29
+    },
+    "rewrite_half_five": {
+      "delta_args_plus_responses": 147561,
+      "delta_args_tokens": 7871,
+      "delta_requests": 150,
+      "delta_response_tokens": 139690,
+      "files_per_request": 1,
+      "lines_per_file": 100,
+      "raw_args_plus_responses": 176227,
+      "raw_args_tokens": 3595,
+      "raw_requests": 150,
+      "raw_response_tokens": 172632,
+      "reads_saving_at_least_90_percent": 0,
+      "requests_per_group": 5,
+      "responses": {
+        "edits": 120,
+        "full": 30
+      },
+      "savings_percent": 16.27
+    },
+    "slide_two_and_edit_ten": {
+      "delta_args_plus_responses": 71751,
+      "delta_args_tokens": 16430,
+      "delta_requests": 300,
+      "delta_response_tokens": 55321,
+      "files_per_request": 1,
+      "lines_per_file": 100,
+      "raw_args_plus_responses": 328317,
+      "raw_args_tokens": 7190,
+      "raw_requests": 300,
+      "raw_response_tokens": 321127,
+      "reads_saving_at_least_90_percent": 9,
+      "requests_per_group": 10,
+      "responses": {
+        "edits": 270,
+        "full": 30
+      },
+      "savings_percent": 78.15
+    },
+    "slide_two_ten": {
+      "delta_args_plus_responses": 67465,
+      "delta_args_tokens": 16456,
+      "delta_requests": 300,
+      "delta_response_tokens": 51009,
+      "files_per_request": 1,
+      "lines_per_file": 100,
+      "raw_args_plus_responses": 325658,
+      "raw_args_tokens": 7190,
+      "raw_requests": 300,
+      "raw_response_tokens": 318468,
+      "reads_saving_at_least_90_percent": 28,
+      "requests_per_group": 10,
+      "responses": {
+        "edits": 270,
+        "full": 30
+      },
+      "savings_percent": 79.28
+    },
+    "three_files_one_edit_10": {
+      "delta_args_plus_responses": 30372,
+      "delta_args_tokens": 9673,
+      "delta_requests": 100,
+      "delta_response_tokens": 20699,
+      "files_per_request": 3,
+      "lines_per_file": 50,
+      "raw_args_plus_responses": 165522,
+      "raw_args_tokens": 6590,
+      "raw_requests": 100,
+      "raw_response_tokens": 158932,
+      "reads_saving_at_least_90_percent": 73,
+      "requests_per_group": 10,
+      "responses": {
+        "edits": 90,
+        "full": 10
+      },
+      "savings_percent": 81.65
+    },
+    "three_files_one_edit_2": {
+      "delta_args_plus_responses": 18334,
+      "delta_args_tokens": 1699,
+      "delta_requests": 20,
+      "delta_response_tokens": 16635,
+      "files_per_request": 3,
+      "lines_per_file": 50,
+      "raw_args_plus_responses": 32924,
+      "raw_args_tokens": 1318,
+      "raw_requests": 20,
+      "raw_response_tokens": 31606,
+      "reads_saving_at_least_90_percent": 8,
+      "requests_per_group": 2,
+      "responses": {
+        "edits": 10,
+        "full": 10
+      },
+      "savings_percent": 44.31
+    },
+    "three_files_one_edit_5": {
+      "delta_args_plus_responses": 22853,
+      "delta_args_tokens": 4689,
+      "delta_requests": 50,
+      "delta_response_tokens": 18164,
+      "files_per_request": 3,
+      "lines_per_file": 50,
+      "raw_args_plus_responses": 82496,
+      "raw_args_tokens": 3295,
+      "raw_requests": 50,
+      "raw_response_tokens": 79201,
+      "reads_saving_at_least_90_percent": 32,
+      "requests_per_group": 5,
+      "responses": {
+        "edits": 40,
+        "full": 10
+      },
+      "savings_percent": 72.3
+    }
+  }
+}

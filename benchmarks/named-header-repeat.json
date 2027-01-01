@@ -1,0 +1,22 @@
+{
+  "case": "patterns",
+  "agent": "codex",
+  "model": "gpt-6-luna",
+  "enabled": true,
+  "fixture": "16bafc1a19ba3f2e1887df3d513a597936a946b64d143d64eed08164c73bd7b8",
+  "prompt_bytes": 6369,
+  "effort": "medium",
+  "tools": [
+    "command_execution"
+  ],
+  "repeats": 0,
+  "failed_tools": 0,
+  "input": 47194,
+  "cache_read": 34379,
+  "cache_write": null,
+  "output": 54,
+  "reasoning": 0,
+  "total": 47248,
+  "usd": null,
+  "passed": true
+}

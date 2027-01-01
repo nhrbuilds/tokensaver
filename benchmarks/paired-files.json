@@ -1,0 +1,137 @@
+{
+  "before": {
+    "revision": "315643960648397cba7511483e8df44add98eeef",
+    "python": "3.14.10",
+    "go": {
+      "corpus": "d14e497e4b7d495d6a4a09b108911886ca1c88affea45f8da994d91a9a1f503f",
+      "questions": 200,
+      "complete": 29,
+      "failures": {
+        "budget": 171
+      },
+      "original": 963375,
+      "returned": 970128,
+      "saved_percent": -0.7,
+      "median_percent": -0.52,
+      "smaller": 1,
+      "saved_90": 0,
+      "mcp": {
+        "complete": 7,
+        "failures": {
+          "budget": 193
+        },
+        "original": 963375,
+        "returned": 968529,
+        "saved_percent": -0.53,
+        "median_percent": -1.37,
+        "smaller": 1,
+        "saved_90": 0
+      }
+    },
+    "python_stdlib": {
+      "corpus": "deea94d5d53ee44e098069ef7e1cf334d49f35a6356d09eb7944f7e04eb3228c",
+      "questions": 200,
+      "complete": 2,
+      "failures": {
+        "budget": 198
+      },
+      "original": 6115802,
+      "returned": 6113788,
+      "saved_percent": 0.03,
+      "median_percent": -0.09,
+      "smaller": 1,
+      "saved_90": 0,
+      "mcp": {
+        "complete": 0,
+        "failures": {
+          "budget": 200
+        },
+        "original": 6115802,
+        "returned": 6126355,
+        "saved_percent": -0.17,
+        "median_percent": -0.22,
+        "smaller": 0,
+        "saved_90": 0
+      }
+    }
+  },
+  "after": {
+    "revision": "315643960648397cba7511483e8df44add98eeef",
+    "python": "3.14.10",
+    "go": {
+      "corpus": "d14e497e4b7d495d6a4a09b108911886ca1c88affea45f8da994d91a9a1f503f",
+      "questions": 200,
+      "complete": 200,
+      "failures": {},
+      "original": 963375,
+      "returned": 122172,
+      "saved_percent": 87.32,
+      "median_percent": 87.51,
+      "smaller": 200,
+      "saved_90": 69,
+      "with_page_retries": {
+        "complete": 200,
+        "failures": {},
+        "extra_calls": 2,
+        "original": 963375,
+        "returned": 123550,
+        "saved_percent": 87.18,
+        "median_percent": 87.37,
+        "smaller": 200,
+        "saved_90": 65
+      },
+      "mcp": {
+        "complete": 199,
+        "failures": {
+          "budget": 1
+        },
+        "original": 963375,
+        "returned": 128535,
+        "saved_percent": 86.66,
+        "median_percent": 87.37,
+        "smaller": 199,
+        "saved_90": 65
+      }
+    },
+    "python_stdlib": {
+      "corpus": "deea94d5d53ee44e098069ef7e1cf334d49f35a6356d09eb7944f7e04eb3228c",
+      "questions": 200,
+      "complete": 199,
+      "failures": {
+        "sensitive": 1
+      },
+      "original": 6115802,
+      "returned": 149067,
+      "saved_percent": 97.56,
+      "median_percent": 97.76,
+      "smaller": 199,
+      "saved_90": 189,
+      "with_page_retries": {
+        "complete": 199,
+        "failures": {
+          "sensitive": 1
+        },
+        "extra_calls": 25,
+        "original": 6115802,
+        "returned": 152360,
+        "saved_percent": 97.51,
+        "median_percent": 97.74,
+        "smaller": 199,
+        "saved_90": 189
+      },
+      "mcp": {
+        "complete": 187,
+        "failures": {
+          "budget": 12,
+          "sensitive": 1
+        },
+        "original": 6115802,
+        "returned": 532455,
+        "saved_percent": 91.29,
+        "median_percent": 97.74,
+        "smaller": 187,
+        "saved_90": 181
+      }
+    }
+  }
+}

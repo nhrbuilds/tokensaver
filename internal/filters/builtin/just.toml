@@ -1,0 +1,10 @@
+[filters.just]
+description = "Clean terminal colors while retaining the complete recipe transcript"
+match_command = '\Ajust(?:[[:blank:]]|\z)'
+exclude_command = '[[:blank:]]--(?:dump|evaluate|list|show|summary|choose)(?:[=[:blank:]]|\z)'
+strip_ansi = true
+
+[[tests.just]]
+name = "recipe exit report"
+input = "\u001b[1mrecipe: index-docs\u001b[0m\nmissing source at line 8"
+expected = "recipe: index-docs\nmissing source at line 8"

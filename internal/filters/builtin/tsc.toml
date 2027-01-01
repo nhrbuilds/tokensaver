@@ -1,0 +1,25 @@
+[filters.tsc]
+description = "Drop blank lines from tsc output; keep every other line"
+match_command = "^tsc(\\s|$|[;|&()<>])"
+# --showConfig prints JSON, not diagnostics.
+exclude_command = "--showConfig"
+strip_ansi = true
+# This filter sees what the analyzer could not parse, such as a crash or a
+# multi-line diagnostic, so it must not select lines.
+strip_lines_matching = ["\\A[ \\t\\r\\f]*\\z"]
+on_empty = "(no diagnostics)"
+
+[[tests.tsc]]
+name = "keeps diagnostics and code frames"
+input = """src/app.ts(12,7): error TS2322: Type 'string' is not assignable to type 'number'.
+
+  10 | const n: number = 1;
+  11 | const s: string = "x";
+> 12 | const bad: number = s;
+     |                     ^
+  13 |
+
+src/util.ts(3,1): error TS2304: Cannot find name 'foo'.
+
+Found 2 errors in 2 files."""
+expected = "src/app.ts(12,7): error TS2322: Type 'string' is not assignable to type 'number'.\n  10 | const n: number = 1;\n  11 | const s: string = \"x\";\n> 12 | const bad: number = s;\n     |                     ^\n  13 |\nsrc/util.ts(3,1): error TS2304: Cannot find name 'foo'.\nFound 2 errors in 2 files."

@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>TokenSaver</title>
+    <link rel="stylesheet" href="driver/driver.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="workspace.css" />
+    <link rel="stylesheet" href="charts.css" />
+    <link rel="stylesheet" href="panels.css" />
+    <link rel="stylesheet" href="agents.css" />
+    <link rel="stylesheet" href="tour.css" />
+    <script defer src="driver/driver.js.iife.js"></script>
+    <script defer src="chart/chart.umd.js"></script>
+    <link rel="stylesheet" href="controls.css" />
+    <script defer src="controls.js"></script>
+    <script defer src="app.js"></script>
+    <script defer src="agents.js"></script>
+    <script defer src="workspace.js"></script>
+    <script defer src="charts.js"></script>
+    <script defer src="tour.js"></script>
+  </head>
+  <body>
+    <aside>
+      <img class="brand light" src="logo.svg" alt="tokensaver" />
+      <img class="brand dark" src="logo-dark.svg" alt="tokensaver" />
+      <nav aria-label="Workspace">
+        <button data-view="overview"><i data-icon="grid"></i>Overview</button>
+        <button data-view="agents"><i data-icon="plug"></i>Agents</button>
+        <button data-view="activity"><i data-icon="pulse"></i>Activity</button>
+        <button data-view="brief"><i data-icon="tools"></i>Tools</button>
+      </nav>
+      <div class="foot">
+        <nav aria-label="Preferences">
+          <button id="tour"><i data-icon="help"></i>Take a tour</button>
+          <button data-view="tray"><i data-icon="settings"></i>Settings</button>
+          <button id="health"><span class="dot"></span><span id="health-text">Checking…</span></button>
+        </nav>
+        <div class="themes" role="group" aria-label="Appearance">
+          <button data-theme="system" aria-label="System theme" title="Follow system">
+            <i data-icon="monitor"></i>
+          </button>
+          <button data-theme="light" aria-label="Light theme" title="Light">
+            <i data-icon="sun"></i>
+          </button>
+          <button data-theme="dark" aria-label="Dark theme" title="Dark">
+            <i data-icon="moon"></i>
+          </button>
+        </div>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <h1 id="page-name">Overview</h1>
+        <nav class="panel-tabs" aria-label="Tools" data-group="brief" hidden>
+          <button data-panel="brief">Prepare prompt</button>
+          <button data-panel="read">Find lines</button>
+        </nav>
+        <nav class="panel-tabs" aria-label="Settings" data-group="tray" hidden>
+          <button data-panel="doctor">Diagnostics</button>
+          <button data-panel="tray">Shared server</button>
+          <button data-panel="usage">Usage</button>
+        </nav>
+      </header>
+      <div id="error" role="alert" hidden><span></span><button aria-label="Dismiss error">×</button></div>
+      <div class="scroll">
+        <section id="dashboard" hidden>
+          <div class="bar">
+            <label class="agent-scope">
+              <button type="button" id="agent-filter" data-dropdown aria-label="Filter activity by agent">
+                <span data-value="">All agents</span>
+              </button>
+            </label>
+            <button type="button" id="source-filter" data-dropdown aria-label="Filter by integration">
+              <span data-value="">All methods</span>
+              <span data-value="MCP">MCP</span>
+              <span data-value="Hook">Hook</span>
+              <span data-value="CLI">CLI</span>
+              <span data-value="Proxy">Proxy</span>
+              <span data-value="Unknown">Unknown</span>
+            </button>
+            <div class="period" role="group" aria-label="Reporting period">
+              <button data-range="24h">Today</button><button data-range="7d">7 days</button
+              ><button data-range="30d">30 days</button><button data-range="all">All time</button>
+            </div>
+            <button id="reload" title="Refresh activity" aria-label="Refresh activity">
+              <i data-icon="refresh"></i>
+            </button>
+          </div>
+          <p id="warnings" role="status" hidden></p>
+          <div id="metrics" class="sheet" hidden></div>
+          <div id="summary">
+            <div id="onboarding" class="sheet" hidden>
+              <div>
+                <h2>Connect your first agent</h2>
+                <p>Choose an agent, review its settings, then reopen it to try a TokenSaver tool.</p>
+                <div class="intro-actions">
+                  <button id="setup" data-go="agents" class="primary">Connect an agent</button>
+                  <button id="intro-tour">Take a tour</button>
+                </div>
+              </div>
+              <svg
+                class="drawing"
+                aria-hidden="true"
+                viewBox="0 0 440 174"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <g stroke="currentColor" stroke-width="1.5">
+                  <path
+                    class="faint"
+                    d="M15 141h411M80 30h70m122 0h100M60 15v142m325-142v142"
+                    stroke-dasharray="1 6"
+                  />
+                  <g transform="translate(28 21) rotate(-7 64 68)">
+                    <path class="back" d="M7 43V28a7 7 0 0 1 7-7h32l12 12h52a7 7 0 0 1 7 7v68H7Z" />
+                    <rect class="paper" x="21" y="8" width="76" height="91" rx="5" transform="rotate(-7 60 60)" />
+                    <rect class="paper" x="30" y="14" width="76" height="91" rx="5" transform="rotate(7 60 60)" />
+                    <path d="m45 26 32 4m-33 5 46 5" class="subtle" />
+                    <path class="front" d="M9 49h109q7 0 6 8l-8 52q-1 6-8 6H14q-6 0-7-6L1 57q-1-8 8-8Z" />
+                    <path d="m52 73-9 8 9 8m22-16 9 8-9 8m-9-19-6 22" stroke-width="2.5" />
+                  </g>
+                  <path
+                    class="subtle"
+                    d="M151 56c40 0 36 31 71 31s31-16 73-16M155 118c36 0 32-31 67-31s31 16 73 16M163 87h119"
+                    stroke-dasharray="3 6"
+                  />
+                  <g transform="rotate(5 350 86)">
+                    <rect class="terminal" x="299" y="39" width="111" height="94" rx="10" />
+                    <path d="M300 62h109" stroke="#777387" />
+                    <path stroke="#fff7e9" stroke-width="3.4" d="m316 82 8 7-8 7m17 0h15" />
+                    <path stroke="#ff896c" stroke-width="3.4" d="M315 113h41m10 0h13" />
+                    <path stroke="#fff7e9" d="M313 51h.2m8 0h.2m8 0h.2" stroke-width="3" />
+                  </g>
+                  <path
+                    fill="#ff6740"
+                    stroke="#ff6740"
+                    d="M221 46c6 32 10 36 36 41-26 5-30 9-36 41-6-32-10-36-36-41 26-5 30-9 36-41Z"
+                  />
+                  <path d="M248 36v16m-8-8h16m-72 73v12m-6-6h12m83-3v6m-3-3h6M161 32v7m-3.5-3.5h7" />
+                </g>
+              </svg>
+            </div>
+            <div id="first-call" class="sheet" hidden>
+              <div>
+                <h2>Check your setup</h2>
+                <p id="first-hint"></p>
+              </div>
+              <button id="overview-try" class="primary">How to use</button>
+            </div>
+            <div class="sheet" id="agent-overview">
+              <div class="bar">
+                <h2>Agents</h2>
+                <button class="text-action" data-go="agents">Manage →</button>
+              </div>
+              <div id="agent-summary"></div>
+            </div>
+          </div>
+          <div class="sheet" id="events">
+            <div class="bar">
+              <h2 id="event-title">Recent activity</h2>
+              <button class="text-action" id="more"></button>
+            </div>
+            <div id="event-list"></div>
+          </div>
+        </section>
+        <section id="agents" hidden>
+          <h2>Connect your coding agent via MCP</h2>
+          <p id="agent-help">
+            <span id="scope-help"></span>
+            <span class="local-note">Cloud workspaces can’t reach the MCP server on this computer. Use a local session, even with a cloud model.</span>
+          </p>
+          <div class="bar">
+            <div class="period" role="group" aria-label="Setup scope">
+              <button id="all-workspaces" aria-pressed="true">All workspaces</button>
+              <button id="one-project" aria-pressed="false">One project</button>
+            </div>
+            <input
+              type="search"
+              id="agent-search"
+              aria-label="Find an agent"
+              placeholder="Find an agent"
+              autocomplete="off"
+            />
+            <button id="rescan" class="secondary"><i data-icon="refresh"></i>Rescan</button>
+          </div>
+          <div id="select-folder" class="folder-field" data-folder-field hidden></div>
+          <p id="agent-steps">
+            <strong>Set up</strong> lets you review and save settings. <strong>Save profile</strong> creates a
+            file for apps that need an import. Choose <strong>How to use</strong> to test a configured agent.
+          </p>
+          <p id="agent-empty" role="status" hidden>No matching agents. Try another name.</p>
+          <div id="agent-list" class="sheet"></div>
+          <button id="manual-profile" class="link" data-go="connect" hidden>More profile options →</button>
+        </section>
+        <section id="connect" hidden>
+          <button class="link" data-go="agents">← Agents</button>
+          <h1>Project profile</h1>
+          <p>Let your agent start TokenSaver when it needs this project. No background server is required.</p>
+          <div class="folder-field" data-folder-field></div>
+          <div class="fields">
+            <label
+              >Agent<button type="button" id="agent" data-dropdown aria-label="Agent"></button></label>
+            <label
+              >Available tools<button type="button" id="tools" data-dropdown aria-label="Available tools">
+                <span data-value="inspect">Read and inspect</span>
+                <span data-value="batch">Read and batch only</span>
+              </button></label
+            >
+          </div>
+          <p class="hint" id="tool-note"></p>
+          <button id="setup-profile" class="primary">Review and save…</button>
+          <div class="snippet">
+            <div>
+              <strong id="format">Configuration</strong
+              ><button data-copy="profile"><i data-icon="copy"></i>Copy</button>
+            </div>
+            <pre id="profile"></pre>
+          </div>
+          <h2>Manual setup</h2>
+          <p id="destination"></p>
+          <p class="hint">Merge the entry with existing settings. Keep TokenSaver at this location.</p>
+          <button class="secondary" id="verify"><i data-icon="pulse"></i>Run diagnostics</button>
+        </section>
+        <section id="brief" hidden>
+          <h1 class="visually-hidden">Prepare a prompt</h1>
+          <p>
+            Mention a project file, line number or distinct code identifier. TokenSaver will gather context
+            for you to review locally.
+          </p>
+          <div class="folder-field" data-folder-field></div>
+          <form id="draft">
+            <label
+              >Your question<textarea
+                id="task"
+                placeholder="Which Go version does go.mod require?"
+                rows="3"
+                required
+                maxlength="12000"
+              ></textarea>
+            </label>
+            <button class="primary"><i data-icon="note"></i>Prepare prompt</button>
+          </form>
+          <p class="hint">
+            Check the draft for private data and missing context before pasting it into a chat. No model is
+            called.
+          </p>
+        </section>
+        <section id="read" hidden>
+          <h1 class="visually-hidden">Find lines</h1>
+          <p>
+            Search one project file for exact, case-sensitive text. Matching lines keep their original line
+            numbers.
+          </p>
+          <div class="folder-field" data-folder-field></div>
+          <form id="find">
+            <label for="file">Project file</label>
+            <div class="inline">
+              <input id="file" placeholder="src/main.go" required spellcheck="false" /><button
+                class="secondary"
+                type="button"
+                id="pick"
+              >
+                <i data-icon="folder"></i>Browse
+              </button>
+            </div>
+            <label
+              >Text to find<input
+                id="match"
+                required
+                placeholder="function name or error message"
+                spellcheck="false"
+            /></label>
+            <button class="primary"><i data-icon="search"></i>Find lines</button>
+          </form>
+        </section>
+        <section id="usage" hidden>
+          <h1 class="visually-hidden">Usage</h1>
+          <p>Compare recorded activity by tool, agent or method. Proxy requests appear only under All projects.</p>
+          <div class="fields">
+            <label id="scope-field"
+              >Scope<button type="button" id="scope" data-dropdown aria-label="Scope">
+                <span data-value="project">This project</span>
+                <span data-value="all">All projects</span>
+              </button></label
+            >
+            <label
+              >Period<button type="button" id="period" data-dropdown aria-label="Period">
+                <span data-value="day">Today</span>
+                <span data-value="week">This week</span>
+                <span data-value="month">This month</span>
+                <span data-value="all">All time</span>
+              </button></label
+            >
+            <label>Group by
+              <button type="button" id="group-by" data-dropdown aria-label="Group usage by">
+                <span data-value="tool">Tool</span>
+                <span data-value="agent">Agent</span>
+                <span data-value="source">Method</span>
+              </button>
+            </label>
+            <button class="secondary" id="refresh" aria-label="Refresh usage" title="Refresh usage">
+              <i data-icon="refresh"></i>
+            </button>
+          </div>
+          <p id="collection" hidden>
+            Collection is off for this process. Historical records are still available.
+          </p>
+          <p id="incomplete" role="status" hidden></p>
+          <div id="usage-data"></div>
+        </section>
+        <section id="tray" hidden>
+          <div class="tray-heading">
+            <h1 class="visually-hidden">Shared server</h1>
+            <p id="tray-status" role="status" data-state="checking">Checking…</p>
+            <button id="start" class="secondary" hidden>Start shared server</button>
+          </div>
+          <p id="tray-meta" class="hint">
+            Agents set up for All workspaces connect here. One project setups start their own direct connection.
+          </p>
+          <div id="tray-stats" class="sheet">
+            <div><small>Agents</small><strong id="tray-count">—</strong><span id="tray-count-note"></span></div>
+            <div><small>MCP sessions</small><strong id="tray-sessions">—</strong><span id="tray-sessions-note"></span></div>
+            <div><small>Proxy connections</small><strong id="tray-proxy">—</strong><span></span></div>
+            <div><small>Lifetime savings</small><strong id="tray-lifetime">—</strong><span>Estimated, all folders</span></div>
+          </div>
+          <h2>Connected now</h2>
+          <p id="tray-note" class="hint" hidden></p>
+          <div id="tray-agents" class="sheet"></div>
+          <p class="hint">Updates every 5 seconds. A closed agent disappears within about 15 seconds.</p>
+          <div class="section-bar">
+            <h2>Folder access</h2>
+            <button id="manage-access" class="text-action" aria-expanded="false" aria-controls="access-list" hidden>
+              Manage access
+            </button>
+          </div>
+          <p id="access-summary"></p>
+          <div id="access-list" class="sheet" hidden></div>
+          <p id="access-help" class="hint" hidden>
+            Revoking stops agents from reading that folder through the shared server and closes its open sessions.
+            Files, agent settings and activity stay unchanged. In a terminal, use
+            <code>tokensaver projects list</code> and <code>tokensaver projects remove FOLDER</code>.
+          </p>
+          <div class="section-bar">
+            <h2>Check the connection</h2>
+          </div>
+          <p>
+            Tests the shared server and a direct connection separately, using a temporary sample folder that is
+            removed afterwards.
+          </p>
+          <div class="actions">
+            <button class="secondary" id="probe"><i data-icon="pulse"></i>Test connection</button>
+          </div>
+          <div id="probe-results" class="sheet" role="status" hidden></div>
+          <p class="hint">Closing this window keeps the shared server running. Quit from the tray icon to stop it.</p>
+        </section>
+        <section id="doctor" hidden>
+          <h1 class="visually-hidden">Diagnostics</h1>
+          <p>
+            Check the CLI, local storage and agent settings, then run a real read through a temporary MCP
+            session.
+          </p>
+          <div class="actions">
+            <button class="primary" id="run"><i data-icon="pulse"></i>Run checks</button>
+          </div>
+          <p class="hint">
+            Uses a temporary sample project, so no folder is needed. Missing optional hooks won’t stop a
+            connection.
+          </p>
+          <h2>Command line</h2>
+          <span id="version">Checking CLI…</span>
+          <code id="location"></code>
+        </section>
+        <div class="snippet result" id="result" hidden>
+          <div>
+            <strong id="result-label"></strong
+            ><button data-copy="output"><i data-icon="copy"></i>Copy</button>
+          </div>
+          <pre id="output" tabindex="0"></pre>
+        </div>
+      </div>
+    </main>
+    <dialog id="path-dialog">
+      <form id="path-form">
+        <h2>Open a project</h2>
+        <label>Absolute folder path<input id="path" required spellcheck="false" /></label>
+        <div class="actions">
+          <button type="button" class="secondary cancel">Cancel</button
+          ><button class="primary">Open folder</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="enable-dialog" aria-labelledby="agent-title">
+      <h2 id="agent-title"></h2>
+      <p id="saved-agent" class="confirmation" role="status" hidden></p>
+      <div id="agent-setup">
+        <p id="permission"></p>
+        <h3 id="setup-method"></h3>
+        <p id="config-details"></p>
+        <code id="config-path"></code>
+        <button class="text-action" id="change-folder" hidden>Choose another folder…</button>
+        <details id="config-preview">
+          <summary>View configuration</summary>
+          <div class="snippet">
+            <div>
+              <strong id="snippet-kind"></strong>
+              <button data-copy="agent-snippet">
+                <i data-icon="copy"></i><span id="copy-label">Copy</span>
+              </button>
+            </div>
+            <pre id="agent-snippet" tabindex="0"></pre>
+          </div>
+        </details>
+        <p id="after-setup"></p>
+      </div>
+      <div id="agent-test" hidden>
+        <ol id="agent-restart"></ol>
+        <div class="snippet">
+          <div>
+            <strong id="ask-agent"></strong>
+            <button id="copy-prompt"><i data-icon="copy"></i><span>Copy prompt</span></button>
+          </div>
+          <p id="agent-prompt">
+            Use TokenSaver’s condense tool to read only the first line of README.md. Show me that line.
+          </p>
+        </div>
+        <p class="hint">No README.md? Use another file in your project.</p>
+        <h3>Check the result</h3>
+        <p>
+          Look for the tool call in the chat and compare the answer with the file. Activity shows recorded
+          calls.
+        </p>
+        <code id="existing-settings"></code>
+      </div>
+      <p id="setup-error" role="alert" hidden></p>
+      <div class="actions">
+        <button id="save-instead" hidden>Save a copy…</button>
+        <button class="secondary cancel" autofocus>Cancel</button>
+        <button class="primary" id="enable">Create file</button>
+        <button class="primary" id="try-agent" hidden>Try a prompt</button>
+        <button class="primary" id="agent-usage" hidden>View Activity</button>
+      </div>
+    </dialog>
+    <dialog id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-body">
+      <h2 id="confirm-title"></h2>
+      <div id="confirm-body"></div>
+      <div class="actions">
+        <button class="secondary cancel" id="confirm-cancel" autofocus>Cancel</button>
+        <button class="primary danger-action" id="confirm-ok"></button>
+      </div>
+    </dialog>
+    <div role="status" id="notice" hidden></div>
+  </body>
+</html>

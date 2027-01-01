@@ -1,0 +1,10 @@
+INFO completed preflight check 0 result=ready
+INFO completed preflight check 1 result=ready
+INFO upload=000 service=artifact-store region=west endpoint=push trace=423ae7da elapsed_ms=9 status=accepted
+INFO upload=010 service=artifact-store region=west endpoint=push trace=41863d43 elapsed_ms=31 status=accepted
+INFO upload=024 service=artifact-store region=west endpoint=push trace=17877ce8 elapsed_ms=168 status=accepted
+INFO upload=039 service=artifact-store region=west endpoint=push trace=18ef5127 elapsed_ms=24 status=retry reason=overload
+INFO upload=050 service=artifact-store region=west endpoint=push trace=43d202df elapsed_ms=119 status=accepted
+INFO upload=086 service=artifact-store region=west endpoint=push trace=f8ae0787 elapsed_ms=92 status=accepted
+INFO upload=091 service=artifact-store region=west endpoint=push trace=a7c1bb5f elapsed_ms=103 status=failed reason=checksum
+INFO upload=099 service=artifact-store region=west endpoint=push trace=8eb59bad elapsed_ms=156 status=accepted

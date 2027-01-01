@@ -1,0 +1,10 @@
+[filters.systemctl-status]
+description = "Remove display colors from service status and keep every journal line"
+match_command = '\Asystemctl(?:[[:blank:]]+--(?:user|system|no-pager))*[[:blank:]]+status(?:[[:blank:]]|\z)'
+strip_ansi = true
+exclude_command = '[[:blank:]](?:--output|-o|--follow|-f)'
+
+[[tests.systemctl-status]]
+name = "inactive worker"
+input = "\u001b[31m●\u001b[0m worker.service\n   Active: failed\n   Main PID: 795"
+expected = "● worker.service\n   Active: failed\n   Main PID: 795"

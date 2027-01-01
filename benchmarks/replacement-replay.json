@@ -1,0 +1,16 @@
+{
+  "revision": "315643960648397cba7511483e8df44add98eeef",
+  "encoding": "o200k_base",
+  "cases": 1937,
+  "line_pass": 1925,
+  "uniform_pass": 1936,
+  "line_tokens": 2072819,
+  "uniform_tokens_with_fallback": 343246,
+  "less": 1925,
+  "at_least_90": 206,
+  "neither": 1,
+  "newly_supported_tokens": 2783,
+  "median_percent": 77.4,
+  "saved_percent": 83.44,
+  "direct_pass": 1936
+}

@@ -1,0 +1,1 @@
+Read cache.ini. Give the cache region and TTL in that order. Return region|ttl with no spaces.

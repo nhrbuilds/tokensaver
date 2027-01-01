@@ -1,0 +1,10 @@
+[filters.gcc]
+description = "Strip terminal colors from C and C++ findings without cutting source or fix hints"
+match_command = '\A(?:gcc|g[+][+])(?:[[:blank:]]|\z)'
+exclude_command = '[[:blank:]](?:-fdiagnostics-format=|-E(?:[[:blank:]]|\z))'
+strip_ansi = true
+
+[[tests.gcc]]
+name = "colored warning and caret"
+input = "codec.cc:71: \u001b[33mwarning:\u001b[0m narrow input\n    ^~~"
+expected = "codec.cc:71: warning: narrow input\n    ^~~"

@@ -1,0 +1,5 @@
+src/app.py:12: error: Incompatible return value type (got "int", expected "str")  [return-value]
+src/app.py:20: note: See https://mypy.rtfd.io/en/stable/_refs.html#code-return-value for more info
+src/util.py:7: error: Argument 2 to "parse" has incompatible type "str"; expected "int"  [arg-type]
+src/util.py:11: note: Revealed type is "builtins.int"
+Found 2 errors in 2 files (checked 3 source files)

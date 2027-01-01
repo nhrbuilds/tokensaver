@@ -1,0 +1,70 @@
+Name:             shop-api-7d9f8c6b5-x2abc
+Namespace:        shop
+Priority:         0
+Service Account:  shop-api
+Node:             node-3.internal/10.0.0.13
+Start Time:       Wed, 24 Dec 2026 01:12:03 +0600
+Labels:           app=shop-api
+                  pod-template-hash=7d9f8c6b5
+                  team=backend
+                  track=stable
+Annotations:      cni.projectcalico.org/containerID: 9f8e7d6c5b4a3
+                  cni.projectcalico.org/podIP: 10.244.3.17/32
+                  prometheus.io/scrape: true
+Status:           Running
+IP:               10.244.3.17
+IPs:
+  IP:           10.244.3.17
+Controlled By:  ReplicaSet/shop-api-7d9f8c6b5
+Containers:
+  shop-api:
+    Container ID:   containerd://a1b2c3d4e5f6
+    Image:          registry.example/shop-api:1.4.2
+    Image ID:       registry.example/shop-api@sha256:deadbeef
+    Port:           8080/TCP
+    Host Port:      0/TCP
+    State:          Waiting
+      Reason:       CrashLoopBackOff
+    Last State:     Terminated
+      Reason:       Error
+      Exit Code:    1
+      Started:      Wed, 24 Dec 2026 01:31:44 +0600
+      Finished:     Wed, 24 Dec 2026 01:31:45 +0600
+    Ready:          False
+    Restart Count:  12
+    Limits:
+      cpu:     500m
+      memory:  512Mi
+    Requests:
+      cpu:        100m
+      memory:     128Mi
+    Environment:
+      DATABASE_URL:  postgres://db:5432/shop
+      LOG_LEVEL:     info
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-x1 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True
+  Initialized                 True
+  Ready                       False
+  ContainersReady             False
+  PodScheduled                True
+Volumes:
+  kube-api-access-x1:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Scheduled  21m                  default-scheduler  Successfully assigned shop/shop-api-7d9f8c6b5-x2abc to node-3.internal
+  Normal   Pulled     19m (x12 over 21m)   kubelet            Container image "registry.example/shop-api:1.4.2" already present on machine
+  Normal   Created    19m (x12 over 21m)   kubelet            Created container: shop-api
+  Normal   Started    19m (x12 over 21m)   kubelet            Started container shop-api
+  Warning  BackOff    45s (x112 over 21m)  kubelet            Back-off restarting failed container shop-api in pod shop-api-7d9f8c6b5-x2abc_shop(9f8e7d6c)

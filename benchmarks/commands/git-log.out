@@ -1,0 +1,349 @@
+commit ed9d9ac4746cb4d65391cbaf50db45b55779a94d
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file25.txt with its initial content
+    
+    This commit introduces file25.txt to the repository. It carries the
+    content for step 25 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #25
+
+commit 60939b1d3ba6a881033a9eece0504675c3b4573c
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file24.txt with its initial content
+    
+    This commit introduces file24.txt to the repository. It carries the
+    content for step 24 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #24
+
+commit 5a0bb42bc86f296dab6c52af66e448ae6e394b86
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file23.txt with its initial content
+    
+    This commit introduces file23.txt to the repository. It carries the
+    content for step 23 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #23
+
+commit d38170f45f47299327029dbc1ca210a754845c70
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file22.txt with its initial content
+    
+    This commit introduces file22.txt to the repository. It carries the
+    content for step 22 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #22
+
+commit 7e87711d6535c3d53c56cdbe170a38f34a4dc153
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file21.txt with its initial content
+    
+    This commit introduces file21.txt to the repository. It carries the
+    content for step 21 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #21
+
+commit bd5dac52374ee36bdfc2594f9e68bd528733be87
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file20.txt with its initial content
+    
+    This commit introduces file20.txt to the repository. It carries the
+    content for step 20 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #20
+
+commit 981319c14804695c86a41471698a0a555396dee8
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file19.txt with its initial content
+    
+    This commit introduces file19.txt to the repository. It carries the
+    content for step 19 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #19
+
+commit 5f9a3f8db4a4de683884f27da4904949347c8130
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file18.txt with its initial content
+    
+    This commit introduces file18.txt to the repository. It carries the
+    content for step 18 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #18
+
+commit 2db99f99cead91a29b31f65064b8d6fa695ab681
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file17.txt with its initial content
+    
+    This commit introduces file17.txt to the repository. It carries the
+    content for step 17 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #17
+
+commit 70dc0b3e15e91d253192572793ea059aba829d40
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file16.txt with its initial content
+    
+    This commit introduces file16.txt to the repository. It carries the
+    content for step 16 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #16
+
+commit 1040d8eb73a1665d0e181029f7c63ba274ebca92
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file15.txt with its initial content
+    
+    This commit introduces file15.txt to the repository. It carries the
+    content for step 15 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #15
+
+commit 0b5ded62c391e8d285f90785e7d7af6c01d44183
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file14.txt with its initial content
+    
+    This commit introduces file14.txt to the repository. It carries the
+    content for step 14 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #14
+
+commit a2e6b3f3586388a619d932822829e81d8e7620ae
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file13.txt with its initial content
+    
+    This commit introduces file13.txt to the repository. It carries the
+    content for step 13 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #13
+
+commit 3f40efb4e4333f446c08a145a430f9af63527437
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file12.txt with its initial content
+    
+    This commit introduces file12.txt to the repository. It carries the
+    content for step 12 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #12
+
+commit 5efb77820949ad74ae9b71539c6ef884eb21842e
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file11.txt with its initial content
+    
+    This commit introduces file11.txt to the repository. It carries the
+    content for step 11 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #11
+
+commit 00aa5e6aa0303d75227f6b151fd6282aa63e6794
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file10.txt with its initial content
+    
+    This commit introduces file10.txt to the repository. It carries the
+    content for step 10 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #10
+
+commit fb5a2052a88d4076dce5c735f4bd63138c1c1c66
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file9.txt with its initial content
+    
+    This commit introduces file9.txt to the repository. It carries the
+    content for step 9 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #9
+
+commit 342db86dc90d3686d4c9fd72d1fc1c11d0c4d24d
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file8.txt with its initial content
+    
+    This commit introduces file8.txt to the repository. It carries the
+    content for step 8 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #8
+
+commit 9f78594030a1b158b14f17dd4032df8966a8fdb8
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file7.txt with its initial content
+    
+    This commit introduces file7.txt to the repository. It carries the
+    content for step 7 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #7
+
+commit ba62d05716933bfb5a34d5db41197e641a7fe47f
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file6.txt with its initial content
+    
+    This commit introduces file6.txt to the repository. It carries the
+    content for step 6 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #6
+
+commit a80fb7483df24dd477b4315f4314f1d37c5613bc
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file5.txt with its initial content
+    
+    This commit introduces file5.txt to the repository. It carries the
+    content for step 5 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #5
+
+commit e4fce3efcf11b549eb74729482229e5f21194c1a
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file4.txt with its initial content
+    
+    This commit introduces file4.txt to the repository. It carries the
+    content for step 4 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #4
+
+commit 42e6665cd3946f0d249318583567857e586f1d95
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file3.txt with its initial content
+    
+    This commit introduces file3.txt to the repository. It carries the
+    content for step 3 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #3
+
+commit 9dc3ac3839cef7a12d228111bec6569d2bea8976
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file2.txt with its initial content
+    
+    This commit introduces file2.txt to the repository. It carries the
+    content for step 2 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #2
+
+commit d1ce190957b884aea79ab3b7db8ef3d7718a6219
+Author: t <t@t.t>
+Date:   Thu Dec 24 03:49:57 2026 +0600
+
+    Add file1.txt with its initial content
+    
+    This commit introduces file1.txt to the repository. It carries the
+    content for step 1 of the fixture, with enough prose in the body to
+    resemble a real commit message that explains the change, the reasoning
+    behind it, and the follow-up work it implies.
+    
+    Reviewed-by: Fixture <t@t.t>
+    Refs: #1

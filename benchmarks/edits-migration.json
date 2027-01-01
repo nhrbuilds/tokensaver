@@ -1,0 +1,57 @@
+[
+  {
+    "tools": [
+      "execute",
+      "read",
+      "read",
+      "read",
+      "read",
+      "read",
+      "read",
+      "glob",
+      "edit",
+      "edit",
+      "edit",
+      "edit",
+      "edit",
+      "edit"
+    ],
+    "input": 31088,
+    "output": 1150,
+    "reasoning": 4174,
+    "total": 36412,
+    "usd": 0,
+    "case": "migration",
+    "fixture": "81a1dc086de9143d7b5bdadd610d811528c8045acd051c6dfacfef493d146300",
+    "agent": "opencode",
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "effort": null,
+    "enabled": false,
+    "applied": true,
+    "passed": true
+  },
+  {
+    "tools": [
+      "glob",
+      "read",
+      "read",
+      "read",
+      "read",
+      "read",
+      "read"
+    ],
+    "input": 16849,
+    "output": 707,
+    "reasoning": 5084,
+    "total": 22640,
+    "usd": 0,
+    "case": "migration",
+    "fixture": "81a1dc086de9143d7b5bdadd610d811528c8045acd051c6dfacfef493d146300",
+    "agent": "opencode",
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "effort": null,
+    "enabled": true,
+    "applied": true,
+    "passed": true
+  }
+]

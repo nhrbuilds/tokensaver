@@ -1,0 +1,101 @@
+{
+  "shared_default": {
+    "revision": "315643960648397cba7511483e8df44add98eeef",
+    "encoding": "o200k_base",
+    "files": 129,
+    "names": 695,
+    "pairs": 347,
+    "unpaired": "writeTestLines",
+    "required_lines_separate": 30420,
+    "required_lines_union": 30264,
+    "pairs_sharing_lines": 48,
+    "all_three_complete": 316,
+    "singles_tokens_when_all_complete": 317842,
+    "paired_tokens_when_all_complete": 299944,
+    "paired_smaller_when_all_complete": 309,
+    "singles": {
+      "complete": 664,
+      "refused": 30,
+      "incomplete": 0,
+      "draft_tokens": 342534,
+      "fallback_tokens": 3083304,
+      "total_tokens": 3425838
+    },
+    "paired": {
+      "complete": 316,
+      "refused": 31,
+      "incomplete": 0,
+      "draft_tokens": 299944,
+      "fallback_tokens": 3266739,
+      "total_tokens": 3566683
+    },
+    "shared_required_lines": 156,
+    "tokens_saved_including_fallbacks": -140845
+  },
+  "pooled": {
+    "revision": "315643960648397cba7511483e8df44add98eeef",
+    "encoding": "o200k_base",
+    "files": 129,
+    "names": 695,
+    "pairs": 347,
+    "unpaired": "writeTestLines",
+    "required_lines_separate": 30420,
+    "required_lines_union": 30264,
+    "pairs_sharing_lines": 48,
+    "all_three_complete": 318,
+    "singles_tokens_when_all_complete": 326515,
+    "paired_tokens_when_all_complete": 308085,
+    "paired_smaller_when_all_complete": 311,
+    "singles": {
+      "complete": 664,
+      "refused": 30,
+      "incomplete": 0,
+      "draft_tokens": 342534,
+      "fallback_tokens": 3083304,
+      "total_tokens": 3425838
+    },
+    "paired": {
+      "complete": 337,
+      "refused": 10,
+      "incomplete": 0,
+      "draft_tokens": 407438,
+      "fallback_tokens": 1460481,
+      "total_tokens": 1867919
+    },
+    "shared_required_lines": 156,
+    "tokens_saved_including_fallbacks": 1557919
+  },
+  "fenced": {
+    "revision": "315643960648397cba7511483e8df44add98eeef",
+    "encoding": "o200k_base",
+    "files": 129,
+    "names": 695,
+    "pairs": 347,
+    "unpaired": "writeTestLines",
+    "required_lines_separate": 30420,
+    "required_lines_union": 30264,
+    "pairs_sharing_lines": 48,
+    "all_three_complete": 318,
+    "singles_tokens_when_all_complete": 326515,
+    "paired_tokens_when_all_complete": 276633,
+    "paired_smaller_when_all_complete": 318,
+    "singles": {
+      "complete": 664,
+      "refused": 30,
+      "incomplete": 0,
+      "draft_tokens": 342534,
+      "fallback_tokens": 3083304,
+      "total_tokens": 3425838
+    },
+    "paired": {
+      "complete": 337,
+      "refused": 10,
+      "incomplete": 0,
+      "draft_tokens": 367430,
+      "fallback_tokens": 1460481,
+      "total_tokens": 1827911
+    },
+    "shared_required_lines": 156,
+    "tokens_saved_including_fallbacks": 1597927
+  }
+}

@@ -1,0 +1,21 @@
+[filters.terraform-plan]
+description = "Tighten state refresh labels and retain every resource address, change and ID"
+match_command = '\Aterraform[[:blank:]]+plan(?:[[:blank:]]|\z)'
+exclude_command = '[[:blank:]]-json(?:=|[[:blank:]]|\z)'
+strip_ansi = true
+strip_lines_matching = ['\A[ \t\r]*\z']
+replace = [
+  { pattern = '(?m)^Refreshing state[.]{3} \[id=([^\r\n\]]+)\]$', replacement = "refresh id=$1" },
+  { pattern = '(?m)^  # ([a-zA-Z0-9_.-]+) is unchanged$', replacement = "unchanged $1" },
+  { pattern = '(?m)^([[:alnum:]_.-]+): Refreshing state\.\.\. (\[id=[^\r\n]+\])$', replacement = "$1: refresh $2" },
+]
+
+[[tests.terraform-plan]]
+name = "one replacement"
+input = "local_file.catalog: Refreshing state... [id=fixture75]\n-/+ local_file.catalog"
+expected = "local_file.catalog: refresh [id=fixture75]\n-/+ local_file.catalog"
+
+[[tests.terraform-plan]]
+name = "changed and unchanged resources"
+input = "Refreshing state... [id=local-47]\n\n  # null_resource.step is unchanged\n  # module.site will be destroyed"
+expected = "refresh id=local-47\nunchanged null_resource.step\n  # module.site will be destroyed"

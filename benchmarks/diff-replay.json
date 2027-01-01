@@ -1,0 +1,66 @@
+{
+  "revision": "315643960648397cba7511483e8df44add98eeef",
+  "git": "git version 2.56.1",
+  "corpus": "034b93da7ded5ae5a5977aba389ae8a9311ce66ac191936222e928d6cb68e26c",
+  "commits": 59,
+  "whole_history_read_once": 1095468,
+  "changes": {
+    "paths": 942,
+    "exact": 927,
+    "failures": {
+      "sensitive": 15
+    },
+    "one_call_exact": 806,
+    "calls": 1140,
+    "vs_whole_patch": {
+      "original": 54452062,
+      "returned": 2015651,
+      "saved_percent": 96.3,
+      "median_percent": 97.55,
+      "smaller": 924,
+      "saved_90": 749
+    },
+    "vs_git_path_output": {
+      "original": 1094878,
+      "returned": 1150919,
+      "saved_percent": -5.12,
+      "median_percent": -6.36,
+      "smaller": 0,
+      "saved_90": 0
+    }
+  },
+  "hunks": {
+    "paths": 940,
+    "exact": 925,
+    "failures": {
+      "sensitive": 15
+    },
+    "one_call_exact": 808,
+    "calls": 1132,
+    "vs_whole_patch": {
+      "original": 54249068,
+      "returned": 1959547,
+      "saved_percent": 96.39,
+      "median_percent": 97.65,
+      "smaller": 922,
+      "saved_90": 772
+    },
+    "vs_git_path_output": {
+      "original": 1094773,
+      "returned": 1094815,
+      "saved_percent": -0.0,
+      "median_percent": -6.35,
+      "smaller": 187,
+      "saved_90": 0
+    }
+  },
+  "multiple_hunks_vs_git_path": {
+    "paths": 270,
+    "original": 224676,
+    "returned": 169960,
+    "saved_percent": 24.35,
+    "median_percent": 12.66,
+    "smaller": 187,
+    "saved_90": 0
+  }
+}

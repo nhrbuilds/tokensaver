@@ -1,0 +1,21 @@
+[filters.next-build]
+description = "Drop page counters, phase announcements and blank lines from next build"
+match_command = "^(npx\\s+)?next\\s+build(\\s|$|[;|&()<>])"
+strip_ansi = true
+# Only progress is removed. Warnings, errors, code frames and the route table
+# are kept, on success and on failure.
+strip_lines_matching = [
+  "\\A[ \\t\\r\\f]*\\z",
+  "^\\s*(Creating an optimized production build|Running TypeScript|Linting and checking validity of types|Collecting page data|Collecting build traces|Finalizing page optimization)( using \\d+ workers)?\\s*\\.\\.\\.\\s*$",
+  "^\\s*Generating static pages( using \\d+ workers)? \\(\\d+/\\d+\\)( \\.\\.\\.)?\\s*$",
+]
+
+[[tests.next-build]]
+name = "keeps warnings and the route table"
+input = "▲ Next.js 16.5.3 (Turbopack)\n⚠ Invalid next.config.js options detected: \n⚠     Unrecognized key(s) in object: 'foo'\n\n  Creating an optimized production build ...\n✓ Compiled successfully in 127ms\n  Running TypeScript ...\n  Finished TypeScript in 2ms ...\n  Collecting page data using 7 workers ...\n  Generating static pages using 7 workers (0/24) ...\n  Generating static pages using 7 workers (6/24) \n✓ Generating static pages using 7 workers (24/24) in 290ms\n  Finalizing page optimization ...\n\nRoute (app)\n┌ ○ /\n└ ○ /s1\n\n○  (Static)   prerendered as static content\n"
+expected = "▲ Next.js 16.5.3 (Turbopack)\n⚠ Invalid next.config.js options detected: \n⚠     Unrecognized key(s) in object: 'foo'\n✓ Compiled successfully in 127ms\n  Finished TypeScript in 2ms ...\n✓ Generating static pages using 7 workers (24/24) in 290ms\nRoute (app)\n┌ ○ /\n└ ○ /s1\n○  (Static)   prerendered as static content"
+
+[[tests.next-build]]
+name = "keeps a prerender failure whole"
+input = "▲ Next.js 16.5.3 (Turbopack)\n⚠ Invalid next.config.js options detected: \n⚠     Unrecognized key(s) in object: 'foo'\n\n  Creating an optimized production build ...\n✓ Compiled successfully in 127ms\n  Running TypeScript ...\n  Finished TypeScript in 2ms ...\n  Collecting page data using 7 workers ...\n  Generating static pages using 7 workers (0/24) ...\n  Generating static pages using 7 workers (6/24) \nError occurred prerendering page \"/s1\". Read more: https://nextjs.org/docs/messages/prerender-error\nReferenceError: window is not defined\n    at <unknown> (app/s1/page.js:1:40)\n> 1 | export default function P(){ window.x; return <p>x</p>}\n    |                                        ^\nExport encountered an error on /s1/page: /s1, exiting the build."
+expected = "▲ Next.js 16.5.3 (Turbopack)\n⚠ Invalid next.config.js options detected: \n⚠     Unrecognized key(s) in object: 'foo'\n✓ Compiled successfully in 127ms\n  Finished TypeScript in 2ms ...\nError occurred prerendering page \"/s1\". Read more: https://nextjs.org/docs/messages/prerender-error\nReferenceError: window is not defined\n    at <unknown> (app/s1/page.js:1:40)\n> 1 | export default function P(){ window.x; return <p>x</p>}\n    |                                        ^\nExport encountered an error on /s1/page: /s1, exiting the build."

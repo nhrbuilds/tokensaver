@@ -1,0 +1,11 @@
+# npm audit report
+high  json5  2.0.0 - 2.2.1
+  Prototype Pollution in JSON5 via Parse Method
+high  lodash  <=4.17.23
+  Command Injection in lodash
+  Regular Expression Denial of Service (ReDoS) in lodash
+  lodash vulnerable to Code Injection via `_.template` imports key names
+  Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions
+2 high severity vulnerabilities
+To address all issues, run:
+  npm audit fix

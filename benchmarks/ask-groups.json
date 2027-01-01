@@ -1,0 +1,89 @@
+[
+  {
+    "client": "claude",
+    "mode": "native",
+    "fixture": "726a00401d021b566b64d3fcab896b83e313891372aa130ecedf0d9ea48c1527",
+    "total": 12616,
+    "cache_read": 10121,
+    "input": 12171,
+    "output": 445,
+    "calls": 5,
+    "passed": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "client": "claude",
+    "mode": "ask",
+    "fixture": "726a00401d021b566b64d3fcab896b83e313891372aa130ecedf0d9ea48c1527",
+    "status": 0,
+    "calls": 0,
+    "total": 1606,
+    "input": 1525,
+    "cache_read": 0,
+    "output": 81,
+    "passed": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "client": "kimi-k3",
+    "mode": "ask",
+    "fixture": "726a00401d021b566b64d3fcab896b83e313891372aa130ecedf0d9ea48c1527",
+    "status": 0,
+    "calls": 0,
+    "credits": 0.9158,
+    "passed": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "client": "kimi-k3",
+    "mode": "native",
+    "fixture": "726a00401d021b566b64d3fcab896b83e313891372aa130ecedf0d9ea48c1527",
+    "credits": 1.0845232172470978,
+    "calls": 4,
+    "passed": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "client": "grok-4.7",
+    "mode": "native",
+    "fixture": "726a00401d021b566b64d3fcab896b83e313891372aa130ecedf0d9ea48c1527",
+    "credits": 1.280956351575456,
+    "calls": 9,
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "client": "grok-4.7",
+    "mode": "ask",
+    "fixture": "726a00401d021b566b64d3fcab896b83e313891372aa130ecedf0d9ea48c1527",
+    "status": 0,
+    "calls": 0,
+    "credits": 0.47585,
+    "passed": [
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+]

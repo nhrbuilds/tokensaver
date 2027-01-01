@@ -1,0 +1,12 @@
+[filters.swift-build]
+description = "Summarize complete Swift compilation transcripts that contain only known progress records"
+match_command = '\Aswift[[:blank:]]+build(?:[[:blank:]]|\z)'
+strip_ansi = true
+match_output = [
+  { pattern = '\ABuilding for (?:debugging|production)\.\.\.\r?\n(?:\[[0-9]+/[0-9]+\] (?:Compiling [A-Za-z0-9_]+ [A-Za-z0-9_.-]+\.swift|Linking [A-Za-z0-9_.-]+)\r?\n)+Build complete! \([0-9]+(?:\.[0-9]+)?s\)\r?\n?\z', message = "ok (build complete)" },
+]
+
+[[tests.swift-build]]
+name = "release mode"
+input = "Building for production...\n[3/8] Compiling Schedule Slot.swift\n[8/8] Linking Planner\nBuild complete! (4.98s)\n"
+expected = "ok (build complete)"

@@ -1,0 +1,1 @@
+yes/no per call joined by commas|final level separated by | without spaces

@@ -1,0 +1,320 @@
+In script1.sh line 3:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script1.sh line 5:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script2.sh line 6:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script2.sh line 8:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script3.sh line 9:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script3.sh line 11:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script4.sh line 12:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script4.sh line 14:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script5.sh line 15:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script5.sh line 17:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script6.sh line 18:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script6.sh line 20:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script7.sh line 21:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script7.sh line 23:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script8.sh line 24:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script8.sh line 26:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script9.sh line 27:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script9.sh line 29:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script10.sh line 30:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script10.sh line 32:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script11.sh line 33:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script11.sh line 35:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script12.sh line 36:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script12.sh line 38:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script13.sh line 39:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script13.sh line 41:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script14.sh line 42:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script14.sh line 44:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script15.sh line 45:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script15.sh line 47:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script16.sh line 48:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script16.sh line 50:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script17.sh line 51:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script17.sh line 53:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script18.sh line 54:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script18.sh line 56:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script19.sh line 57:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script19.sh line 59:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script20.sh line 60:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script20.sh line 62:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script21.sh line 63:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script21.sh line 65:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script22.sh line 66:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script22.sh line 68:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script23.sh line 69:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script23.sh line 71:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script24.sh line 72:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script24.sh line 74:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script25.sh line 75:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script25.sh line 77:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script26.sh line 78:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script26.sh line 80:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script27.sh line 81:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script27.sh line 83:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script28.sh line 84:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script28.sh line 86:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script29.sh line 87:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script29.sh line 89:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script30.sh line 90:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script30.sh line 92:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script31.sh line 93:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script31.sh line 95:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script32.sh line 96:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script32.sh line 98:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script33.sh line 99:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script33.sh line 101:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script34.sh line 102:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script34.sh line 104:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script35.sh line 105:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script35.sh line 107:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script36.sh line 108:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script36.sh line 110:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script37.sh line 111:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script37.sh line 113:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script38.sh line 114:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script38.sh line 116:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script39.sh line 117:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script39.sh line 119:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+
+In script40.sh line 120:
+if [[ $1 == "" ]]
+     ^-- SC2236: Use -z instead of ! -n.
+
+In script40.sh line 122:
+echo $var
+     ^-- SC2086: Double quote to prevent globbing and word splitting.
+

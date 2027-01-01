@@ -1,0 +1,8 @@
+[filters.jq]
+description = "Leave query results intact, including raw strings and JSON whitespace"
+match_command = '\Ajq(?:[[:blank:]]|\z)'
+
+[[tests.jq]]
+name = "significant newlines"
+input = "value alpha\n\n   next record\nnull"
+expected = "value alpha\n\n   next record\nnull"

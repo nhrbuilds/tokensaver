@@ -1,0 +1,16 @@
+diff --git a/cache.lock b/cache.lock
+--- a/cache.lock
++++ b/cache.lock
+@@ -0,0 +1,6 @@
++item-0=v1.3.0
++item-1=v1.3.1
++item-2=v1.3.2
++item-3=v1.3.3
++item-4=v1.3.4
++item-5=v1.3.5
+diff --git a/app.ini b/app.ini
+--- a/app.ini
++++ b/app.ini
+@@ -1 +1 @@
+-workers=4
++workers=12

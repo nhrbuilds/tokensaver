@@ -1,0 +1,9 @@
+# npm audit report
+high  lodash  <=4.17.23
+  Command Injection in lodash
+  Regular Expression Denial of Service (ReDoS) in lodash
+  lodash vulnerable to Code Injection via `_.template` imports key names
+  Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions
+1 high severity vulnerability
+To address all issues, run:
+  npm audit fix

@@ -1,0 +1,2261 @@
+{
+ "totals": {
+  "o200k_base": {
+   "original": 206295,
+   "returned": 165276,
+   "reduction": 19.88
+  },
+  "cl100k_base": {
+   "original": 205808,
+   "returned": 165259,
+   "reduction": 19.7
+  },
+  "cases": 118,
+  "cases_with_lost_facts": 0,
+  "cases_90": 13
+ },
+ "rows": [
+  {
+   "name": "types-0",
+   "family": "types",
+   "sha256": "409af6fa73bbe6434d21da910b705de03f7b09413257027a8eb5a3d2eb073e82",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "699b68d385978ed5131543667e849f037ab093b66c831917dfc94eb1402ae2c9",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    4032,
+    4032
+   ],
+   "cl100k_base": [
+    4032,
+    4032
+   ]
+  },
+  {
+   "name": "types-1",
+   "family": "types",
+   "sha256": "f701f05e5f6a767ef6c5886e847bcae7f49f340463b5869835b655e5a140d222",
+   "path": "raw",
+   "recall": false,
+   "facts": 4,
+   "facts_sha256": "c68a1e4002a06c52ebd36fc7c4a86498579956ee197061f738bea3fd5a01d7c9",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    915,
+    915
+   ],
+   "cl100k_base": [
+    945,
+    945
+   ]
+  },
+  {
+   "name": "types-2",
+   "family": "types",
+   "sha256": "ca09ed20e77fbd1489d4e104336bc9893560334b3cc28e3fe2e8bb94e8e20c73",
+   "path": "raw",
+   "recall": false,
+   "facts": 4,
+   "facts_sha256": "a5530a23047843f3a4efd0b0c875095066ddfefe7434567a229898f8db890e29",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    31,
+    31
+   ],
+   "cl100k_base": [
+    31,
+    31
+   ]
+  },
+  {
+   "name": "types-3",
+   "family": "types",
+   "sha256": "8b88f6d12bd312c1b024b66d07a7f7619a68482ac4d64e475759b1823199faa5",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "9ea236b51caf4c83f347c426f60731e30108dc02a15b38a459f61b4dacf2a529",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    11,
+    11
+   ],
+   "cl100k_base": [
+    11,
+    11
+   ]
+  },
+  {
+   "name": "lint-0",
+   "family": "lint",
+   "sha256": "a9de59ed7b9dd63efc83df34c23219372e973c17931022f8507687be16141a09",
+   "path": "eslint",
+   "recall": true,
+   "facts": 42,
+   "facts_sha256": "8487bbdac0f00c4333c0bf7517e7c36f19ae13636771539d582ff06e985b7de4",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1318,
+    131
+   ],
+   "cl100k_base": [
+    1318,
+    121
+   ]
+  },
+  {
+   "name": "lint-1",
+   "family": "lint",
+   "sha256": "bb23a0b996c4442571843eace57ce37cbf0ea06a6b36e77c1e2bfbc72fa7c3b6",
+   "path": "raw",
+   "recall": false,
+   "facts": 6,
+   "facts_sha256": "e01bb97d0e7ae9fa9fa39d3363acfdd29c6895109f4fb0403e4f0b8c40361ac8",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    173,
+    173
+   ],
+   "cl100k_base": [
+    173,
+    173
+   ]
+  },
+  {
+   "name": "lint-2",
+   "family": "lint",
+   "sha256": "3efa6174203ee94597ebb945df7d2b90db137bb975f59a6da7049a36dc9f6827",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "1f597db3d2a12f1388b3d08aa7caef8cb4d1f2c40ca64f62a71b3e00a4d6c7e8",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    34,
+    34
+   ],
+   "cl100k_base": [
+    33,
+    33
+   ]
+  },
+  {
+   "name": "lint-3",
+   "family": "lint",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "path": "raw",
+   "recall": false,
+   "facts": 0,
+   "facts_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    0,
+    0
+   ],
+   "cl100k_base": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "build-tsc-0",
+   "family": "build-tsc",
+   "sha256": "a9ac7163af44247a93166204f3772dcb75ab126ec97316b6830f9d03952f2c2a",
+   "path": "raw",
+   "recall": false,
+   "facts": 80,
+   "facts_sha256": "2dbb608e36550eaa7bfedb10230f93312aca8395cc055d6768d972c9658538d9",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1029,
+    1029
+   ],
+   "cl100k_base": [
+    1015,
+    1015
+   ]
+  },
+  {
+   "name": "build-tsc-1",
+   "family": "build-tsc",
+   "sha256": "2cfb79aec51cb2868db250e24b444745296005eb339ca4753a43c85e3727c855",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "6bb581391f8691c177e2e8ca4fe6f39e92cc57902cecff6d725b405e2a9ea0ad",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    51,
+    51
+   ],
+   "cl100k_base": [
+    50,
+    50
+   ]
+  },
+  {
+   "name": "build-tsc-2",
+   "family": "build-tsc",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "path": "raw",
+   "recall": false,
+   "facts": 0,
+   "facts_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    0,
+    0
+   ],
+   "cl100k_base": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "build-tsc-3",
+   "family": "build-tsc",
+   "sha256": "46b35d180355d5300ed7ae5401596dd6c074a2e35130b788bae6ffe05d218546",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "3965ef81b222c8bbbfbc9932354ba3e01c10dfb31936c7951c1e16e2f4c482f6",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    210,
+    210
+   ],
+   "cl100k_base": [
+    204,
+    204
+   ]
+  },
+  {
+   "name": "build-gcc-0",
+   "family": "build-gcc",
+   "sha256": "85cdda77962410510458634a2a6b0f0bc5ae4956184684f005d78f848240fd6f",
+   "path": "cc",
+   "recall": true,
+   "facts": 53,
+   "facts_sha256": "0d5ac447ca8bdeb40eb35dd4e20d6f30da27d21e53a46163989d3b6b0e39a7a2",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2344,
+    291
+   ],
+   "cl100k_base": [
+    2342,
+    257
+   ]
+  },
+  {
+   "name": "build-gcc-1",
+   "family": "build-gcc",
+   "sha256": "c6240a36a73a655150a9763078628946d258a051ef2e80f1b6f3f31962b95483",
+   "path": "cc",
+   "recall": true,
+   "facts": 2,
+   "facts_sha256": "3616284ebdbcf357175887b8c9bf0be8c62fb0fbce20aa8c8897e0824d37b04b",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    281,
+    74
+   ],
+   "cl100k_base": [
+    280,
+    73
+   ]
+  },
+  {
+   "name": "build-gcc-2",
+   "family": "build-gcc",
+   "sha256": "301b67ff8dcf2c45cecc8973d29780a32872394b32b111ee959fd0d72b597dbd",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "245773c536d7abdf8fa000a0cddd9a11ddf4085864263ae36912114f3600d7f3",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    16,
+    16
+   ],
+   "cl100k_base": [
+    16,
+    16
+   ]
+  },
+  {
+   "name": "build-gcc-3",
+   "family": "build-gcc",
+   "sha256": "21efbdee26e15217840ea97af04aa3ef24b997168d3a5644255c9cd195daa81b",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "2bb4031c9efeed04699178374bb87a39b5a5a086cf1b69387316065cbb3774ef",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    136,
+    136
+   ],
+   "cl100k_base": [
+    128,
+    128
+   ]
+  },
+  {
+   "name": "build-cargo-0",
+   "family": "build-cargo",
+   "sha256": "2a86cd5eb780222f5ef9b689dde14ff55ed2a7f1456fa1e13603c0f73d6360af",
+   "path": "cargo-build",
+   "recall": true,
+   "facts": 13,
+   "facts_sha256": "133d167b6318a3f7145cbe341f4101a9ca5d51ede212062902db32de2b754fa9",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    4234,
+    254
+   ],
+   "cl100k_base": [
+    4238,
+    254
+   ]
+  },
+  {
+   "name": "build-cargo-1",
+   "family": "build-cargo",
+   "sha256": "3556ec0e90b948df60329f42a45502d2adbbd7cdfeaf189ab47a1085c73bf839",
+   "path": "cargo-build",
+   "recall": true,
+   "facts": 3,
+   "facts_sha256": "8dda8f8f861f070e70f6e527e52f4e88aba78f5d2b13c448ab2bb4e0aa49b4ae",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    359,
+    242
+   ],
+   "cl100k_base": [
+    358,
+    241
+   ]
+  },
+  {
+   "name": "build-cargo-2",
+   "family": "build-cargo",
+   "sha256": "399688a7a4aa0c11cada3b2b9400558c979e822a86e2da7e56603cefe4371350",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "7889a93c5d2f45f09bea229624657e86d5d067d70701e5f89962c4890b9c57a6",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    29,
+    29
+   ],
+   "cl100k_base": [
+    29,
+    29
+   ]
+  },
+  {
+   "name": "build-cargo-3",
+   "family": "build-cargo",
+   "sha256": "d466c9f646ddc8a472c97743bee224f8c468001824eee08668c7052d7df67d60",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "fe45d60ea15b4834c5b249270da3083a2f0285f005e7991811187cccec5d2319",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    145,
+    145
+   ],
+   "cl100k_base": [
+    145,
+    145
+   ]
+  },
+  {
+   "name": "build-make-0",
+   "family": "build-make",
+   "sha256": "9aacaff47159db0744f0844c87c55a873a99b648f1cc531ee79cbea03760cb37",
+   "path": "make",
+   "recall": true,
+   "facts": 3,
+   "facts_sha256": "110a632b3fc83d8b84c65efa7c4392bc163a428abfcd7c47d7383e03866909d8",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1084,
+    68
+   ],
+   "cl100k_base": [
+    1083,
+    67
+   ]
+  },
+  {
+   "name": "build-make-1",
+   "family": "build-make",
+   "sha256": "8b561a8b2d70dd255ae81523cf60ea957fd22339f733c34394141838dec02ca7",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "d27357d85ef8a2c08ffe350a2eeb6a50c65c118ab90f0b7ab943fa558090b3a2",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    67,
+    67
+   ],
+   "cl100k_base": [
+    67,
+    67
+   ]
+  },
+  {
+   "name": "build-make-2",
+   "family": "build-make",
+   "sha256": "d32dbd1cda478c1c73bfbd500124caef8352e75d9d4777f89be3ae16b4d00066",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "b1125c800a6b84cf0ffc405ab87641a5a48964cb5f4955d88445854edc4191a2",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    40,
+    40
+   ],
+   "cl100k_base": [
+    40,
+    40
+   ]
+  },
+  {
+   "name": "build-make-3",
+   "family": "build-make",
+   "sha256": "569b8695c6a197622122ffdd620f6a9a09634ad1946144be40a2aae2e1573518",
+   "path": "make",
+   "recall": true,
+   "facts": 12,
+   "facts_sha256": "3574f9f28574a5a479fa2fe3915114ed11bfbc6722e0017e5465bb79ccc2f3c6",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    396,
+    376
+   ],
+   "cl100k_base": [
+    396,
+    376
+   ]
+  },
+  {
+   "name": "build-go-0",
+   "family": "build-go",
+   "sha256": "56fce99d850790e250cbb93523d02fa1294739013db682cd7d709362cb1c8665",
+   "path": "go-build",
+   "recall": true,
+   "facts": 80,
+   "facts_sha256": "be674c777780524bcd73a5e753c3b38989b0e88d08a28d25ffd0035a4955e55c",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1660,
+    1543
+   ],
+   "cl100k_base": [
+    1560,
+    1463
+   ]
+  },
+  {
+   "name": "build-go-1",
+   "family": "build-go",
+   "sha256": "0733da99a2eaf9adc95f8a9059518767ee03a1c5ccd914037dfdf988811aded8",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "836c94c251de179c779b90c17b25b53d90d79c33819f7745528e951d6a3281e0",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    31,
+    31
+   ],
+   "cl100k_base": [
+    31,
+    31
+   ]
+  },
+  {
+   "name": "build-go-2",
+   "family": "build-go",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "path": "raw",
+   "recall": false,
+   "facts": 0,
+   "facts_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    0,
+    0
+   ],
+   "cl100k_base": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "build-go-3",
+   "family": "build-go",
+   "sha256": "0af236e3df4db839eaea32c245415d82469b59848dde2a9e3512780b6e7e68fa",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "ee9bc6070b4ded160fb7b4167540413b118e17a256713aec8cb982df7b460fea",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    33,
+    33
+   ],
+   "cl100k_base": [
+    33,
+    33
+   ]
+  },
+  {
+   "name": "build-maven-0",
+   "family": "build-maven",
+   "sha256": "77e78b21c9e1d88cdc4a4f48e04a9e40c27cf4f3c907bf4ff1d627d2ad10716a",
+   "path": "maven",
+   "recall": true,
+   "facts": 4,
+   "facts_sha256": "1bca4b595cbfd2a0a8ceaa5dee27664bb9bee4127f66e506be43256d771357b7",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1183,
+    986
+   ],
+   "cl100k_base": [
+    1183,
+    986
+   ]
+  },
+  {
+   "name": "build-maven-1",
+   "family": "build-maven",
+   "sha256": "14c91e6e7f1902021f508c1cab1c6d779e91502523f3791bbfb7d731f46aa384",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "6cdb2b00f67e6be78e794e4167ef3342705e70271f6a7162b81529b66ef08503",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    119,
+    119
+   ],
+   "cl100k_base": [
+    119,
+    119
+   ]
+  },
+  {
+   "name": "build-maven-2",
+   "family": "build-maven",
+   "sha256": "43929a3c7c35cc18e63cc6f7f3054661989ec8e744573438b5cdaaa5e2863c0b",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "9a98f8325b3efaa89429bff550239559ba3b1d63e27064ae31fcd1c495d7a499",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2667,
+    2667
+   ],
+   "cl100k_base": [
+    2667,
+    2667
+   ]
+  },
+  {
+   "name": "build-maven-3",
+   "family": "build-maven",
+   "sha256": "5a46d823774ecf41acb5d0353272f71b70f0dd59f8edb48f6fe62f746dec3128",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "2b9e490c31dfda690c15b221c8a14285ed7165b17e2497baa9522fade2d29bb7",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    52,
+    52
+   ],
+   "cl100k_base": [
+    52,
+    52
+   ]
+  },
+  {
+   "name": "build-gradle-0",
+   "family": "build-gradle",
+   "sha256": "ab2a78b7a0dc07a31231bcbdbd1bbf44425903f60122818c3f0905e753e17d61",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "71a8e466f6f6d25cf400a4b7f954b24fe85330e52a13c0b6c372195ba65750e6",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    513,
+    513
+   ],
+   "cl100k_base": [
+    538,
+    538
+   ]
+  },
+  {
+   "name": "build-gradle-1",
+   "family": "build-gradle",
+   "sha256": "72c5c2a7b293f36ae8c45c86286a97fdc7e04f5a77a506c2eb863fd2926004dc",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "35b04fc8a584258b00bfa5efc23d8301a2cd3b63d688b23874f0868364bcbeaf",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    33,
+    33
+   ],
+   "cl100k_base": [
+    34,
+    34
+   ]
+  },
+  {
+   "name": "build-gradle-2",
+   "family": "build-gradle",
+   "sha256": "9fdc147ac383af3ca6499844ece441fa2068f3065831422c3831edc96cc85c9f",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "e514bd2e7f905bc44bf010f63b19f6041bb2279dd47f9132bfce9effe65e520b",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    26,
+    26
+   ],
+   "cl100k_base": [
+    26,
+    26
+   ]
+  },
+  {
+   "name": "build-gradle-3",
+   "family": "build-gradle",
+   "sha256": "8a89d690170f8761e2e94380ab5f444fd20a0bf2899392ea45ba05fd6df19477",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "c49197390bbf6e6e4d449b5995ce2de3e6129cb74d50e2e921cd24068ceaeb9c",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    51,
+    51
+   ],
+   "cl100k_base": [
+    51,
+    51
+   ]
+  },
+  {
+   "name": "test-go-0",
+   "family": "test-go",
+   "sha256": "d09c8c93391fde6a56b561df3e031dd4c9c8a17fd34d0d438b38f9eba9432ee5",
+   "path": "go-test",
+   "recall": true,
+   "facts": 4,
+   "facts_sha256": "6921ab926023cb124d70be2c6f1752a06ec3a7072218f30bc12d0fd7a6ed75a8",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    5859,
+    220
+   ],
+   "cl100k_base": [
+    5867,
+    228
+   ]
+  },
+  {
+   "name": "test-go-1",
+   "family": "test-go",
+   "sha256": "c0fac7a7c61adb1078e5ac6b101942b360700a46cace92f1ab649a73361799b7",
+   "path": "go-test",
+   "recall": true,
+   "facts": 2,
+   "facts_sha256": "0a4e981b053a033e54a6b29b637ff83deb0ea7296a66cfb4140675dc845d1b1d",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    425,
+    100
+   ],
+   "cl100k_base": [
+    425,
+    100
+   ]
+  },
+  {
+   "name": "test-go-2",
+   "family": "test-go",
+   "sha256": "9ae280789c0242d55df214b3d139d2dfa82465c58945d77d9ca837fd3cfcb4a1",
+   "path": "guard",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "a0f8264885403e66816d6ecd2450fbc7f8678931eb9ef9dbdd90609500b20e10",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2861,
+    2861
+   ],
+   "cl100k_base": [
+    2861,
+    2861
+   ]
+  },
+  {
+   "name": "test-go-3",
+   "family": "test-go",
+   "sha256": "56636c8caa9c19bf024b18f5ec47dee9c33122d9e5f218e25ed04acf89982be1",
+   "path": "go-test",
+   "recall": true,
+   "facts": 4,
+   "facts_sha256": "668eb13d10802042f8359f221bbeb9b2fe0ae21d84a17b116398bad418211be8",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    835,
+    132
+   ],
+   "cl100k_base": [
+    915,
+    132
+   ]
+  },
+  {
+   "name": "test-pytest-0",
+   "family": "test-pytest",
+   "sha256": "4be2d30ed76b1c0f3c57136f4f4ad22c5dd4e8cdf3b17962ec7c397a84e40d52",
+   "path": "pytest",
+   "recall": true,
+   "facts": 3,
+   "facts_sha256": "527dd4873d2c5bfb42cfc066da065bf36f3884ced280fbf627aafb25b0f2faa1",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    890,
+    134
+   ],
+   "cl100k_base": [
+    825,
+    130
+   ]
+  },
+  {
+   "name": "test-pytest-1",
+   "family": "test-pytest",
+   "sha256": "719631d2ae290a7f5326a9241edfbb5540d576eaaab0b4423c091630c76d0e73",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "65fda78efd59c6be37bd1511e79e68dd39b0f94bafec77ce2bc9c7ab8db74429",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    53,
+    53
+   ],
+   "cl100k_base": [
+    52,
+    52
+   ]
+  },
+  {
+   "name": "test-pytest-2",
+   "family": "test-pytest",
+   "sha256": "b275ea5326e6373575485c291f6d53ae5a4f5efdd9e6c4e943983b1f7ec6a50d",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "aa3d4141a669635e5c35a105341da5b2ef487a9381d7f7907256fb2a2930204b",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2409,
+    2409
+   ],
+   "cl100k_base": [
+    2409,
+    2409
+   ]
+  },
+  {
+   "name": "test-pytest-3",
+   "family": "test-pytest",
+   "sha256": "efb1522b5513d810efdc9a3b0bc456c4454a3c6c7e67f1dac19df9cd76eab537",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "f0df5a712c97e621e1e51a1288e52ee34f267eb3d32ccf311ab01d044ecb7d60",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    55,
+    55
+   ],
+   "cl100k_base": [
+    56,
+    56
+   ]
+  },
+  {
+   "name": "test-cargo-0",
+   "family": "test-cargo",
+   "sha256": "7ef3c4ef547437ee956b3ea7571e5ee6fd401f986acc9ff3f881cfc83f277351",
+   "path": "cargo-test",
+   "recall": true,
+   "facts": 4,
+   "facts_sha256": "91d3d2702010c9fd3ecdc53b77cd465f2db3caf34ac18a782e9530bc85931fc5",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    3706,
+    123
+   ],
+   "cl100k_base": [
+    3704,
+    121
+   ]
+  },
+  {
+   "name": "test-cargo-1",
+   "family": "test-cargo",
+   "sha256": "33192ae761f24c4149c31a72e6516f6fc27ba617d1572744429380030aea5e3b",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "fa14a27bc028c5c4587e00e733b431a752d98e26208defad260ff22143aac003",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    44,
+    44
+   ],
+   "cl100k_base": [
+    44,
+    44
+   ]
+  },
+  {
+   "name": "test-cargo-2",
+   "family": "test-cargo",
+   "sha256": "071ed88f4c1027761be664060050100ac907dace8ffddfa7a9b70877be9b327a",
+   "path": "cargo-test",
+   "recall": true,
+   "facts": 1,
+   "facts_sha256": "1fcd863670183b6c30a3f1d18248f77a54c40f436b1f929a51c500398c84718a",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2275,
+    41
+   ],
+   "cl100k_base": [
+    2275,
+    41
+   ]
+  },
+  {
+   "name": "test-cargo-3",
+   "family": "test-cargo",
+   "sha256": "7c36b471ea6b9572ffc6f72ce56513b38d599adfda5e5f2b30bb4b5637a9f4cf",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "d9afd7196386d711598d7c753a5edb66af3113e248d8cf7ece3b9cc994ff31a3",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    41,
+    41
+   ],
+   "cl100k_base": [
+    40,
+    40
+   ]
+  },
+  {
+   "name": "test-npm-0",
+   "family": "test-npm",
+   "sha256": "a96b87810a42c997d0e2b59e0eb7aa98491e819a8b9413da7c0be6cb5efe9165",
+   "path": "npm-test",
+   "recall": true,
+   "facts": 5,
+   "facts_sha256": "bbb0ce4605faa48d76705571ea6777f5564f5e4f9b2513322a31b7654de3ddb9",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2794,
+    657
+   ],
+   "cl100k_base": [
+    2792,
+    655
+   ]
+  },
+  {
+   "name": "test-npm-1",
+   "family": "test-npm",
+   "sha256": "cedc46a15a85b24b006f4d8d3956d5ae48219b0ce78451690352cfad6110341a",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "c0c2b3b09c9a1c4dbc71a92ee68e7ba463bfe7dbf27342e8a33fd0d9c45953ad",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    262,
+    262
+   ],
+   "cl100k_base": [
+    262,
+    262
+   ]
+  },
+  {
+   "name": "test-npm-2",
+   "family": "test-npm",
+   "sha256": "9aa7abf6eb49c3aecd2be9e17b6f618b8b8dd767da262adfdb2c26203f7923fc",
+   "path": "raw",
+   "recall": false,
+   "facts": 4,
+   "facts_sha256": "6f2d117d66d6236d03e0e69a1df5e0693adedb82d9e2acb49849d636c06437b0",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    43,
+    43
+   ],
+   "cl100k_base": [
+    43,
+    43
+   ]
+  },
+  {
+   "name": "test-npm-3",
+   "family": "test-npm",
+   "sha256": "482a02865a0e536bc0e73cbaa6f9f87fd5a28d177e0046f8897d2efb993801e6",
+   "path": "raw",
+   "recall": false,
+   "facts": 5,
+   "facts_sha256": "c62d3982f59ce3682ce1e7f672f682ffe1c90bb46d9f5af9c6f137c3a3540326",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    67,
+    67
+   ],
+   "cl100k_base": [
+    67,
+    67
+   ]
+  },
+  {
+   "name": "test-unittest-0",
+   "family": "test-unittest",
+   "sha256": "538dba7cf8468a17d9ef6a669ff8ba4ac9c5abbd9e889597f78e053950559aed",
+   "path": "unittest",
+   "recall": true,
+   "facts": 4,
+   "facts_sha256": "807362a0ab1e17ab8c832e215e252714780382963f591b8de087b492e1b34ad9",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    934,
+    153
+   ],
+   "cl100k_base": [
+    931,
+    147
+   ]
+  },
+  {
+   "name": "test-unittest-1",
+   "family": "test-unittest",
+   "sha256": "c1acbd5b9f8281386733edc97bc607508450863bb5d9e39c5ba2d23880835620",
+   "path": "unittest",
+   "recall": true,
+   "facts": 2,
+   "facts_sha256": "b75021864b77501bb7809f4d0774d8b918b73110c74c31d9c9bbb71b9adafc26",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    183,
+    67
+   ],
+   "cl100k_base": [
+    183,
+    64
+   ]
+  },
+  {
+   "name": "test-unittest-2",
+   "family": "test-unittest",
+   "sha256": "4e758aa00af27899404790a8478ccc998d49cf1673c267c2272bbc346c10644f",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "693134af160416d3ada69f81aad64b97165393e487e0a073bfa45f9c706fb809",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    39,
+    39
+   ],
+   "cl100k_base": [
+    39,
+    39
+   ]
+  },
+  {
+   "name": "test-unittest-3",
+   "family": "test-unittest",
+   "sha256": "32e9cbcceb48786a88f2a8944f53f8ea4fa85044e51a644e35d1d3348fc5525c",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "97a61c2f2276e0c5a2d63938119a041a8351dd33ca869d334e3f1096d180af5a",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    52,
+    52
+   ],
+   "cl100k_base": [
+    53,
+    53
+   ]
+  },
+  {
+   "name": "logs-0",
+   "family": "logs",
+   "sha256": "47045515357b77cce22384a1f6bf4e50e90ddb62188bc5f9e6a7a11a25f6fe30",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "345c311ffc401329f16ab2bcd9335b5bb1ae6e5147ebab1b42f41382c825e576",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    21704,
+    21704
+   ],
+   "cl100k_base": [
+    21704,
+    21704
+   ]
+  },
+  {
+   "name": "logs-1",
+   "family": "logs",
+   "sha256": "e2bd69116adad810674d82c6e78ebd2c70b6af12f6f0266e26bfb02132bb613a",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "e10b58f2cbf062306195e083198f081891d4bfc548dbeb1db1e94a1dfe14f98d",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1842,
+    1842
+   ],
+   "cl100k_base": [
+    1842,
+    1842
+   ]
+  },
+  {
+   "name": "logs-2",
+   "family": "logs",
+   "sha256": "43f989f8d34719dfc40fd8af93c8c789e6cbd0fbe0a985a64608540c88a069af",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "4b69b02b42b893b8bcb510bfd1faeec6f92a57f111caf4976ed83317ed330db6",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    9300,
+    9300
+   ],
+   "cl100k_base": [
+    9300,
+    9300
+   ]
+  },
+  {
+   "name": "logs-3",
+   "family": "logs",
+   "sha256": "47045515357b77cce22384a1f6bf4e50e90ddb62188bc5f9e6a7a11a25f6fe30",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "345c311ffc401329f16ab2bcd9335b5bb1ae6e5147ebab1b42f41382c825e576",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    21704,
+    21704
+   ],
+   "cl100k_base": [
+    21704,
+    21704
+   ]
+  },
+  {
+   "name": "logs-4",
+   "family": "logs",
+   "sha256": "e2bd69116adad810674d82c6e78ebd2c70b6af12f6f0266e26bfb02132bb613a",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "e10b58f2cbf062306195e083198f081891d4bfc548dbeb1db1e94a1dfe14f98d",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1842,
+    1842
+   ],
+   "cl100k_base": [
+    1842,
+    1842
+   ]
+  },
+  {
+   "name": "logs-5",
+   "family": "logs",
+   "sha256": "43f989f8d34719dfc40fd8af93c8c789e6cbd0fbe0a985a64608540c88a069af",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "4b69b02b42b893b8bcb510bfd1faeec6f92a57f111caf4976ed83317ed330db6",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    9300,
+    9300
+   ],
+   "cl100k_base": [
+    9300,
+    9300
+   ]
+  },
+  {
+   "name": "logs-6",
+   "family": "logs",
+   "sha256": "47045515357b77cce22384a1f6bf4e50e90ddb62188bc5f9e6a7a11a25f6fe30",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "345c311ffc401329f16ab2bcd9335b5bb1ae6e5147ebab1b42f41382c825e576",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    21704,
+    21704
+   ],
+   "cl100k_base": [
+    21704,
+    21704
+   ]
+  },
+  {
+   "name": "logs-7",
+   "family": "logs",
+   "sha256": "e2bd69116adad810674d82c6e78ebd2c70b6af12f6f0266e26bfb02132bb613a",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "e10b58f2cbf062306195e083198f081891d4bfc548dbeb1db1e94a1dfe14f98d",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1842,
+    1842
+   ],
+   "cl100k_base": [
+    1842,
+    1842
+   ]
+  },
+  {
+   "name": "logs-8",
+   "family": "logs",
+   "sha256": "43f989f8d34719dfc40fd8af93c8c789e6cbd0fbe0a985a64608540c88a069af",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "4b69b02b42b893b8bcb510bfd1faeec6f92a57f111caf4976ed83317ed330db6",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    9300,
+    9300
+   ],
+   "cl100k_base": [
+    9300,
+    9300
+   ]
+  },
+  {
+   "name": "logs-9",
+   "family": "logs",
+   "sha256": "26b981798b947e7109b0044fd651f0f53adc6ef7b7286f1f1508347d252dfe87",
+   "path": "raw",
+   "recall": false,
+   "facts": 4,
+   "facts_sha256": "b00063472708f6fa35f383923bfc0e92dda9a8443a43d27f7dbd0462f0faf361",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    15551,
+    15551
+   ],
+   "cl100k_base": [
+    15549,
+    15549
+   ]
+  },
+  {
+   "name": "diff-0",
+   "family": "diff",
+   "sha256": "b29dce1996cd7aa3eb89a20acd7923d1726595a5dcc814bd8ffcce6263445e8b",
+   "path": "git-diff",
+   "recall": true,
+   "facts": 75,
+   "facts_sha256": "dbdf60d8a85e2ce7ebd82cdf465f24891c6eb7a0496ca0265ddf88856eca3149",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    8250,
+    2666
+   ],
+   "cl100k_base": [
+    8225,
+    2641
+   ]
+  },
+  {
+   "name": "diff-1",
+   "family": "diff",
+   "sha256": "600412a5793edbc14be24cd0e2653013016396c212f223b56984ee88b152816b",
+   "path": "git-diff",
+   "recall": true,
+   "facts": 3,
+   "facts_sha256": "055653f59b95d04c42b8cb81d215e680f8e2ec1edb3952c7267833714f97ffc4",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2470,
+    110
+   ],
+   "cl100k_base": [
+    2467,
+    107
+   ]
+  },
+  {
+   "name": "diff-2",
+   "family": "diff",
+   "sha256": "00c18bc3b36a4f9740174cd5938b26cee87e5b0aba46c2bb5e98747efadd5e91",
+   "path": "raw",
+   "recall": false,
+   "facts": 150,
+   "facts_sha256": "36bdce98c5a73e5188609098c56f11b8cffa8e4d4c512fa82c18968374a76a07",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2285,
+    2285
+   ],
+   "cl100k_base": [
+    2284,
+    2284
+   ]
+  },
+  {
+   "name": "diff-3",
+   "family": "diff",
+   "sha256": "f176bd85850352a33572d4e58202697ab326c8f45d9493b2ceec19b9d0a810c8",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "2391511905ae2f6b5ad99571c6f6ee25aa336c351f02f2aab1d582681059b891",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    66,
+    66
+   ],
+   "cl100k_base": [
+    65,
+    65
+   ]
+  },
+  {
+   "name": "status-0",
+   "family": "status",
+   "sha256": "0b9d5e03c03e8a040d8b05c48fb77e3bfd8044f4e67279e5a5cc9873b49ccd15",
+   "path": "raw",
+   "recall": false,
+   "facts": 4,
+   "facts_sha256": "46050aecdca5cc425e567b299b05ea17ea952596f7c3875de727443fc1d8998e",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    106,
+    106
+   ],
+   "cl100k_base": [
+    106,
+    106
+   ]
+  },
+  {
+   "name": "status-1",
+   "family": "status",
+   "sha256": "8422c09e067bfd4c362ac07071a0394d8f06bf873c71ea003e68f398b3f838da",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "a6f65b131521e88c06bb17ee30dc2aba14813d0452302d0c2e86d5283bd8b416",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    12,
+    12
+   ],
+   "cl100k_base": [
+    12,
+    12
+   ]
+  },
+  {
+   "name": "status-2",
+   "family": "status",
+   "sha256": "9591702f19a201c205b9e65a86672c614cd4dbf148a50043da1782432cb0540b",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "e365a52c983b9347bfe696d70bfb5a4e21900157a66091c2f5ae21b80658d79e",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    549,
+    549
+   ],
+   "cl100k_base": [
+    549,
+    549
+   ]
+  },
+  {
+   "name": "status-3",
+   "family": "status",
+   "sha256": "b276e989b257efeba1e1ad30d3b59fa78c139d1aec5d6787b8b75978601e482c",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "5294dfd156cc38a71a7b1fc204f4aebdac125c2fd01bb813c1baa86569c6bf90",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    40,
+    40
+   ],
+   "cl100k_base": [
+    40,
+    40
+   ]
+  },
+  {
+   "name": "log-0",
+   "family": "log",
+   "sha256": "8304c2436f14abacda5e3a23af5010ed188f2c11ac8f5c21156ae8328ab2721b",
+   "path": "git-log",
+   "recall": true,
+   "facts": 2,
+   "facts_sha256": "3ad00d3809155ac4f3bc104dddbf1294c16d5bbfc7d95f4c51171d33fd257450",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    4480,
+    4496
+   ],
+   "cl100k_base": [
+    4480,
+    4496
+   ]
+  },
+  {
+   "name": "log-1",
+   "family": "log",
+   "sha256": "d060fc745398a03535ad8842f338bc1c2cd5c16b220d47d5cfa661ca4f16a9d8",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "3d1b274750a19c6bfb563f497e78e8b651309751f28ceaafa3287b03a625b736",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    64,
+    64
+   ],
+   "cl100k_base": [
+    64,
+    64
+   ]
+  },
+  {
+   "name": "log-2",
+   "family": "log",
+   "sha256": "90b07575e8d52a70e45d20c14053514e208ada4fd12d7f8f6d2d0bf7a7552259",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "c8a1ba42b0a7c342bfd2f0e4ebc80177acf99d1679ae4d6d815d20f5d2e97023",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    62,
+    62
+   ],
+   "cl100k_base": [
+    62,
+    62
+   ]
+  },
+  {
+   "name": "log-3",
+   "family": "log",
+   "sha256": "6c1e67bd4d486b8dc31615329d160bd2be53ecfda35884e9a89801746ebc4d57",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "dbec0ea13130e98205d46eb286d4ab2b0692051990108acbc65e5e8160bde8e9",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    50,
+    50
+   ],
+   "cl100k_base": [
+    50,
+    50
+   ]
+  },
+  {
+   "name": "search-0",
+   "family": "search",
+   "sha256": "e150bdc31ed4653cc951caffd4e9d993dd1ec83aa4d3615e38d570e3c56aaf85",
+   "path": "raw",
+   "recall": false,
+   "facts": 120,
+   "facts_sha256": "6d10144fdcc33f9acbe1704d57113acaee3b1bf2f61bbaa09f7ea74d1e0c85e1",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2760,
+    2760
+   ],
+   "cl100k_base": [
+    2760,
+    2760
+   ]
+  },
+  {
+   "name": "search-1",
+   "family": "search",
+   "sha256": "a656c165bfb786f713ffca1e9c839bd4f139f0bce10e016e80ec2333c183c26c",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "4e261045d52624ce0f5ecc7b473abe655b4b59a23675ea11f7413367ba14a043",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    21,
+    21
+   ],
+   "cl100k_base": [
+    21,
+    21
+   ]
+  },
+  {
+   "name": "search-2",
+   "family": "search",
+   "sha256": "b357cb8819f7de995bf17e04e774e29d33588cd4dce062b35c77c5a0a0eecb65",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "517869a6cf395337132afbbe63d013f5886d4c8dfc1d35a5c681a3bd4f002fd4",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1320,
+    1320
+   ],
+   "cl100k_base": [
+    1320,
+    1320
+   ]
+  },
+  {
+   "name": "search-3",
+   "family": "search",
+   "sha256": "1cba1b39df11a512ffc55a5231aedececf162bcc64bc2a68c693e4f739ac05d6",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "2cf659f7a2af5c63d71694b8fe77a3be39d792b4962ee301374509aaf322a6bf",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    12,
+    12
+   ],
+   "cl100k_base": [
+    12,
+    12
+   ]
+  },
+  {
+   "name": "tree-0",
+   "family": "tree",
+   "sha256": "678bf6ca6ee126fd3d0e39787899a8e03b76afca9966feb328f7cd65609b3df1",
+   "path": "raw",
+   "recall": false,
+   "facts": 4,
+   "facts_sha256": "d6982e644bd9022f2b9917962eb82e09fa239e3f92d11b8ab5e6cacb679241ed",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    103,
+    103
+   ],
+   "cl100k_base": [
+    87,
+    87
+   ]
+  },
+  {
+   "name": "tree-1",
+   "family": "tree",
+   "sha256": "4cfaff09de8d93422cccd2c45e284c64e6a8a7206770b3aa4d559c458138862a",
+   "path": "tree",
+   "recall": true,
+   "facts": 2,
+   "facts_sha256": "ade63aa896e9ca50a21f9ed1b331e9fe98abc5b8b05e32125f8f5116f14dec0f",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1612,
+    34
+   ],
+   "cl100k_base": [
+    1213,
+    35
+   ]
+  },
+  {
+   "name": "tree-2",
+   "family": "tree",
+   "sha256": "cf84b1843c7e4606636b756acc2ce8cc03024159952c722867a5d85fbaede6ef",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "ab574a7f6027fff1dc54c72166083b5fdd6b6c367d148af8a4173e6b58622bc8",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    7,
+    7
+   ],
+   "cl100k_base": [
+    7,
+    7
+   ]
+  },
+  {
+   "name": "tree-3",
+   "family": "tree",
+   "sha256": "645e0cd7ddfe74e4bf748a71cfdca916a1e100f4a1f20789b9761111cd5b77e9",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "e79e7372dc5bf2dd2538549f2b3e37e3c5a83c145c8c8a6cd1038283b5af3527",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    29,
+    29
+   ],
+   "cl100k_base": [
+    26,
+    26
+   ]
+  },
+  {
+   "name": "find-0",
+   "family": "find",
+   "sha256": "75d7e11ae997beaa8ca8e23441edb1a25ee4e4bf53e5c93439b7304f438f8f7f",
+   "path": "find",
+   "recall": true,
+   "facts": 3,
+   "facts_sha256": "8539f47f35a51fc74e5a8ad41783912cc2e9f52e8ce3ebfc471f24ebdab1cdf2",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1080,
+    402
+   ],
+   "cl100k_base": [
+    960,
+    399
+   ]
+  },
+  {
+   "name": "find-1",
+   "family": "find",
+   "sha256": "0f44a26185b300701b3349fe6cb3f516c9b22a4327b70e3a9cedfffae2a69d67",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "f283eb06ab6243a1b182bad73a7d0708f3eea4fa2acab9f709c5d219667453a4",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    32,
+    32
+   ],
+   "cl100k_base": [
+    32,
+    32
+   ]
+  },
+  {
+   "name": "find-2",
+   "family": "find",
+   "sha256": "6111c9f9dfd6506856da6fc72e6a0868720184e819c169e652382e0fbd10415b",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "eec71c5ee9a0f84585cd15ac2995dd60b37ed9951e7f0198460e3c3d1892e1a7",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    420,
+    420
+   ],
+   "cl100k_base": [
+    420,
+    420
+   ]
+  },
+  {
+   "name": "find-3",
+   "family": "find",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "path": "raw",
+   "recall": false,
+   "facts": 0,
+   "facts_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    0,
+    0
+   ],
+   "cl100k_base": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "install-pip-0",
+   "family": "install-pip",
+   "sha256": "bcfdaa96bfdb66d052d6204f85e8408a34e32b55619635eb7b4eead4baa94724",
+   "path": "pip-install",
+   "recall": true,
+   "facts": 6,
+   "facts_sha256": "e905816987a34f914c5eb6bef8e950bc4af7b029335779730004a4cd1859d220",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1887,
+    616
+   ],
+   "cl100k_base": [
+    1887,
+    616
+   ]
+  },
+  {
+   "name": "install-pip-1",
+   "family": "install-pip",
+   "sha256": "bea6466d0ae51f09348ecdf72faf6f3f3e0032fabe4a27f9a44ebd73d0e17acf",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "2a6c4c09cc9f4519884f4f6ebebe91d4f2186aac67f7c797ba1b8dfeff36a7d4",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    40,
+    40
+   ],
+   "cl100k_base": [
+    40,
+    40
+   ]
+  },
+  {
+   "name": "install-pip-2",
+   "family": "install-pip",
+   "sha256": "37a3c4ede2bbdf4b2338f13f2fcab545e2409d0971f6b3d49c586a4149d30c12",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "7e2c36c8de06a33a080a8d6a4631072da2f4e859c1cba6fd572bd485ebe96a5f",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    34,
+    34
+   ],
+   "cl100k_base": [
+    34,
+    34
+   ]
+  },
+  {
+   "name": "install-pip-3",
+   "family": "install-pip",
+   "sha256": "5425a75762f1077fe06e6d64098c6c608cb03ab59781d2bc3baeddb73f93f46d",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "7896bc512d34b80e453bfb933969a55bde8c0dbe306fd8de8a7681fdf28faa8b",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    28,
+    28
+   ],
+   "cl100k_base": [
+    27,
+    27
+   ]
+  },
+  {
+   "name": "install-npm-0",
+   "family": "install-npm",
+   "sha256": "8eae33238ef25ebe66d24139aeaa62ea8150df8395f8470680a2190f402b4e72",
+   "path": "npm-install",
+   "recall": true,
+   "facts": 2,
+   "facts_sha256": "3bcb866431245196908f74f0dd3d5b9487f660bf53ab2b3501cec0da40e85288",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1620,
+    49
+   ],
+   "cl100k_base": [
+    1621,
+    50
+   ]
+  },
+  {
+   "name": "install-npm-1",
+   "family": "install-npm",
+   "sha256": "b6fad062d3f211b127ef0945684384888ce5da8fe4bec047e05a2020099237e1",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "59ecfe91f55fd568bbf49d66d46a7826f5c3fcd8a627720d0fd9a1bf9c601ca4",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    38,
+    38
+   ],
+   "cl100k_base": [
+    38,
+    38
+   ]
+  },
+  {
+   "name": "install-npm-2",
+   "family": "install-npm",
+   "sha256": "9ee0e070d1be8e867f6ce33e9c9118ead7a86abfecfe8aff72d65b59772a0b90",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "17f35836c4dcdad6f9ed9d28b7cd07aa85e48e5b98e92ca71339c8489e1b362b",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    87,
+    87
+   ],
+   "cl100k_base": [
+    87,
+    87
+   ]
+  },
+  {
+   "name": "install-npm-3",
+   "family": "install-npm",
+   "sha256": "1f3ac1f57850c7bc95a89d0fd8850993ba69a5edbc3ef965d36fae1d0e3271d2",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "b78d65612046493ee1b7b89c8b9dcbefc68966902c3f131b0acc345dce9b5a6e",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    18,
+    18
+   ],
+   "cl100k_base": [
+    19,
+    19
+   ]
+  },
+  {
+   "name": "pip-list-0",
+   "family": "pip-list",
+   "sha256": "f0047b494e09f3182ca0217872fc263f7f877260b97aade12c5c751d6f154a50",
+   "path": "pip-list",
+   "recall": true,
+   "facts": 4,
+   "facts_sha256": "633143bfc67e576a9cd4d7f0094b74f19a2d4cf0362717dc00ecfcd1c7fc7957",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2208,
+    2019
+   ],
+   "cl100k_base": [
+    2208,
+    2019
+   ]
+  },
+  {
+   "name": "pip-list-1",
+   "family": "pip-list",
+   "sha256": "12d6c4a53a2b06db6245c9992a9bb448e4ad3a54744c9b4d86fe3b629a5f8344",
+   "path": "raw",
+   "recall": false,
+   "facts": 5,
+   "facts_sha256": "e1114258bef8eaae7fade7b9c4fe7e6a8823e4340d273971ec69cbaeed3a1d13",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    40,
+    40
+   ],
+   "cl100k_base": [
+    40,
+    40
+   ]
+  },
+  {
+   "name": "pip-list-2",
+   "family": "pip-list",
+   "sha256": "aebbc2918a66d26164ca0fa772b96d9c744d716b34b24ec291255177a6fbcf1b",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "e6503330df03e447dac7975ce71a496e0fa97c8e9ef1508e6993e8a76a2ce9ac",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    40,
+    40
+   ],
+   "cl100k_base": [
+    39,
+    39
+   ]
+  },
+  {
+   "name": "pip-list-3",
+   "family": "pip-list",
+   "sha256": "d8fa5af8c7114faa9e1c98d5a09b5cd0b3dd15cea0fb739eec41a80885856df3",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "11ef1f3a66f760e7c19ad06efab4e25ad411fc12f151542c1f0ccfc04bb9286f",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    15,
+    15
+   ],
+   "cl100k_base": [
+    15,
+    15
+   ]
+  },
+  {
+   "name": "docker-ps-0",
+   "family": "docker-ps",
+   "sha256": "8e56bc628b2dd15982e7b4f572ab0a3b94782c9cfd49866f1fd0bfaae19fa4e8",
+   "path": "docker-ps",
+   "recall": true,
+   "facts": 4,
+   "facts_sha256": "1757bfd0b4ebfe0a1969badf6220d8abb42046c19ac6de6c109be51292c5eb63",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    4378,
+    2112
+   ],
+   "cl100k_base": [
+    4375,
+    2112
+   ]
+  },
+  {
+   "name": "docker-ps-1",
+   "family": "docker-ps",
+   "sha256": "7a292432daa1c8298af5833928518bce9831c9545b53ce29091e378c9a743112",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "4a99be65859288bba2ad8a78f5b49f1f5c563071461a0d95c1b560e49260e090",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    43,
+    43
+   ],
+   "cl100k_base": [
+    42,
+    42
+   ]
+  },
+  {
+   "name": "docker-ps-2",
+   "family": "docker-ps",
+   "sha256": "9fc2edeeb346b6c3fa1a944ed333be7a60682c8699eb5818b9b66c5a6753e395",
+   "path": "raw",
+   "recall": false,
+   "facts": 0,
+   "facts_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    18,
+    18
+   ],
+   "cl100k_base": [
+    17,
+    17
+   ]
+  },
+  {
+   "name": "docker-ps-3",
+   "family": "docker-ps",
+   "sha256": "e70b5260fa3df3c034d45aca76522e194ed953e5d54ca84cb74ae2be00e8621f",
+   "path": "docker-ps",
+   "recall": true,
+   "facts": 3,
+   "facts_sha256": "9016e15626840f6530b919af0fcb5e2c20988bcee8d61703d560a8778a877762",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    256,
+    165
+   ],
+   "cl100k_base": [
+    255,
+    165
+   ]
+  },
+  {
+   "name": "describe-0",
+   "family": "describe",
+   "sha256": "d49f719051d7880e498af8284570ffe457fe33f5e311a3ee99caecd73a6cdc90",
+   "path": "raw",
+   "recall": false,
+   "facts": 4,
+   "facts_sha256": "e1837f1b95e68089f176cbaec71e3be184912b00e62dfb9ca1126fe4e69ff29c",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    216,
+    216
+   ],
+   "cl100k_base": [
+    216,
+    216
+   ]
+  },
+  {
+   "name": "describe-1",
+   "family": "describe",
+   "sha256": "1e2b6139dfa3eee9188794c29967f1993341ff9eafdff8074b16e8da42b80ddd",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "e78ee7bd044b33e0f43caf37df9382b4fee4dd7505a4d66df7b1d4c8146ea140",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    41,
+    41
+   ],
+   "cl100k_base": [
+    41,
+    41
+   ]
+  },
+  {
+   "name": "describe-2",
+   "family": "describe",
+   "sha256": "2dad7c017409a7557cddd4b210aec238fee23aff82a41da65cf06158010ce1f3",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "762e2eb638bf7f5c9e5d5cabc30eacb2c678322c0fd41937d6448feb5b8d05f8",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    18,
+    18
+   ],
+   "cl100k_base": [
+    18,
+    18
+   ]
+  },
+  {
+   "name": "describe-3",
+   "family": "describe",
+   "sha256": "b89c38f99b3293a6c1be651f873968ef32e601b66646d6ba68587925cf5be859",
+   "path": "raw",
+   "recall": false,
+   "facts": 4,
+   "facts_sha256": "64b6bbb5cafdea8491b0458b0d2efb127ed85850675eb42c8454217f18ede2d3",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    25,
+    25
+   ],
+   "cl100k_base": [
+    26,
+    26
+   ]
+  },
+  {
+   "name": "terraform-0",
+   "family": "terraform",
+   "sha256": "a6737de860525b984249347785d6c72afdeee2be576bf892b4e4497de89301b2",
+   "path": "terraform-plan",
+   "recall": true,
+   "facts": 5,
+   "facts_sha256": "7bf1efe80d34d4925a6291c2c0966e6f65416dd75b57f3f319317810fe3c3d4d",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1361,
+    1082
+   ],
+   "cl100k_base": [
+    1361,
+    1082
+   ]
+  },
+  {
+   "name": "terraform-1",
+   "family": "terraform",
+   "sha256": "ca56675a8f15d75b0a4b92e710e795cc5babb0bf6f07fcf1f57da90fe73dd225",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "4a4b266b3fc1a8e9783bb5a6f8a513dd76897732dfc91f5a7022c705ad689814",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    40,
+    40
+   ],
+   "cl100k_base": [
+    40,
+    40
+   ]
+  },
+  {
+   "name": "terraform-2",
+   "family": "terraform",
+   "sha256": "016cf8c84f06456af2ec0f1866e01c39d69ecd581daddf619528719a31e3dbc8",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "facts_sha256": "2cd05bae3f4ad30e1cf6baea06f1e686e28e556371ee6edc7b2506b710f1432d",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    9,
+    9
+   ],
+   "cl100k_base": [
+    9,
+    9
+   ]
+  },
+  {
+   "name": "terraform-3",
+   "family": "terraform",
+   "sha256": "a477a3ff2767bd5a6223ebda7aa00272850747af271f79ea4dfbea0d6c13dc74",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "3279a59cb36cfeccada927cd1c2c78b3faa14f72e52831ba3ce168dbc15b6596",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    47,
+    47
+   ],
+   "cl100k_base": [
+    46,
+    46
+   ]
+  },
+  {
+   "name": "migrations-0",
+   "family": "migrations",
+   "sha256": "bc1190c7b1090a779b57a8a1b3bc9e0e61d83d380a745ca61700798462f1f8a4",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "704c67ee12d84ba19981ae956ce13ed077c879362f62333d0b2ee0359b93066b",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    4844,
+    4844
+   ],
+   "cl100k_base": [
+    4844,
+    4844
+   ]
+  },
+  {
+   "name": "migrations-1",
+   "family": "migrations",
+   "sha256": "8d8d2244e36044698d6e09845edf9e7668e5e0ed9c64e17106ceaf385c4708df",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "6c9a214d4d06511d767e29ec98f4f883373cd79162ae4be4255563590ed4812b",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    48,
+    48
+   ],
+   "cl100k_base": [
+    45,
+    45
+   ]
+  },
+  {
+   "name": "migrations-2",
+   "family": "migrations",
+   "sha256": "840ce85812725f893544c5e7695372c09aff170eb759286bf314614182d02e8a",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "facts_sha256": "0d8d501beeb015a2f742cfb089f8217a47b358ebd26f834b98766df1763a566e",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1812,
+    1812
+   ],
+   "cl100k_base": [
+    1962,
+    1962
+   ]
+  },
+  {
+   "name": "migrations-3",
+   "family": "migrations",
+   "sha256": "3e086966f02f57e8b029aea3190ef084c7a5904e4151ae681f17325a8ce3b2a5",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "aca8dd1554dc9c352dda05337e89796753ade9e437ecd309559f87839d2c889b",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    35,
+    35
+   ],
+   "cl100k_base": [
+    36,
+    36
+   ]
+  }
+ ]
+}

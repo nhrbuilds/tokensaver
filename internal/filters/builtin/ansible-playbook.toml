@@ -1,0 +1,12 @@
+[filters.ansible-playbook]
+description = "Remove decorative task banner padding and preserve host output"
+match_command = '\Aansible-playbook(?:[[:blank:]]|\z)'
+strip_ansi = true
+replace = [
+  { pattern = '(?m)^((?:PLAY|TASK|RUNNING HANDLER) \[[^\r\n]+\]|PLAY RECAP)[\t ]+[*]{4,}(\r?)$', replacement = "$1$2" },
+]
+
+[[tests.ansible-playbook]]
+name = "deployment recap"
+input = "TASK [reload cache] *************\nchanged: [worker-4]\nPLAY RECAP ******\nworker-4 : ok=3 changed=1 failed=0"
+expected = "TASK [reload cache]\nchanged: [worker-4]\nPLAY RECAP\nworker-4 : ok=3 changed=1 failed=0"

@@ -1,0 +1,18 @@
+[filters.ps]
+description = "Remove padding in process metrics without touching command arguments"
+match_command = '\Aps(?:[[:blank:]]|\z)'
+exclude_command = '[[:blank:]](?:--format|-o|--headers)'
+replace = [
+  { pattern = '(?m)^([^\s]+)[ \t]+([0-9]+)[ \t]+([0-9.]+)[ \t]+([0-9.]+)[ \t]+([0-9]+)[ \t]+([0-9]+)[ \t]+(\S+)[ \t]+([[:alpha:]<+]+)[ \t]+(\S+)[ \t]+([0-9:]+)[ \t]+', replacement = "$1 $2 $3 $4 $5 $6 $7 $8 $9 $10 " },
+  { pattern = '(?m)^[\t ]+([0-9]+[\t ])', replacement = "$1" },
+]
+
+[[tests.ps]]
+name = "command spacing"
+input = "    PID TTY CMD\n   1941 pts/7 echo a   b"
+expected = "    PID TTY CMD\n1941 pts/7 echo a   b"
+
+[[tests.ps]]
+name = "retain full command tail"
+input = "app   97  4.1  0.2  41100  1234 ?  Sl  12:01   0:00 helper --title 'a   b'"
+expected = "app 97 4.1 0.2 41100 1234 ? Sl 12:01 0:00 helper --title 'a   b'"

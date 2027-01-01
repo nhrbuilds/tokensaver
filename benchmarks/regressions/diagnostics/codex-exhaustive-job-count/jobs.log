@@ -1,0 +1,12 @@
+INFO job=1001 finished
+ERROR job=1031 code=E12 retrying
+INFO job=1050 finished
+INFO job=1100 finished
+ERROR job=1204 code=E40 retrying
+ERROR job=1388 code=E12 retrying
+INFO job=1400 finished
+ERROR job=1512 code=E77 retrying
+ERROR job=1700 code=E40 retrying
+INFO job=1800 finished
+ERROR job=1871 code=E12 retrying
+INFO job=1900 finished

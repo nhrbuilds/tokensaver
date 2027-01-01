@@ -1,0 +1,41 @@
+{
+  "json": {
+    "files": 120,
+    "corpus": "0a495927a207c0de17086a4e6752649bcafc0ae89e7ebd357c71a12c58473380",
+    "verified": 120,
+    "refused": 0,
+    "sensitive": 0,
+    "baseline": 60577,
+    "prepared": 3595,
+    "saved": 94.07,
+    "median": 93.68,
+    "smaller": 116,
+    "reached_90": 97
+  },
+  "toml": {
+    "files": 120,
+    "corpus": "36d93b29641c366ef6ac2907d8c6bbfebf79a8357c273d77d3fd960988b66c79",
+    "verified": 118,
+    "refused": 2,
+    "sensitive": 2,
+    "baseline": 126753,
+    "prepared": 13171,
+    "saved": 89.61,
+    "median": 91.24,
+    "smaller": 118,
+    "reached_90": 75
+  },
+  "yaml": {
+    "files": 120,
+    "corpus": "3bb948fdd2bcfc767dd6aa60c87d8a5d3324fc022b7f669cdedf9c0e032842be",
+    "verified": 120,
+    "refused": 0,
+    "sensitive": 0,
+    "baseline": 95542,
+    "prepared": 5811,
+    "saved": 93.92,
+    "median": 82.65,
+    "smaller": 118,
+    "reached_90": 36
+  }
+}

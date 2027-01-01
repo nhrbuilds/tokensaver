@@ -1,0 +1,328 @@
+{
+  "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+  "rows": [
+    {
+      "tools": [
+        "mcp_tool_call",
+        "mcp_tool_call"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 40366,
+      "cache_read": 34192,
+      "cache_write": null,
+      "output": 172,
+      "reasoning": 0,
+      "total": 40538,
+      "usd": null,
+      "task": 0,
+      "family": "stateful",
+      "focus": true,
+      "answer": "7,4|9,3|3",
+      "passed": false,
+      "format_ok": false
+    },
+    {
+      "tools": [
+        "command_execution"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 12437,
+      "cache_read": 11002,
+      "cache_write": null,
+      "output": 49,
+      "reasoning": 0,
+      "total": 12486,
+      "usd": null,
+      "task": 0,
+      "family": "stateful",
+      "focus": false,
+      "answer": "5,2|9,3|6",
+      "passed": false,
+      "format_ok": false
+    },
+    {
+      "tools": [
+        "command_execution"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 12428,
+      "cache_read": 6130,
+      "cache_write": null,
+      "output": 57,
+      "reasoning": 0,
+      "total": 12485,
+      "usd": null,
+      "task": 1,
+      "family": "stateful",
+      "focus": false,
+      "answer": "yes,no,no,yes,no,yes|0",
+      "passed": false,
+      "format_ok": false
+    },
+    {
+      "tools": [
+        "mcp_tool_call"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 17182,
+      "cache_read": 11265,
+      "cache_write": null,
+      "output": 84,
+      "reasoning": 0,
+      "total": 17266,
+      "usd": null,
+      "task": 1,
+      "family": "stateful",
+      "focus": true,
+      "answer": "no,no,no,yes,no,yes|0",
+      "passed": false,
+      "format_ok": false
+    },
+    {
+      "tools": [
+        "mcp_tool_call"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 17158,
+      "cache_read": 15467,
+      "cache_write": null,
+      "output": 86,
+      "reasoning": 0,
+      "total": 17244,
+      "usd": null,
+      "task": 2,
+      "family": "conditions",
+      "focus": true,
+      "answer": "0|12|16|too heavy for remote|5",
+      "passed": true,
+      "format_ok": true
+    },
+    {
+      "tools": [
+        "command_execution"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 12411,
+      "cache_read": 6119,
+      "cache_write": null,
+      "output": 59,
+      "reasoning": 0,
+      "total": 12470,
+      "usd": null,
+      "task": 2,
+      "family": "conditions",
+      "focus": false,
+      "answer": "0|12|16|too heavy for remote|5",
+      "passed": true,
+      "format_ok": true
+    },
+    {
+      "tools": [
+        "command_execution"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 12367,
+      "cache_read": 6107,
+      "cache_write": null,
+      "output": 56,
+      "reasoning": 0,
+      "total": 12423,
+      "usd": null,
+      "task": 3,
+      "family": "conditions",
+      "focus": false,
+      "answer": "deny|challenge|allow|deny|allow",
+      "passed": true,
+      "format_ok": true
+    },
+    {
+      "tools": [
+        "mcp_tool_call"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 17099,
+      "cache_read": 11215,
+      "cache_write": null,
+      "output": 83,
+      "reasoning": 0,
+      "total": 17182,
+      "usd": null,
+      "task": 3,
+      "family": "conditions",
+      "focus": true,
+      "answer": "deny|challenge|allow|deny|allow",
+      "passed": true,
+      "format_ok": true
+    },
+    {
+      "tools": [
+        "mcp_tool_call",
+        "mcp_tool_call"
+      ],
+      "repeats": 0,
+      "failed_tools": 1,
+      "input": 23256,
+      "cache_read": 16993,
+      "cache_write": null,
+      "output": 165,
+      "reasoning": 0,
+      "total": 23421,
+      "usd": null,
+      "task": 4,
+      "family": "exhaustive",
+      "focus": true,
+      "answer": "6|E12,E40,E77|1031,1388,1871",
+      "passed": true,
+      "format_ok": true
+    },
+    {
+      "tools": [
+        "command_execution"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 18590,
+      "cache_read": 6098,
+      "cache_write": null,
+      "output": 56,
+      "reasoning": 0,
+      "total": 18646,
+      "usd": null,
+      "task": 4,
+      "family": "exhaustive",
+      "focus": false,
+      "answer": "7|E12,E40,E77|1031,1388,1871",
+      "passed": false,
+      "format_ok": false
+    },
+    {
+      "tools": [
+        "command_execution"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 12439,
+      "cache_read": 6090,
+      "cache_write": null,
+      "output": 89,
+      "reasoning": 0,
+      "total": 12528,
+      "usd": null,
+      "task": 5,
+      "family": "exhaustive",
+      "focus": false,
+      "answer": "7|m01.py,m07.py,m13.py,m19.py,m25.py,m31.py,m37.py",
+      "passed": true,
+      "format_ok": true
+    },
+    {
+      "tools": [
+        "mcp_tool_call"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 17346,
+      "cache_read": 11185,
+      "cache_write": null,
+      "output": 216,
+      "reasoning": 65,
+      "total": 17562,
+      "usd": null,
+      "task": 5,
+      "family": "exhaustive",
+      "focus": true,
+      "answer": "7|m01.py,m07.py,m13.py,m19.py,m25.py,m31.py,m37.py",
+      "passed": true,
+      "format_ok": true
+    },
+    {
+      "tools": [
+        "mcp_tool_call"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 16915,
+      "cache_read": 15364,
+      "cache_write": null,
+      "output": 71,
+      "reasoning": 0,
+      "total": 16986,
+      "usd": null,
+      "task": 6,
+      "family": "small",
+      "focus": true,
+      "answer": "90",
+      "passed": true,
+      "format_ok": true
+    },
+    {
+      "tools": [
+        "command_execution",
+        "command_execution"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 18468,
+      "cache_read": 12222,
+      "cache_write": null,
+      "output": 97,
+      "reasoning": 0,
+      "total": 18565,
+      "usd": null,
+      "task": 6,
+      "family": "small",
+      "focus": false,
+      "answer": "90",
+      "passed": true,
+      "format_ok": true
+    },
+    {
+      "tools": [
+        "command_execution"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 12238,
+      "cache_read": 6079,
+      "cache_write": null,
+      "output": 42,
+      "reasoning": 0,
+      "total": 12280,
+      "usd": null,
+      "task": 7,
+      "family": "small",
+      "focus": false,
+      "answer": "3,12",
+      "passed": true,
+      "format_ok": true
+    },
+    {
+      "tools": [
+        "mcp_tool_call"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 16936,
+      "cache_read": 15382,
+      "cache_write": null,
+      "output": 73,
+      "reasoning": 0,
+      "total": 17009,
+      "usd": null,
+      "task": 7,
+      "family": "small",
+      "focus": true,
+      "answer": "3,12",
+      "passed": true,
+      "format_ok": true
+    }
+  ]
+}

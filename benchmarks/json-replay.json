@@ -1,0 +1,40 @@
+{
+  "encoding": "o200k_base",
+  "files": 185,
+  "corpus": "c606dd4b9f56ff3db7535657f34dfd51c0c99105f1228f68564e8a9b9719114e",
+  "verified": 123,
+  "tokens": {
+    "full_result": 68592,
+    "jq_result": 2684,
+    "separate_results": 2766,
+    "combined_result": 2684,
+    "separate_exchanges": 6702,
+    "combined_exchange": 5267
+  },
+  "comparisons": {
+    "combined_result_vs_full_result": {
+      "saved_percent": 96.09,
+      "median_saved_percent": 94.97,
+      "smaller": 123,
+      "saved_90": 122
+    },
+    "combined_result_vs_jq_result": {
+      "saved_percent": 0.0,
+      "median_saved_percent": 0.0,
+      "smaller": 0,
+      "saved_90": 0
+    },
+    "combined_result_vs_separate_results": {
+      "saved_percent": 2.96,
+      "median_saved_percent": 3.45,
+      "smaller": 82,
+      "saved_90": 0
+    },
+    "combined_exchange_vs_separate_exchanges": {
+      "saved_percent": 21.41,
+      "median_saved_percent": 19.67,
+      "smaller": 123,
+      "saved_90": 0
+    }
+  }
+}

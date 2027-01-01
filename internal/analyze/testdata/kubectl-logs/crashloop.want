@@ -1,0 +1,6 @@
+2026-12-24T01:40:01 level=info msg="request served" path=/health status=200
+  (×50 similar)
+2026-12-24T01:41:00 level=error msg="connection refused" dsn=postgres://db:5432/shop
+panic: runtime error: invalid memory address or nil pointer dereference
+2026-12-24T01:42:01 level=info msg="request served" path=/health status=200
+  (×30 similar)

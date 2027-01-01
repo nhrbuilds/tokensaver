@@ -1,0 +1,567 @@
+{
+  "encoding": "o200k_base",
+  "radius": 80,
+  "bundles": {
+    "queries": 47,
+    "matches": 697,
+    "before": 671738,
+    "after": 40672,
+    "saved_percent": 93.95,
+    "median_saved_percent": 92.21,
+    "smaller": 47,
+    "larger": 0,
+    "saved_90": 33
+  },
+  "locations": {
+    "queries": 47,
+    "matches": 697,
+    "before": 12785,
+    "after": 40672,
+    "saved_percent": -218.12,
+    "median_saved_percent": -269.01,
+    "smaller": 0,
+    "larger": 47,
+    "saved_90": 0
+  },
+  "mixed": {
+    "queries": 48,
+    "matches": 19042,
+    "before": 1176287,
+    "after": 403790,
+    "saved_percent": 65.67,
+    "median_saved_percent": 24.16,
+    "smaller": 40,
+    "larger": 0,
+    "saved_90": 3
+  },
+  "queries": [
+    {
+      "pattern": "throw ",
+      "discovery": 152,
+      "regular": 30858,
+      "rg": 224568,
+      "mixed": 50934
+    },
+    {
+      "pattern": "new Error(",
+      "discovery": 152,
+      "regular": 12481,
+      "rg": 194527,
+      "mixed": 26034
+    },
+    {
+      "pattern": "module.exports",
+      "discovery": 0,
+      "regular": 89499,
+      "rg": 91777,
+      "mixed": 89499
+    },
+    {
+      "pattern": "async ",
+      "discovery": 44,
+      "regular": 9546,
+      "rg": 82473,
+      "mixed": 12505
+    },
+    {
+      "pattern": "Promise.all(",
+      "discovery": 22,
+      "regular": 1320,
+      "rg": 46817,
+      "mixed": 1552
+    },
+    {
+      "pattern": "process.env",
+      "discovery": 66,
+      "regular": 2329,
+      "rg": 62213,
+      "mixed": 3827
+    },
+    {
+      "pattern": "require(",
+      "discovery": 46,
+      "regular": 37574,
+      "rg": 124630,
+      "mixed": 39832
+    },
+    {
+      "pattern": "return null",
+      "discovery": 54,
+      "regular": 1763,
+      "rg": 79661,
+      "mixed": 2395
+    }
+  ],
+  "rows": [
+    {
+      "path": "node_modules/diff/dist/diff.min.js",
+      "pattern": "throw ",
+      "matches": 12,
+      "rg": 8422,
+      "locations": 204,
+      "cli": 666,
+      "tokensaver": 666,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/commonjs/index.min.js",
+      "pattern": "throw ",
+      "matches": 50,
+      "rg": 31419,
+      "locations": 899,
+      "cli": 2604,
+      "tokensaver": 2604,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/esm/index.min.js",
+      "pattern": "throw ",
+      "matches": 50,
+      "rg": 29546,
+      "locations": 899,
+      "cli": 2606,
+      "tokensaver": 2606,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/isexe/dist/commonjs/index.min.js",
+      "pattern": "throw ",
+      "matches": 5,
+      "rg": 1076,
+      "locations": 87,
+      "cli": 387,
+      "tokensaver": 387,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/isexe/dist/esm/index.min.js",
+      "pattern": "throw ",
+      "matches": 5,
+      "rg": 651,
+      "locations": 87,
+      "cli": 357,
+      "tokensaver": 357,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/commonjs/browser/index.min.js",
+      "pattern": "throw ",
+      "matches": 19,
+      "rg": 6933,
+      "locations": 380,
+      "cli": 920,
+      "tokensaver": 920,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/commonjs/index.min.js",
+      "pattern": "throw ",
+      "matches": 19,
+      "rg": 6932,
+      "locations": 361,
+      "cli": 919,
+      "tokensaver": 919,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/commonjs/node/index.min.js",
+      "pattern": "throw ",
+      "matches": 19,
+      "rg": 6950,
+      "locations": 380,
+      "cli": 922,
+      "tokensaver": 922,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/esm/browser/index.min.js",
+      "pattern": "throw ",
+      "matches": 19,
+      "rg": 6781,
+      "locations": 379,
+      "cli": 922,
+      "tokensaver": 922,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/esm/index.min.js",
+      "pattern": "throw ",
+      "matches": 19,
+      "rg": 6817,
+      "locations": 360,
+      "cli": 920,
+      "tokensaver": 920,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/esm/node/index.min.js",
+      "pattern": "throw ",
+      "matches": 19,
+      "rg": 6804,
+      "locations": 379,
+      "cli": 922,
+      "tokensaver": 922,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/tar/dist/commonjs/index.min.js",
+      "pattern": "throw ",
+      "matches": 67,
+      "rg": 35433,
+      "locations": 1206,
+      "cli": 3827,
+      "tokensaver": 3866,
+      "pages": 2
+    },
+    {
+      "path": "node_modules/tar/dist/esm/index.min.js",
+      "pattern": "throw ",
+      "matches": 67,
+      "rg": 29737,
+      "locations": 1206,
+      "cli": 3873,
+      "tokensaver": 3913,
+      "pages": 2
+    },
+    {
+      "path": "node_modules/diff/dist/diff.min.js",
+      "pattern": "new Error(",
+      "matches": 10,
+      "rg": 8422,
+      "locations": 170,
+      "cli": 573,
+      "tokensaver": 573,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/commonjs/index.min.js",
+      "pattern": "new Error(",
+      "matches": 28,
+      "rg": 31419,
+      "locations": 503,
+      "cli": 1766,
+      "tokensaver": 1766,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/esm/index.min.js",
+      "pattern": "new Error(",
+      "matches": 28,
+      "rg": 29546,
+      "locations": 503,
+      "cli": 1767,
+      "tokensaver": 1767,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/isexe/dist/commonjs/index.min.js",
+      "pattern": "new Error(",
+      "matches": 1,
+      "rg": 1076,
+      "locations": 17,
+      "cli": 105,
+      "tokensaver": 105,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/isexe/dist/esm/index.min.js",
+      "pattern": "new Error(",
+      "matches": 1,
+      "rg": 651,
+      "locations": 17,
+      "cli": 105,
+      "tokensaver": 105,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/commonjs/browser/index.min.js",
+      "pattern": "new Error(",
+      "matches": 7,
+      "rg": 6933,
+      "locations": 140,
+      "cli": 540,
+      "tokensaver": 540,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/commonjs/index.min.js",
+      "pattern": "new Error(",
+      "matches": 7,
+      "rg": 6932,
+      "locations": 133,
+      "cli": 539,
+      "tokensaver": 539,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/commonjs/node/index.min.js",
+      "pattern": "new Error(",
+      "matches": 7,
+      "rg": 6950,
+      "locations": 140,
+      "cli": 540,
+      "tokensaver": 540,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/esm/browser/index.min.js",
+      "pattern": "new Error(",
+      "matches": 7,
+      "rg": 6781,
+      "locations": 140,
+      "cli": 541,
+      "tokensaver": 541,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/esm/index.min.js",
+      "pattern": "new Error(",
+      "matches": 7,
+      "rg": 6817,
+      "locations": 133,
+      "cli": 540,
+      "tokensaver": 540,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/esm/node/index.min.js",
+      "pattern": "new Error(",
+      "matches": 7,
+      "rg": 6804,
+      "locations": 140,
+      "cli": 541,
+      "tokensaver": 541,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/tar/dist/commonjs/index.min.js",
+      "pattern": "new Error(",
+      "matches": 47,
+      "rg": 35433,
+      "locations": 846,
+      "cli": 2871,
+      "tokensaver": 2910,
+      "pages": 2
+    },
+    {
+      "path": "node_modules/tar/dist/esm/index.min.js",
+      "pattern": "new Error(",
+      "matches": 47,
+      "rg": 29737,
+      "locations": 846,
+      "cli": 2895,
+      "tokensaver": 2934,
+      "pages": 2
+    },
+    {
+      "path": "node_modules/glob/dist/commonjs/index.min.js",
+      "pattern": "async ",
+      "matches": 19,
+      "rg": 23224,
+      "locations": 342,
+      "cli": 1262,
+      "tokensaver": 1262,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/esm/index.min.js",
+      "pattern": "async ",
+      "matches": 19,
+      "rg": 21948,
+      "locations": 342,
+      "cli": 1263,
+      "tokensaver": 1263,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/tar/dist/commonjs/index.min.js",
+      "pattern": "async ",
+      "matches": 3,
+      "rg": 12492,
+      "locations": 54,
+      "cli": 195,
+      "tokensaver": 195,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/tar/dist/esm/index.min.js",
+      "pattern": "async ",
+      "matches": 3,
+      "rg": 10933,
+      "locations": 54,
+      "cli": 195,
+      "tokensaver": 195,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/commonjs/index.min.js",
+      "pattern": "Promise.all(",
+      "matches": 1,
+      "rg": 23224,
+      "locations": 19,
+      "cli": 105,
+      "tokensaver": 105,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/esm/index.min.js",
+      "pattern": "Promise.all(",
+      "matches": 1,
+      "rg": 21948,
+      "locations": 19,
+      "cli": 105,
+      "tokensaver": 105,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/commonjs/index.min.js",
+      "pattern": "process.env",
+      "matches": 3,
+      "rg": 8195,
+      "locations": 57,
+      "cli": 105,
+      "tokensaver": 105,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/esm/index.min.js",
+      "pattern": "process.env",
+      "matches": 3,
+      "rg": 7598,
+      "locations": 57,
+      "cli": 105,
+      "tokensaver": 105,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/isexe/dist/commonjs/index.min.js",
+      "pattern": "process.env",
+      "matches": 2,
+      "rg": 1076,
+      "locations": 38,
+      "cli": 179,
+      "tokensaver": 179,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/isexe/dist/esm/index.min.js",
+      "pattern": "process.env",
+      "matches": 2,
+      "rg": 651,
+      "locations": 38,
+      "cli": 187,
+      "tokensaver": 187,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/tar/dist/commonjs/index.min.js",
+      "pattern": "process.env",
+      "matches": 6,
+      "rg": 22941,
+      "locations": 113,
+      "cli": 422,
+      "tokensaver": 422,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/tar/dist/esm/index.min.js",
+      "pattern": "process.env",
+      "matches": 6,
+      "rg": 18804,
+      "locations": 113,
+      "cli": 434,
+      "tokensaver": 434,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/commonjs/index.min.js",
+      "pattern": "require(",
+      "matches": 9,
+      "rg": 23224,
+      "locations": 162,
+      "cli": 285,
+      "tokensaver": 285,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/isexe/dist/commonjs/index.min.js",
+      "pattern": "require(",
+      "matches": 5,
+      "rg": 1076,
+      "locations": 88,
+      "cli": 194,
+      "tokensaver": 194,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/lru-cache/dist/commonjs/node/index.min.js",
+      "pattern": "require(",
+      "matches": 1,
+      "rg": 6950,
+      "locations": 19,
+      "cli": 93,
+      "tokensaver": 93,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/tar/dist/commonjs/index.min.js",
+      "pattern": "require(",
+      "matches": 34,
+      "rg": 35433,
+      "locations": 609,
+      "cli": 1640,
+      "tokensaver": 1640,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/diff/dist/diff.min.js",
+      "pattern": "return null",
+      "matches": 2,
+      "rg": 8422,
+      "locations": 34,
+      "cli": 139,
+      "tokensaver": 139,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/commonjs/index.min.js",
+      "pattern": "return null",
+      "matches": 1,
+      "rg": 23224,
+      "locations": 18,
+      "cli": 110,
+      "tokensaver": 110,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/glob/dist/esm/index.min.js",
+      "pattern": "return null",
+      "matches": 1,
+      "rg": 21948,
+      "locations": 18,
+      "cli": 110,
+      "tokensaver": 110,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/tar/dist/commonjs/index.min.js",
+      "pattern": "return null",
+      "matches": 1,
+      "rg": 12492,
+      "locations": 18,
+      "cli": 110,
+      "tokensaver": 110,
+      "pages": 1
+    },
+    {
+      "path": "node_modules/tar/dist/esm/index.min.js",
+      "pattern": "return null",
+      "matches": 1,
+      "rg": 10933,
+      "locations": 18,
+      "cli": 109,
+      "tokensaver": 109,
+      "pages": 1
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "before": {
+    "python": "3.14.10",
+    "modules": 86,
+    "corpus": "49ffcd8c4fe7ff30b79ce8f5e41a2631af16b232240432037a8760896c5739bb",
+    "named": {
+      "questions": 430,
+      "complete": 0,
+      "complete_and_smaller": 0,
+      "at_least_90": 0,
+      "fallbacks": {
+        "budget": 3,
+        "missing expected code": 426,
+        "sensitive": 1
+      },
+      "full_file_tokens": 5565303,
+      "tokens_including_fallbacks": 5752922,
+      "saved_percent": -3.37,
+      "median_percent_including_fallbacks": -3.38
+    }
+  },
+  "after": {
+    "python": "3.14.10",
+    "modules": 86,
+    "corpus": "49ffcd8c4fe7ff30b79ce8f5e41a2631af16b232240432037a8760896c5739bb",
+    "named": {
+      "questions": 430,
+      "complete": 426,
+      "complete_and_smaller": 426,
+      "at_least_90": 188,
+      "fallbacks": {
+        "budget": 3,
+        "sensitive": 1
+      },
+      "full_file_tokens": 5565303,
+      "tokens_including_fallbacks": 751267,
+      "saved_percent": 86.5,
+      "median_percent_including_fallbacks": 88.06
+    }
+  }
+}

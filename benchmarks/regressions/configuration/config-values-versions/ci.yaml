@@ -1,0 +1,25 @@
+jobs:
+  unit:
+    steps:
+      - run: check
+        env:
+          QUEUE_VERSION: '3.7.1'
+      - run: verify
+        env:
+          QUEUE_VERSION: '3.7.3'
+  integration:
+    steps:
+      - run: check
+        env:
+          QUEUE_VERSION: '3.7.1'
+      - run: verify
+        env:
+          QUEUE_VERSION: '3.7.4'
+  staging:
+    steps:
+      - run: check
+        env:
+          QUEUE_VERSION: '3.7.1'
+      - run: verify
+        env:
+          QUEUE_VERSION: '3.7.2'

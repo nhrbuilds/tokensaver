@@ -1,0 +1,1 @@
+Inspect bundle.js. For EVERY register("shipment",...) call, return the second argument and the numeric timeout in source order. Use the format name:timeout|name:timeout without quotes or extra text. Read only this file. No edits, network or other files.

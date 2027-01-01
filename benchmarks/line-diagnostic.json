@@ -1,0 +1,62 @@
+[
+  {
+    "tools": [],
+    "repeats": 0,
+    "failed_tools": 0,
+    "input": 21477,
+    "cache_read": 11648,
+    "cache_write": null,
+    "output": 858,
+    "reasoning": 629,
+    "total": 22335,
+    "usd": null,
+    "case": "delay-units",
+    "agent": "codex",
+    "model": "gpt-6-luna",
+    "effort": "medium",
+    "enabled": true,
+    "files": 5,
+    "matches": [
+      "delay_s",
+      "isinstance"
+    ],
+    "fixture": "895b3eadd8608825ca5a54ad98065a9d2d631134b6272e716c529507211a33e4",
+    "prompt_bytes": 2384,
+    "applied": true,
+    "failure": null,
+    "exact_bytes": false,
+    "passed": true
+  },
+  {
+    "tools": [
+      "command_execution",
+      "command_execution",
+      "file_change"
+    ],
+    "repeats": 0,
+    "failed_tools": 0,
+    "input": 87321,
+    "cache_read": 76285,
+    "cache_write": null,
+    "output": 1053,
+    "reasoning": 229,
+    "total": 88374,
+    "usd": null,
+    "case": "delay-units",
+    "agent": "codex",
+    "model": "gpt-6-luna",
+    "effort": "medium",
+    "enabled": false,
+    "files": 5,
+    "matches": [
+      "delay_s",
+      "isinstance"
+    ],
+    "fixture": "895b3eadd8608825ca5a54ad98065a9d2d631134b6272e716c529507211a33e4",
+    "prompt_bytes": 902,
+    "applied": true,
+    "failure": null,
+    "exact_bytes": false,
+    "passed": true
+  }
+]

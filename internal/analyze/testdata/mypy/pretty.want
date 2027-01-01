@@ -1,0 +1,20 @@
+m.py:2:12,4:12,6:12,8:12,10:12,12:12,14:12,16:12: error: Incompatible return value type (got "int", expected "str")  [return-value]
+      @ |     return a
+m.py:17:1: error: Cannot find implementation or library stub for module named "nothing_here"  [import-not-found]
+      17 | import nothing_here
+m.py:17:1: note: See https://mypy.readthedocs.io/en/stable/running_mypy.html#missing-imports
+m.py:18:1: error: Cannot find implementation or library stub for module named "other_missing"  [import-not-found]
+      18 | import other_missing
+m.py:26:1: error: No overload variant of "g" matches argument type "float"  [call-overload]
+      26 | g(1.5)
+m.py:26:1: note: Possible overload variants:
+m.py:26:1: note:     def g(a: int) -> int
+m.py:26:1: note:     def g(a: str) -> str
+m.py:27:1: error: No overload variant of "g" matches argument type "float"  [call-overload]
+      27 | g(2.5)
+m.py:27:1: note: Possible overload variants:
+m.py:27:1: note:     def g(a: int) -> int
+m.py:27:1: note:     def g(a: str) -> str
+m.py:28:10: error: Incompatible types in assignment (expression has type "str", variable has type "int")  [assignment]
+      28 | z: int = "s"
+Found 13 errors in 1 file (checked 1 source file)

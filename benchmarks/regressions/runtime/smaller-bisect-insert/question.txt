@@ -1,0 +1,1 @@
+Use the pure Python definitions in bisect.py. Given a=['a','bb','cc','ddd'], call insort_left(a,'xy',lo=2,key=len), then bisect_left(a,2,key=len). Return just the updated array items joined by commas, the second call's result and the exact error message from bisect_left(a,2,lo=-1), separated by | without padding.

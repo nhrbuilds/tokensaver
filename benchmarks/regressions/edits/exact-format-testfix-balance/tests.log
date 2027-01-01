@@ -1,0 +1,11 @@
+INFO module 0 finished successfully
+INFO module 1 finished successfully
+INFO module 2 finished successfully
+INFO module 3 finished successfully
+INFO module 4 finished successfully
+INFO module 5 finished successfully
+FAILED test_balance at billing.py:2 — requirement: subtract count times fee from the starting price
+INFO module 6 finished successfully
+INFO module 7 finished successfully
+INFO module 8 finished successfully
+INFO module 9 finished successfully

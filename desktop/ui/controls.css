@@ -1,0 +1,137 @@
+.dropdown {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  min-width: 0;
+  height: var(--control-height);
+  margin-top: 7px;
+  padding: 0 12px;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+}
+.dropdown:hover,
+.dropdown[aria-expanded='true'] {
+  border-color: var(--muted);
+  background: var(--paper);
+}
+.dropdown::after {
+  content: '';
+  flex: none;
+  width: 6px;
+  height: 6px;
+  margin: -3px 2px 0 auto;
+  border: solid var(--muted);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.dropdown.opens-up::after {
+  transform: rotate(225deg);
+  margin-top: 3px;
+}
+.choice-text {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.choice-menu {
+  position: fixed;
+  inset: auto;
+  z-index: 10000;
+  margin: 0;
+  padding: 4px;
+  width: max-content;
+  max-width: calc(100vw - 20px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 8px 28px #19182524;
+  font: 500 14px/1.4 Space, sans-serif;
+  user-select: none;
+}
+.choice-menu [role='option'] {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 10px;
+  min-height: 35px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.choice-menu .highlight {
+  background: var(--hover);
+}
+.choice-menu [aria-disabled='true'] {
+  color: var(--muted);
+  cursor: default;
+}
+.choice-menu [role='option']::after,
+input[type='checkbox']::before {
+  content: '';
+  flex: none;
+  width: 5px;
+  height: 9px;
+  border: solid transparent;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-1px) rotate(45deg);
+}
+.choice-menu [role='option']::after {
+  margin: 0 2px 0 auto;
+}
+.choice-menu [aria-selected='true']::after {
+  border-color: var(--focus);
+}
+
+/* Keep the form control's label, keyboard and mixed-state semantics. */
+input[type='checkbox'] {
+  appearance: none;
+  display: inline-grid;
+  place-items: center;
+  vertical-align: middle;
+  width: 17px;
+  height: 17px;
+  padding: 0;
+  margin: 0 8px 0 0;
+  border: 1px solid var(--muted);
+  border-radius: 5px;
+  background: var(--paper);
+  cursor: pointer;
+}
+input[type='checkbox']:is(:checked, :indeterminate) {
+  background: var(--signal);
+  border-color: var(--signal);
+}
+input[type='checkbox']:checked::before {
+  border-color: #191825;
+}
+input[type='checkbox']:indeterminate::before {
+  width: 9px;
+  height: 2px;
+  border: 0;
+  background: #191825;
+  transform: none;
+}
+input[type='checkbox']:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+@media (forced-colors: active) {
+  .choice-menu .highlight {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+  input[type='checkbox'] {
+    appearance: auto;
+  }
+  input[type='checkbox']::before {
+    content: none;
+  }
+}

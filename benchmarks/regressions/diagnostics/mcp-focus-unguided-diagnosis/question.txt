@@ -1,0 +1,1 @@
+Diagnose the failure in shipping.log using shipping.py, plans.json and delivery.md. Give the failed case name, plan, required comparison operator for free shipping, and the correct fees at 3499, 3500 and 3501 for that plan. Return only case|plan|operator|fee1|fee2|fee3 with no spaces.

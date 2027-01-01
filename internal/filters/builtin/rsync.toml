@@ -1,0 +1,12 @@
+[filters.rsync]
+description = "Summarize idle transfers only when the complete stats block contains no changes"
+match_command = '\Arsync(?:[[:blank:]]|\z)'
+exclude_command = '[[:blank:]]--(?:out-format|log-format|stats|itemize-changes|dry-run)'
+match_output = [
+  { pattern = '\A(?:sending|receiving) incremental file list\r?\n(?:\./\r?\n)?\r?\nsent [0-9,]+ bytes  received [0-9,]+ bytes  [0-9,]+\.[0-9]+ bytes/sec\r?\ntotal size is [0-9,]+  speedup is [0-9]+\.[0-9]+\r?\n?\z', message = "ok (synced)" },
+]
+
+[[tests.rsync]]
+name = "transfer with a deletion"
+input = "receiving incremental file list\ndeleting reports/march.csv\nsent 81 bytes  received 48 bytes  20.11 bytes/sec"
+expected = "receiving incremental file list\ndeleting reports/march.csv\nsent 81 bytes  received 48 bytes  20.11 bytes/sec"

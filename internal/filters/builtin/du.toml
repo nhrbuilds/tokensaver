@@ -1,0 +1,12 @@
+[filters.du]
+description = "Remove padding before numeric sizes and retain the exact pathname suffix"
+match_command = '\Adu(?:[[:blank:]]|\z)'
+exclude_command = '[[:blank:]](?:--null|-\w*0)'
+replace = [
+  { pattern = '(?m)^[\t ]+([0-9]+(?:\.[0-9]+)?[KMGTPE]?\t)', replacement = "$1" },
+]
+
+[[tests.du]]
+name = "size and whitespace in file names"
+input = "   27M\tbackup   files\n16\t  leading space"
+expected = "27M\tbackup   files\n16\t  leading space"

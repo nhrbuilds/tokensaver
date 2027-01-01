@@ -1,0 +1,1 @@
+count|distinct codes sorted joined by commas|E12 job numbers in file order separated by | without spaces

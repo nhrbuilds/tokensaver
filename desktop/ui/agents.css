@@ -1,0 +1,128 @@
+#agents > h2 {
+  margin-top: 0;
+  font-size: 21px;
+}
+#agents #agent-help {
+  margin: 6px 0 18px;
+  font-size: 14px;
+}
+#agent-help .local-note {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+#agent-steps {
+  max-width: none;
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+#agent-steps strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+#agent-list .agent-row button {
+  min-width: 118px;
+  flex: none;
+}
+#agent-list .agent-row p {
+  line-height: 1.45;
+}
+#agent-list .agent-row .state,
+#agent-list .agent-row .configured {
+  display: inline-block;
+}
+#enable-dialog h3 {
+  margin: 12px 0 4px;
+  font-size: 15px;
+}
+#enable-dialog #agent-title {
+  margin-bottom: 14px;
+}
+#enable-dialog code {
+  font-size: 12px;
+  user-select: text;
+}
+#enable-dialog #after-setup,
+#enable-dialog #existing-settings {
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+#agent-test .snippet {
+  margin-top: 14px;
+}
+#enable-dialog #agent-prompt {
+  font-size: 15px;
+  padding: 12px 16px 16px;
+  overflow-wrap: anywhere;
+  user-select: text;
+  color: var(--ink);
+}
+#enable-dialog .actions {
+  flex-wrap: wrap;
+}
+#agent-restart {
+  padding-left: 20px;
+  color: var(--text);
+  font-size: 13px;
+}
+#agent-restart li {
+  margin-bottom: 4px;
+}
+#setup-profile {
+  margin-top: 14px;
+}
+#config-preview summary {
+  cursor: pointer;
+  color: var(--focus);
+  font-size: 13px;
+  font-weight: 600;
+  padding-block: 6px;
+}
+#config-preview .snippet {
+  margin-block: 8px;
+}
+#enable-dialog #config-path {
+  margin: 6px 0;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+#enable-dialog #config-details {
+  padding: 0;
+  margin-bottom: 10px;
+}
+#enable-dialog #permission {
+  padding-bottom: 0;
+  overflow-wrap: anywhere;
+}
+#enable-dialog #change-folder {
+  font-size: 13px;
+  padding: 6px 10px;
+  margin-left: -10px;
+  color: var(--focus);
+}
+#enable-dialog #after-setup {
+  overflow-wrap: anywhere;
+}
+#enable-dialog .actions {
+  gap: 8px;
+  align-items: center;
+}
+#enable-dialog .actions button {
+  height: var(--control-height);
+  padding: 0 13px;
+}
+#enable-dialog #save-instead {
+  margin-right: auto;
+  color: var(--focus);
+  padding-inline: 10px;
+}
+#setup-error {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--alert);
+  color: var(--warn);
+  overflow-wrap: anywhere;
+  margin-top: 12px;
+}

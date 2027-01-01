@@ -1,0 +1,178 @@
+[
+  {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "family": "build",
+    "task": 6,
+    "repeat": 0,
+    "enabled": true,
+    "first_input": 5177,
+    "input_including_cache": 29732,
+    "input_uncached": 11556,
+    "output": 134,
+    "reasoning": 613,
+    "reported_cost": 0,
+    "steps": 3,
+    "calls": [
+      [
+        "read",
+        "completed"
+      ],
+      [
+        "grep",
+        "completed"
+      ]
+    ],
+    "mcp_calls": 0,
+    "mcp_errors": 0,
+    "used_mcp": false,
+    "format_ok": true,
+    "passed": true,
+    "seconds": 23.56,
+    "mode": "optional"
+  },
+  {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "family": "build",
+    "task": 6,
+    "repeat": 0,
+    "enabled": false,
+    "first_input": 5123,
+    "input_including_cache": 36116,
+    "input_uncached": 12564,
+    "output": 185,
+    "reasoning": 674,
+    "reported_cost": 0,
+    "steps": 4,
+    "calls": [
+      [
+        "glob",
+        "completed"
+      ],
+      [
+        "read",
+        "completed"
+      ],
+      [
+        "read",
+        "completed"
+      ]
+    ],
+    "mcp_calls": 0,
+    "mcp_errors": 0,
+    "used_mcp": false,
+    "format_ok": true,
+    "passed": true,
+    "seconds": 15.85,
+    "mode": "native"
+  },
+  {
+    "model": "opencode/mimo-v2.6-flash-free",
+    "family": "test-fix",
+    "task": 1,
+    "repeat": 0,
+    "enabled": false,
+    "first_input": 4984,
+    "input_including_cache": 24852,
+    "input_uncached": 10452,
+    "output": 201,
+    "reasoning": 90,
+    "reported_cost": 0,
+    "steps": 3,
+    "calls": [
+      [
+        "glob",
+        "completed"
+      ],
+      [
+        "glob",
+        "completed"
+      ],
+      [
+        "read",
+        "completed"
+      ],
+      [
+        "read",
+        "completed"
+      ]
+    ],
+    "mcp_calls": 0,
+    "mcp_errors": 0,
+    "used_mcp": false,
+    "format_ok": false,
+    "passed": false,
+    "seconds": 13.27,
+    "mode": "native"
+  },
+  {
+    "model": "opencode/mimo-v2.6-flash-free",
+    "family": "test-fix",
+    "task": 1,
+    "repeat": 0,
+    "enabled": true,
+    "first_input": 5028,
+    "input_including_cache": 115363,
+    "input_uncached": 13091,
+    "output": 429,
+    "reasoning": 1359,
+    "reported_cost": 0,
+    "steps": 9,
+    "calls": [
+      [
+        "glob",
+        "completed"
+      ],
+      [
+        "shell",
+        "completed"
+      ],
+      [
+        "read",
+        "completed"
+      ],
+      [
+        "read",
+        "completed"
+      ],
+      [
+        "read",
+        "completed"
+      ],
+      [
+        "execute",
+        "completed"
+      ],
+      [
+        "execute",
+        "completed"
+      ],
+      [
+        "execute",
+        "completed"
+      ],
+      [
+        "execute",
+        "completed"
+      ],
+      [
+        "execute",
+        "completed"
+      ]
+    ],
+    "mcp_calls": 6,
+    "mcp_errors": 3,
+    "used_mcp": true,
+    "format_ok": false,
+    "passed": true,
+    "seconds": 66.23,
+    "mode": "optional"
+  },
+  {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "family": "build",
+    "task": 6,
+    "mode": "preload",
+    "failure": "provider.free-limit",
+    "seconds": 2.53
+  }
+]

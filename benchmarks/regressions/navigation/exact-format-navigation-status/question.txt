@@ -1,0 +1,1 @@
+In client.ts what status and fallback string does loadProfile handle? Reply with the two fields separated by one space, no labels.

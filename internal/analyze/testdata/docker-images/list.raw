@@ -1,0 +1,20 @@
+IMAGE                                           ID             DISK USAGE   CONTENT SIZE   EXTRA
+registry.example/svc:latest     abcdef123456       66.1MB             0B   U    
+registry.example/svc:latest        abcdef123456        283MB             0B   U    
+registry.example/svc:latest   abcdef123456        239MB             0B   U    
+tools/mail:v1.24                           abcdef123456       29.4MB             0B   U    
+caddy:2-alpine                                  abcdef123456       65.3MB             0B   U    
+coollabsio/coolify-helper:1.0.19                abcdef123456        517MB             0B        
+coollabsio/coolify:4.7.13                       abcdef123456        609MB             0B   U    
+coollabsio/sentinel:1.1.10                      abcdef123456       38.1MB             0B   U    
+exparo-api:latest                               abcdef123456        236MB             0B   U    
+exparo-website:latest                           abcdef123456       49.4MB             0B   U    
+mongo:7                                         abcdef123456        867MB             0B   U    
+postgres:15-alpine                              abcdef123456        305MB             0B   U    
+redis:7-alpine                                  abcdef123456       39.6MB             0B   U    
+webalza-cleaner:latest                          abcdef123456        252MB             0B   U    
+webalza-email-webhook:latest                    abcdef123456        326MB             0B   U    
+webalza-mailer:latest                           abcdef123456        338MB             0B   U    
+webalza-server:simulation                       abcdef123456       1.01GB             0B   U    
+webalza-whatsapp:latest                         abcdef123456        327MB             0B   U    
+zyrimail:latest                                 abcdef123456       43.2MB             0B   U    

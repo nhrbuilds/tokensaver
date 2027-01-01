@@ -1,0 +1,11 @@
+[filters.shellcheck]
+description = "Keep caret diagnostics together and remove empty separators"
+match_command = '\Ashellcheck(?:[[:blank:]]|\z)'
+exclude_command = '[[:blank:]](?:-f[[:blank:]]*|--format[=[:blank:]]+)(?:json1?|gcc|checkstyle|diff|quiet|sarif)(?:[[:blank:]]|\z)'
+strip_ansi = true
+strip_lines_matching = ['\A[\t ]*\r?\z']
+
+[[tests.shellcheck]]
+name = "multiline finding"
+input = "In check-env.sh line 11:\n  echo $dir\n       ^-- SC2086: quote this\n\n  note: shell mode"
+expected = "In check-env.sh line 11:\n  echo $dir\n       ^-- SC2086: quote this\n  note: shell mode"

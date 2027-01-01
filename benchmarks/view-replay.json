@@ -1,0 +1,87 @@
+{
+  "caveats": [
+    "Counts include serialized tool arguments and response text; MCP framing, schemas, initialization, and client-side state are excluded.",
+    "The corpus is the first sorted eligible standard-library modules in this Python installation, limited to 120 lines each.",
+    "This is a transport/token accounting replay only; it does not measure model reasoning or answer quality."
+  ],
+  "encoding": "o200k_base",
+  "files": 30,
+  "python": "3.14",
+  "scenarios": {
+    "10_one_change_each_file": {
+      "changed_files": 30,
+      "changed_lines": 30,
+      "raw_args_plus_responses": 386640,
+      "raw_args_tokens": 7190,
+      "raw_requests": 300,
+      "raw_response_tokens": 379450,
+      "reads_per_file": 10,
+      "reads_saving_at_least_90_percent": 240,
+      "savings_percent": 75.43,
+      "view_args_plus_responses": 95016,
+      "view_args_tokens": 16486,
+      "view_requests": 300,
+      "view_response_tokens": 78530
+    },
+    "10_unchanged": {
+      "changed_files": 0,
+      "changed_lines": 0,
+      "raw_args_plus_responses": 385950,
+      "raw_args_tokens": 7190,
+      "raw_requests": 300,
+      "raw_response_tokens": 378760,
+      "reads_per_file": 10,
+      "reads_saving_at_least_90_percent": 270,
+      "savings_percent": 85.47,
+      "view_args_plus_responses": 56096,
+      "view_args_tokens": 16454,
+      "view_requests": 300,
+      "view_response_tokens": 39642
+    },
+    "2_unchanged": {
+      "changed_files": 0,
+      "changed_lines": 0,
+      "raw_args_plus_responses": 77190,
+      "raw_args_tokens": 1438,
+      "raw_requests": 60,
+      "raw_response_tokens": 75752,
+      "reads_per_file": 2,
+      "reads_saving_at_least_90_percent": 30,
+      "savings_percent": 46.24,
+      "view_args_plus_responses": 41496,
+      "view_args_tokens": 2574,
+      "view_requests": 60,
+      "view_response_tokens": 38922
+    },
+    "5_unchanged": {
+      "changed_files": 0,
+      "changed_lines": 0,
+      "raw_args_plus_responses": 192975,
+      "raw_args_tokens": 3595,
+      "raw_requests": 150,
+      "raw_response_tokens": 189380,
+      "reads_per_file": 5,
+      "reads_saving_at_least_90_percent": 120,
+      "savings_percent": 75.66,
+      "view_args_plus_responses": 46971,
+      "view_args_tokens": 7779,
+      "view_requests": 150,
+      "view_response_tokens": 39192
+    },
+    "one": {
+      "changed_files": 0,
+      "changed_lines": 0,
+      "raw_args_plus_responses": 38595,
+      "raw_args_tokens": 719,
+      "raw_requests": 30,
+      "raw_response_tokens": 37876,
+      "reads_per_file": 1,
+      "reads_saving_at_least_90_percent": 0,
+      "savings_percent": -2.79,
+      "view_args_plus_responses": 39671,
+      "view_args_tokens": 839,
+      "view_requests": 30,
+      "view_response_tokens": 38832
+    }
+  }
+}

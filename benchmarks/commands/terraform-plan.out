@@ -1,0 +1,190 @@
+Acquiring state lock. This may take a few moments...
+Refreshing state... [id=i-0abc0001def]
+
+  # aws_instance.web1 is unchanged
+Refreshing state... [id=i-0abc0002def]
+
+  # aws_instance.web2 is unchanged
+Refreshing state... [id=i-0abc0003def]
+
+  # aws_instance.web3 is unchanged
+Refreshing state... [id=i-0abc0004def]
+
+  # aws_instance.web4 is unchanged
+Refreshing state... [id=i-0abc0005def]
+
+  # aws_instance.web5 is unchanged
+Refreshing state... [id=i-0abc0006def]
+
+  # aws_instance.web6 is unchanged
+Refreshing state... [id=i-0abc0007def]
+
+  # aws_instance.web7 is unchanged
+Refreshing state... [id=i-0abc0008def]
+
+  # aws_instance.web8 is unchanged
+Refreshing state... [id=i-0abc0009def]
+
+  # aws_instance.web9 is unchanged
+Refreshing state... [id=i-0abc0010def]
+
+  # aws_instance.web10 is unchanged
+Refreshing state... [id=i-0abc0011def]
+
+  # aws_instance.web11 is unchanged
+Refreshing state... [id=i-0abc0012def]
+
+  # aws_instance.web12 is unchanged
+Refreshing state... [id=i-0abc0013def]
+
+  # aws_instance.web13 is unchanged
+Refreshing state... [id=i-0abc0014def]
+
+  # aws_instance.web14 is unchanged
+Refreshing state... [id=i-0abc0015def]
+
+  # aws_instance.web15 is unchanged
+Refreshing state... [id=i-0abc0016def]
+
+  # aws_instance.web16 is unchanged
+Refreshing state... [id=i-0abc0017def]
+
+  # aws_instance.web17 is unchanged
+Refreshing state... [id=i-0abc0018def]
+
+  # aws_instance.web18 is unchanged
+Refreshing state... [id=i-0abc0019def]
+
+  # aws_instance.web19 is unchanged
+Refreshing state... [id=i-0abc0020def]
+
+  # aws_instance.web20 is unchanged
+Refreshing state... [id=i-0abc0021def]
+
+  # aws_instance.web21 is unchanged
+Refreshing state... [id=i-0abc0022def]
+
+  # aws_instance.web22 is unchanged
+Refreshing state... [id=i-0abc0023def]
+
+  # aws_instance.web23 is unchanged
+Refreshing state... [id=i-0abc0024def]
+
+  # aws_instance.web24 is unchanged
+Refreshing state... [id=i-0abc0025def]
+
+  # aws_instance.web25 is unchanged
+Refreshing state... [id=i-0abc0026def]
+
+  # aws_instance.web26 is unchanged
+Refreshing state... [id=i-0abc0027def]
+
+  # aws_instance.web27 is unchanged
+Refreshing state... [id=i-0abc0028def]
+
+  # aws_instance.web28 is unchanged
+Refreshing state... [id=i-0abc0029def]
+
+  # aws_instance.web29 is unchanged
+Refreshing state... [id=i-0abc0030def]
+
+  # aws_instance.web30 is unchanged
+Refreshing state... [id=i-0abc0031def]
+
+  # aws_instance.web31 is unchanged
+Refreshing state... [id=i-0abc0032def]
+
+  # aws_instance.web32 is unchanged
+Refreshing state... [id=i-0abc0033def]
+
+  # aws_instance.web33 is unchanged
+Refreshing state... [id=i-0abc0034def]
+
+  # aws_instance.web34 is unchanged
+Refreshing state... [id=i-0abc0035def]
+
+  # aws_instance.web35 is unchanged
+Refreshing state... [id=i-0abc0036def]
+
+  # aws_instance.web36 is unchanged
+Refreshing state... [id=i-0abc0037def]
+
+  # aws_instance.web37 is unchanged
+Refreshing state... [id=i-0abc0038def]
+
+  # aws_instance.web38 is unchanged
+Refreshing state... [id=i-0abc0039def]
+
+  # aws_instance.web39 is unchanged
+Refreshing state... [id=i-0abc0040def]
+
+  # aws_instance.web40 is unchanged
+Refreshing state... [id=i-0abc0041def]
+
+  # aws_instance.web41 is unchanged
+Refreshing state... [id=i-0abc0042def]
+
+  # aws_instance.web42 is unchanged
+Refreshing state... [id=i-0abc0043def]
+
+  # aws_instance.web43 is unchanged
+Refreshing state... [id=i-0abc0044def]
+
+  # aws_instance.web44 is unchanged
+Refreshing state... [id=i-0abc0045def]
+
+  # aws_instance.web45 is unchanged
+Refreshing state... [id=i-0abc0046def]
+
+  # aws_instance.web46 is unchanged
+Refreshing state... [id=i-0abc0047def]
+
+  # aws_instance.web47 is unchanged
+Refreshing state... [id=i-0abc0048def]
+
+  # aws_instance.web48 is unchanged
+Refreshing state... [id=i-0abc0049def]
+
+  # aws_instance.web49 is unchanged
+Refreshing state... [id=i-0abc0050def]
+
+  # aws_instance.web50 is unchanged
+Refreshing state... [id=i-0abc0051def]
+
+  # aws_instance.web51 is unchanged
+Refreshing state... [id=i-0abc0052def]
+
+  # aws_instance.web52 is unchanged
+Refreshing state... [id=i-0abc0053def]
+
+  # aws_instance.web53 is unchanged
+Refreshing state... [id=i-0abc0054def]
+
+  # aws_instance.web54 is unchanged
+Refreshing state... [id=i-0abc0055def]
+
+  # aws_instance.web55 is unchanged
+Refreshing state... [id=i-0abc0056def]
+
+  # aws_instance.web56 is unchanged
+Refreshing state... [id=i-0abc0057def]
+
+  # aws_instance.web57 is unchanged
+Refreshing state... [id=i-0abc0058def]
+
+  # aws_instance.web58 is unchanged
+Refreshing state... [id=i-0abc0059def]
+
+  # aws_instance.web59 is unchanged
+Refreshing state... [id=i-0abc0060def]
+
+  # aws_instance.web60 is unchanged
+Terraform used the selected providers to generate the following execution plan.
+  # aws_instance.web will be created
+  + resource "aws_instance" "web" {
+      + ami           = "ami-0abcdef1234567890"
+      + instance_type = "t3.medium"
+    }
+Plan: 1 to add, 0 to change, 0 to destroy.
+Acquiring state lock. This may take a few moments...
+Releasing state lock. This may take a few moments...

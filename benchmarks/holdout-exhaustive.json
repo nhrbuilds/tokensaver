@@ -1,0 +1,302 @@
+{
+ "version": 1,
+ "replay_sha256": "d487186e9591b92b7a4be0ee47b7150b9b6dbbcd390d5d90eac1119d762a9711",
+ "totals": {
+  "cases": 20,
+  "complete": 14,
+  "cases_with_losses": 6
+ },
+ "rows": [
+  {
+   "name": "pytest-failures",
+   "format": "pytest",
+   "sha256": "a434fff381895a2650dff059f6b39cbd0298eb7ef0b5a6f8be9d5daa1a4a56f4",
+   "expected_records": 12,
+   "expected_sha256": "dd7e284d323aaf636a43cd830908c061d2dbecafda661856b920a6425daf9bf3",
+   "path": "pytest",
+   "raw_bytes": 3694,
+   "view_bytes": 928,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "unittest-failure",
+   "format": "unittest",
+   "sha256": "95e469dc5815f55058b58a9a745c8de82c53080ae5f1a44a6e2ae61813fb2903",
+   "expected_records": 10,
+   "expected_sha256": "140002735557be1b5d22bf2cdda0437a26e0c0be33d653f54d9c212d859a30cb",
+   "path": "unittest",
+   "raw_bytes": 2638,
+   "view_bytes": 789,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "jest-failures",
+   "format": "jest",
+   "sha256": "36323edf88c2c34486c0d3dd618b2e839169b80e6565531821f7be9cb14e007c",
+   "expected_records": 13,
+   "expected_sha256": "d81c6e91a3f5169aec2dc86e565d9b9038d64d04abb1fdb736069f08216c0326",
+   "path": "raw",
+   "raw_bytes": 1677,
+   "view_bytes": 1677,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "mypy-errors",
+   "format": "mypy",
+   "sha256": "2df380c76d910a7eba531e5eab594f08dea89b03f97f6aa2ac07ae3a28998ae9",
+   "expected_records": 74,
+   "expected_sha256": "90c9b2ee460ae28cb5832ef4fb5e3fe8655d02de872d90994648c33335e57831",
+   "path": "mypy",
+   "raw_bytes": 3804,
+   "view_bytes": 1279,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "diff-edits",
+   "format": "diff",
+   "sha256": "0dd1e0f8092fa78ffeb6d43966602e6e3f2518a9ef2051e6f5d88f0e628b008b",
+   "expected_records": 21,
+   "expected_sha256": "01cddff64eea8ae781594388e6af2b37ed7f46bfcaff12fc7285261595549489",
+   "path": "git-diff",
+   "raw_bytes": 4508,
+   "view_bytes": 1619,
+   "complete": false,
+   "loss": {
+    "undecodable": "hunk in app/invoice0.py is 24 old and 24 new lines short of its header"
+   }
+  },
+  {
+   "name": "diff-renames-deletions",
+   "format": "diff",
+   "sha256": "60b2afe0500fa2f588c4453b2b4d9745cf7fe8bb3913a1b73ff16972a1ac97b6",
+   "expected_records": 174,
+   "expected_sha256": "6c99cf7b5125fd60c00bc6e2fa85fd4d1751265fe4204496074dc90a860c8655",
+   "path": "git-diff",
+   "raw_bytes": 6003,
+   "view_bytes": 2928,
+   "complete": false,
+   "loss": {
+    "undecodable": "hunk in new/core.py is 12 old and 12 new lines short of its header"
+   }
+  },
+  {
+   "name": "status-changes",
+   "format": "status",
+   "sha256": "8d67825c776330696e67b934030d9fe1408bf244596a78a5591a49cd87ff6d99",
+   "expected_records": 35,
+   "expected_sha256": "01840f30465ec5badee7902d71ae4d0e90c1b6b70d6ba3d7e5060ebbe3512618",
+   "path": "raw",
+   "raw_bytes": 975,
+   "view_bytes": 975,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "grep-call-sites",
+   "format": "grep",
+   "sha256": "97f9a542e461456c37e371f98ce18ca15dfaaed9e441b18b8db204349d401264",
+   "expected_records": 44,
+   "expected_sha256": "68e8a361add500073891c862a41753a9cff6d8bb22f4fff26fb04d49d4b2a425",
+   "path": "raw",
+   "raw_bytes": 2668,
+   "view_bytes": 2668,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "grep-large",
+   "format": "grep",
+   "sha256": "07e76848c8f63980b338655cfafa6bd3c51a83bc69d2e205951e4ca251cefe8a",
+   "expected_records": 540,
+   "expected_sha256": "01be9b3151022af5157ac1dde3f1dd8ff31fe38c50e6c43455f0201f28e5b3e5",
+   "path": "raw",
+   "raw_bytes": 33090,
+   "view_bytes": 33090,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "rg-identical-lines",
+   "format": "grep",
+   "sha256": "b1f149ab24e68530d6d33b534f218e590851302f413f9c9a189e44264919f337",
+   "expected_records": 360,
+   "expected_sha256": "759464813b9ec5cd36db3a42187c9ded2e378526df75e1c421f23f9283b46943",
+   "path": "raw",
+   "raw_bytes": 14070,
+   "view_bytes": 14070,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "find-large",
+   "format": "paths",
+   "sha256": "4ed56f4674818930210ca7d8bf7cf851064290919e734a1a31305ba8c1282556",
+   "expected_records": 480,
+   "expected_sha256": "7dd6f5d7b1007903c3e261beb2175403bbf67d01d6920a0be457fe7233cb2a3b",
+   "path": "find",
+   "raw_bytes": 13520,
+   "view_bytes": 7615,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "tsc-errors",
+   "format": "tsc",
+   "sha256": "dd071244148e0bcbd94808ca3cee204784e368049e7e6a44c115cbf54577174c",
+   "expected_records": 131,
+   "expected_sha256": "225ab0c580a248f8f64b44f256dd974e1eb58b0bd5092851ebca7fbd50b329ff",
+   "path": "raw",
+   "raw_bytes": 12179,
+   "view_bytes": 12179,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "gcc-diagnostics",
+   "format": "gcc",
+   "sha256": "783527b53b9b885fc0c7d2dca9c2d6a21345a4dc9a988719791d4ef23738a1bf",
+   "expected_records": 82,
+   "expected_sha256": "1bb375ad7c3e9a8a7c3a61c3987a85db0735888455e2b81f4b4fac506422b5f9",
+   "path": "cc",
+   "raw_bytes": 5917,
+   "view_bytes": 491,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "go-build-errors",
+   "format": "gobuild",
+   "sha256": "8899ef2f5373a88e38c02f06e740f068dd348242386ecd7f4bd39db8a958ad37",
+   "expected_records": 144,
+   "expected_sha256": "674cb65fe2cb63795efd9495029a343c4cc1136752eaea14e863a8d5b38b36b1",
+   "path": "go-build",
+   "raw_bytes": 6586,
+   "view_bytes": 6233,
+   "complete": false,
+   "loss": {
+    "missing": 18,
+    "unexpected": 0,
+    "reordered_only": false,
+    "first_difference": 0,
+    "missing_sample": [
+     "[\"package\", \"depot/internal/zone0\"]",
+     "[\"package\", \"depot/internal/zone1\"]",
+     "[\"package\", \"depot/internal/zone2\"]"
+    ],
+    "unexpected_sample": []
+   }
+  },
+  {
+   "name": "cargo-errors",
+   "format": "cargo",
+   "sha256": "2807a41f75d33716e77c1713ee422b51c3d45e1352081592db2395bebbe5c554",
+   "expected_records": 25,
+   "expected_sha256": "bc53d6bebe8d33cc9851df301f258fb1a565ba43d583edc4a1475bc527fbd2bc",
+   "path": "cargo-build",
+   "raw_bytes": 7175,
+   "view_bytes": 829,
+   "complete": false,
+   "loss": {
+    "missing": 6,
+    "unexpected": 0,
+    "reordered_only": false,
+    "first_difference": 2,
+    "missing_sample": [
+     "[\"source\", 40, \"    apply(rate_0);\"]",
+     "[\"source\", 53, \"    apply(rate_1);\"]",
+     "[\"source\", 66, \"    apply(rate_2);\"]"
+    ],
+    "unexpected_sample": []
+   }
+  },
+  {
+   "name": "go-test-failures",
+   "format": "gotest",
+   "sha256": "7be392a2f480be8ced668404a2d607da974040fdc469b63a1b2a0818464cc980",
+   "expected_records": 10,
+   "expected_sha256": "8ba7f3a3e4ec915036f7f69cfbecc584d213644c185d6df3687ea7dfcc005edf",
+   "path": "go-test",
+   "raw_bytes": 8496,
+   "view_bytes": 494,
+   "complete": false,
+   "loss": {
+    "missing": 2,
+    "unexpected": 0,
+    "reordered_only": false,
+    "first_difference": 0,
+    "missing_sample": [
+     "[\"location\", \"merge_test.go\", 140, \"no network\"]",
+     "[\"skip\", \"TestRemote\"]"
+    ],
+    "unexpected_sample": []
+   }
+  },
+  {
+   "name": "terraform-plan",
+   "format": "terraform",
+   "sha256": "b55019518f67a97d715536ebbbd40cfd4939bac9e3edfccdc2087530d75a4f27",
+   "expected_records": 77,
+   "expected_sha256": "0fd3f5cbe8270ffb527882d19b09a1e3083636d8a18b62b382842f765d75132f",
+   "path": "terraform-plan",
+   "raw_bytes": 3015,
+   "view_bytes": 2260,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "terraform-replace",
+   "format": "terraform",
+   "sha256": "7fb7c927914712fba8e4a9c2673be5fbc43878415af2a0b2468ea9e7d0398993",
+   "expected_records": 3,
+   "expected_sha256": "9e0b5b8bbaa1314ae2b3822d9328202f3ca0785f19d8cc9db7f32e3a4180bd7a",
+   "path": "raw",
+   "raw_bytes": 141,
+   "view_bytes": 141,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "kubectl-describe",
+   "format": "describe",
+   "sha256": "238124be0a67a9fbf5d9bf69099b86c75e747e419126d7702667351528e19240",
+   "expected_records": 10,
+   "expected_sha256": "9db7f3c89f2201b5cdac8c7d7fab4131ad011a4897fa85daf33df6546e462168",
+   "path": "raw",
+   "raw_bytes": 460,
+   "view_bytes": 460,
+   "complete": true,
+   "loss": {}
+  },
+  {
+   "name": "docker-ps",
+   "format": "docker",
+   "sha256": "838c0a95ce33a179099b5397e9178af1337e648ef4fe4abe7ad3a426eeb55e2c",
+   "expected_records": 36,
+   "expected_sha256": "d3613fb55b33c5b5ffbdff571d15edf1c8f45a21d13fe54d392585cd72e37abe",
+   "path": "docker-ps",
+   "raw_bytes": 4363,
+   "view_bytes": 1774,
+   "complete": false,
+   "loss": {
+    "missing": 36,
+    "unexpected": 36,
+    "reordered_only": false,
+    "first_difference": 0,
+    "missing_sample": [
+     "[\"container\", \"abc000000000\", \"depot/relay-00\", \"\\\"/bin/relay\\\"\", \"6 hours ago\", \"Up 5 hours\", \"9000/tcp\", \"relay-00\"]",
+     "[\"container\", \"abc000001003\", \"depot/relay-01\", \"\\\"/bin/relay\\\"\", \"6 hours ago\", \"Up 5 hours\", \"9001/tcp\", \"relay-01\"]",
+     "[\"container\", \"abc000002006\", \"depot/relay-02\", \"\\\"/bin/relay\\\"\", \"6 hours ago\", \"Up 5 hours\", \"9002/tcp\", \"relay-02\"]"
+    ],
+    "unexpected_sample": [
+     "[\"container\", null, \"depot/relay-00\", null, null, \"Up 5 hours\", \"9000/tcp\", \"relay-00\"]",
+     "[\"container\", null, \"depot/relay-01\", null, null, \"Up 5 hours\", \"9001/tcp\", \"relay-01\"]",
+     "[\"container\", null, \"depot/relay-02\", null, null, \"Up 5 hours\", \"9002/tcp\", \"relay-02\"]"
+    ]
+   }
+  }
+ ]
+}

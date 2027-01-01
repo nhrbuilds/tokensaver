@@ -1,0 +1,186 @@
+{
+  "snapshot": "315643960648397cba7511483e8df44add98eeef",
+  "encoding": "o200k_base",
+  "previous": {
+    "files": 128,
+    "questions": 746,
+    "declarations": 747,
+    "prepared": 491,
+    "cheaper": 123,
+    "cheaper90": 51,
+    "original": 1792699,
+    "returned": 1645136,
+    "saved_percent": 8.23,
+    "median_percent": 0.0
+  },
+  "current": {
+    "files": 128,
+    "questions": 746,
+    "declarations": 747,
+    "prepared": 746,
+    "cheaper": 728,
+    "cheaper90": 273,
+    "original": 1792699,
+    "returned": 235158,
+    "saved_percent": 86.88,
+    "median_percent": 86.74
+  },
+  "codex_experiment": [
+    {
+      "group": 0,
+      "suite": "workflows",
+      "one_line": true,
+      "effort": "medium",
+      "tasks": [
+        0,
+        4,
+        8,
+        11
+      ],
+      "agent": "codex",
+      "model": "gpt-6-luna",
+      "fixture": "7dfd708e38b297344ca3a2c37483370be4bec2459a100386a54d3c2d4bffb53d",
+      "enabled": true,
+      "prepared": true,
+      "prompt_bytes": 3473,
+      "seconds": 10.75,
+      "tools": [
+        "command_execution",
+        "command_execution",
+        "command_execution",
+        "command_execution",
+        "command_execution"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 75411,
+      "cache_read": 53579,
+      "cache_write": null,
+      "output": 243,
+      "reasoning": 0,
+      "total": 75654,
+      "usd": null,
+      "passed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "omit_skill_descriptions": true
+    },
+    {
+      "group": 2,
+      "suite": "workflows",
+      "one_line": true,
+      "effort": "medium",
+      "tasks": [
+        3,
+        7,
+        12,
+        15
+      ],
+      "agent": "codex",
+      "model": "gpt-6-luna",
+      "fixture": "708e8f25d77c15afe7bbb6eb0553b86b96c97eed31793ed9620f2cd968f31c47",
+      "enabled": true,
+      "prepared": true,
+      "prompt_bytes": 3228,
+      "seconds": 5.5,
+      "tools": [],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 20798,
+      "cache_read": 11648,
+      "cache_write": null,
+      "output": 35,
+      "reasoning": 0,
+      "total": 20833,
+      "usd": null,
+      "passed": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "omit_skill_descriptions": true
+    },
+    {
+      "group": 4,
+      "suite": "workflows",
+      "one_line": true,
+      "effort": "medium",
+      "tasks": [
+        16,
+        19,
+        20,
+        23
+      ],
+      "agent": "codex",
+      "model": "gpt-6-luna",
+      "fixture": "e19532893ec07bc2c56f8dd0d174651f5b0d4236fd8865e63959bfd8fd7e15f2",
+      "enabled": true,
+      "prepared": true,
+      "prompt_bytes": 2455,
+      "seconds": 7.55,
+      "tools": [
+        "command_execution"
+      ],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 46675,
+      "cache_read": 32250,
+      "cache_write": null,
+      "output": 121,
+      "reasoning": 32,
+      "total": 46796,
+      "usd": null,
+      "passed": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "omit_skill_descriptions": true
+    },
+    {
+      "group": 0,
+      "suite": "checkout",
+      "one_line": true,
+      "effort": "medium",
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "agent": "codex",
+      "model": "gpt-6-luna",
+      "fixture": "2997dac09cacee9af349f038147cae634b676fe653394467056893c2fc36b41e",
+      "enabled": true,
+      "prepared": true,
+      "prompt_bytes": 3950,
+      "seconds": 5.98,
+      "tools": [],
+      "repeats": 0,
+      "failed_tools": 0,
+      "input": 21006,
+      "cache_read": 11648,
+      "cache_write": null,
+      "output": 39,
+      "reasoning": 0,
+      "total": 21045,
+      "usd": null,
+      "passed": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "omit_skill_descriptions": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Use reader.go. Given r.s="abcde", r.i=2 and r.prevRune=1, call r.Seek(-3, io.SeekCurrent) then r.ReadAt(make([]byte,3),4) even if Seek failed. Return just the Seek error text, ReadAt count, ReadAt error (as Go identifier), final r.i and final r.prevRune separated by | without padding.

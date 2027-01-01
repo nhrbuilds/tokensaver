@@ -1,0 +1,57 @@
+{
+  "note": "rerun of the reader.go question that failed in evidence-sessions.json; does not replace it",
+  "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+  "rows": [
+    {
+      "agent": "codex",
+      "model": "gpt-6-luna",
+      "prepared": true,
+      "fixture": "cceec92b1c65a8b3b2b5fc2991ea0a54b1bf6c5fb75981de5fa91c7b2dadbb6d",
+      "effort": "low",
+      "prompt_bytes": 766,
+      "input": 5652,
+      "cache_read": 3200,
+      "output": 18,
+      "total": 5670,
+      "passed": false,
+      "answer": "strings.Reader.Seek: negative position|1|EOF|2|-1",
+      "case": "reader.go",
+      "evidence_sha256": "114a18e7f3677c24e13ae4f225055a271a524ff59734e7e2bf51f3f9c03de6b1",
+      "repeat": 0
+    },
+    {
+      "agent": "codex",
+      "model": "gpt-6-luna",
+      "prepared": true,
+      "fixture": "cceec92b1c65a8b3b2b5fc2991ea0a54b1bf6c5fb75981de5fa91c7b2dadbb6d",
+      "effort": "low",
+      "prompt_bytes": 766,
+      "input": 5654,
+      "cache_read": 0,
+      "output": 18,
+      "total": 5672,
+      "passed": false,
+      "answer": "strings.Reader.Seek: negative position|1|EOF|2|-1",
+      "case": "reader.go",
+      "evidence_sha256": "114a18e7f3677c24e13ae4f225055a271a524ff59734e7e2bf51f3f9c03de6b1",
+      "repeat": 1
+    },
+    {
+      "agent": "codex",
+      "model": "gpt-6-luna",
+      "prepared": true,
+      "fixture": "cceec92b1c65a8b3b2b5fc2991ea0a54b1bf6c5fb75981de5fa91c7b2dadbb6d",
+      "effort": "low",
+      "prompt_bytes": 766,
+      "input": 5654,
+      "cache_read": 3200,
+      "output": 18,
+      "total": 5672,
+      "passed": false,
+      "answer": "strings.Reader.Seek: negative position|1|EOF|2|-1",
+      "case": "reader.go",
+      "evidence_sha256": "114a18e7f3677c24e13ae4f225055a271a524ff59734e7e2bf51f3f9c03de6b1",
+      "repeat": 2
+    }
+  ]
+}

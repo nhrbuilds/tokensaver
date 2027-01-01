@@ -1,0 +1,13 @@
+agent,model,task,enabled,guided,brief,fixture,tools,repeats,failed_tools,input,cache_read,cache_write,output,reasoning,total,usd,seconds,mcp_calls,mcp_errors,source_bytes,returned_bytes,brief_calls,exact,passed
+codex,gpt-6-luna,context,False,False,True,678324686096c9fc3648b0e93b77267045662f3e9f3cb20f9a79faa867b0a584,command_execution command_execution,0,0,77711,60110,,221,0,77932,,11.28,0,0,0,0,0,False,False
+codex,gpt-6-luna,context,True,False,True,678324686096c9fc3648b0e93b77267045662f3e9f3cb20f9a79faa867b0a584,command_execution,0,0,48572,34879,,450,371,49022,,13.56,0,0,23446,7571,1,False,True
+codex,gpt-6-luna,utf16,True,False,True,dac9e2aea7f15c9f94f147ae3d0791357acac4ce7c3b52503dce724cfbcd3f4a,,0,0,22453,11648,,29,0,22482,,5.19,0,0,4176,4941,1,False,True
+codex,gpt-6-luna,utf16,False,False,True,dac9e2aea7f15c9f94f147ae3d0791357acac4ce7c3b52503dce724cfbcd3f4a,command_execution command_execution command_execution,0,0,64355,61888,,209,0,64564,,10.41,0,0,0,0,0,False,True
+codex,gpt-6-luna,settings,False,False,True,1ad945601f50c72c6495f5bc191330a592f3ceaf8f807848842d7ab5c2389bcf,command_execution,0,0,41958,40860,,144,24,42102,,9.26,0,0,0,0,0,True,True
+codex,gpt-6-luna,settings,True,False,True,1ad945601f50c72c6495f5bc191330a592f3ceaf8f807848842d7ab5c2389bcf,,0,0,21069,19968,,10,0,21079,,6.26,0,0,54872,868,1,True,True
+claude,sonnet,context,True,False,True,a63e4af1562752228516e0c9c8dc470c4a1120f524db69fa92de1e31cf865d96,,0,0,9545,3257,6286,395,,9940,0.0294237,6.58,0,0,23446,7571,1,False,True
+claude,sonnet,context,False,False,True,a63e4af1562752228516e0c9c8dc470c4a1120f524db69fa92de1e31cf865d96,Read Read,0,0,25531,9014,16513,425,,25956,0.0712114,6.23,0,0,0,0,0,False,True
+claude,sonnet,utf16,False,False,True,dac9e2aea7f15c9f94f147ae3d0791357acac4ce7c3b52503dce724cfbcd3f4a,Read Read,0,0,13929,9008,4917,271,,14200,0.0232868,4.85,0,0,0,0,0,False,True
+claude,sonnet,utf16,True,False,True,dac9e2aea7f15c9f94f147ae3d0791357acac4ce7c3b52503dce724cfbcd3f4a,,0,0,8070,3257,4811,32,,8102,0.0198937,2.84,0,0,4176,4941,1,False,True
+claude,sonnet,settings,True,False,True,1ad945601f50c72c6495f5bc191330a592f3ceaf8f807848842d7ab5c2389bcf,,0,0,6003,3257,2744,114,,6117,0.0124457,3.19,0,0,54872,868,1,True,True
+claude,sonnet,settings,False,False,True,1ad945601f50c72c6495f5bc191330a592f3ceaf8f807848842d7ab5c2389bcf,Grep,0,0,11691,8969,2718,211,,11902,0.0138869,4.86,0,0,0,0,0,True,True

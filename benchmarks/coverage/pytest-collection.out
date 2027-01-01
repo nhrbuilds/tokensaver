@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.1, pytest-8.3.4
+collecting ... collected 0 items / 1 error
+
+==================================== ERRORS ====================================
+_______________________ ERROR collecting tests/test_app.py ______________________
+ImportError while importing test module '/w/tests/test_app.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+tests/test_app.py:3: in <module>
+    from app import handler
+E   ModuleNotFoundError: No module named 'app'
+_______________________ ERROR collecting tests/test_cart.py _____________________
+ImportError while importing test module '/w/tests/test_cart.py'.
+Traceback:
+tests/test_cart.py:2: in <module>
+    from cart import total
+E   ModuleNotFoundError: No module named 'cart'
+=========================== short test summary info ============================
+ERROR tests/test_app.py
+ERROR tests/test_cart.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!
+============================== 2 errors in 0.12s ===============================

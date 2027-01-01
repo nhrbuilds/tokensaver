@@ -1,0 +1,93 @@
+{
+  "encoding": "o200k_base",
+  "revision": "315643960648397cba7511483e8df44add98eeef",
+  "paths": 2122,
+  "cli": {
+    "original": 20928,
+    "returned": 10380,
+    "saved_percent": 50.4,
+    "median_percent": 49.15,
+    "smaller": 6,
+    "saved_90": 0
+  },
+  "mcp": {
+    "original": 20928,
+    "returned": 10474,
+    "saved_percent": 49.95,
+    "median_percent": 47.95,
+    "smaller": 6,
+    "saved_90": 0
+  },
+  "rows": [
+    {
+      "scope": "internal",
+      "paths": 274,
+      "sha256": "fcc72ccbd640cbe8494604712cb907937e319c374883ceb9f124b45abc5cc571",
+      "native": 2141,
+      "cli": 1003,
+      "first": 1009,
+      "continuation": 0,
+      "mcp": 1009
+    },
+    {
+      "scope": "net",
+      "paths": 436,
+      "sha256": "9d7639f3157514e0d62232e62c46673e87a4a09949c9c04a6c6edcc8d3c2ea01",
+      "native": 3374,
+      "cli": 2003,
+      "first": 2015,
+      "continuation": 0,
+      "mcp": 2015
+    },
+    {
+      "scope": "cmd/go",
+      "paths": 301,
+      "sha256": "0b66a61d987ef7a694af007a61bf32693d740f891b9093d8e5ad4b05aac8ecbb",
+      "native": 2860,
+      "cli": 1433,
+      "first": 1445,
+      "continuation": 0,
+      "mcp": 1445
+    },
+    {
+      "scope": "asyncio",
+      "paths": 35,
+      "sha256": "1d478fe84289b60472865e13aab3eae902a2dce2e4f726528f0213ee86403e78",
+      "native": 234,
+      "cli": 142,
+      "first": 155,
+      "continuation": 0,
+      "mcp": 155
+    },
+    {
+      "scope": "unittest",
+      "paths": 13,
+      "sha256": "be05674a0898d6da7e08d5f4df82ccf325ef89a8369607c1db1343f9f385c189",
+      "native": 93,
+      "cli": 102,
+      "first": 93,
+      "continuation": 0,
+      "mcp": 93
+    },
+    {
+      "scope": "lib",
+      "paths": 135,
+      "sha256": "de3b3f96d137a47b333f79bc7481954b65a6e65e2a5bf34facf408dedfe7a33f",
+      "native": 999,
+      "cli": 508,
+      "first": 520,
+      "continuation": 0,
+      "mcp": 520
+    },
+    {
+      "scope": "node_modules",
+      "paths": 928,
+      "sha256": "7c6d25e68770ab654857adb435bf60552baa69b4f1c0f2d4cd2b18a0a436547b",
+      "native": 11227,
+      "cli": 5189,
+      "first": 2022,
+      "continuation": 3215,
+      "mcp": 5237
+    }
+  ]
+}

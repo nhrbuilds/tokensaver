@@ -1,0 +1,1 @@
+Which files in src call post_legacy? Comments do not count. Return the count, then the file names sorted and joined by commas, separated by | without spaces.

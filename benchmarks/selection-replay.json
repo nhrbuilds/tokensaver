@@ -1,0 +1,38 @@
+{
+  "comparisons": {
+    "full": {
+      "median_percent": 53.35,
+      "original": 1593022,
+      "reduction_percent": 56.12,
+      "returned": 699006,
+      "saved_90": 9,
+      "smaller": 598
+    },
+    "known_ranges": {
+      "median_percent": -5.6,
+      "original": 663828,
+      "reduction_percent": -5.3,
+      "returned": 699006,
+      "saved_90": 0,
+      "smaller": 0
+    },
+    "search_and_ranges": {
+      "median_percent": 8.35,
+      "original": 755656,
+      "reduction_percent": 7.5,
+      "returned": 699006,
+      "saved_90": 0,
+      "smaller": 607
+    }
+  },
+  "encoding": "o200k_base",
+  "refusals": [],
+  "revision": "315643960648397cba7511483e8df44add98eeef",
+  "stats": {
+    "calls": 705,
+    "minimum_ranges": 2952,
+    "paged": 70,
+    "requests": 618,
+    "verified": 618
+  }
+}

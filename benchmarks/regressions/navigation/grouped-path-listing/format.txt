@@ -1,0 +1,1 @@
+full relative paths in listing order separated by | with no spaces

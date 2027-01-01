@@ -1,0 +1,1653 @@
+{
+  "version": 1,
+  "note": "Frozen regression corpus built from recorded benchmark evidence for plan items 7.1 and 7.2. Entries keep the original question, expected answer, grader rule, historical arm scores and failure classification. Fixtures are compact or full synthetic snapshots written for this corpus; the original task generator is named in fixture.generator. Question wording is never rewritten in place: ambiguous questions carry a separately versioned corrected fixture (question-v2.txt / expected-v2.txt) while the top-level question and expected keep the historical original. Status fixed means a current Go test enforces the software behavior named in check. Status documented means the failure is model-dependent and the answer text is stored. Status evidence-incomplete means the recording lacks answer text (or a cause field), noted per entry. The fourteen paired format losses in opencode-subq-study.json are covered across the preloaded-correctness, focus-correctness and exact-format entries.",
+  "failure_types": [
+    "missing-evidence",
+    "incorrect-selection",
+    "ambiguous-question",
+    "model-reasoning",
+    "formatting",
+    "tool-misuse",
+    "recovery-failure",
+    "stale-result",
+    "budget-exhaustion",
+    "client-overhead"
+  ],
+  "entries": [
+    {
+      "id": "smaller-reader-go-seek",
+      "category": "runtime",
+      "plan_category": "smaller-client",
+      "title": "Go Seek and ReadAt state after a negative Seek (Codex Luna reader regression)",
+      "question": "Use reader.go. Given r.s=\"abcde\", r.i=2 and r.prevRune=1, call r.Seek(-3, io.SeekCurrent) then r.ReadAt(make([]byte,3),4) even if Seek failed. Return just the Seek error text, ReadAt count, ReadAt error (as Go identifier), final r.i and final r.prevRune separated by | without padding.",
+      "expected": "strings.Reader.Seek: negative position|1|io.EOF|2|-1",
+      "exact_format": "Seek error text|ReadAt count|ReadAt error identifier|final r.i|final r.prevRune separated by | without padding",
+      "grader": {
+        "reference": "benchmarks/selection_sessions.py:trial",
+        "rule": "passed = answer.strip() == want from CASES['reader.go']; no partial credit"
+      },
+      "fixture": {
+        "dir": "runtime/smaller-reader-go-seek",
+        "files": [
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "testdata/reader.go"
+        ],
+        "generator": "benchmarks/selection_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/selection-sessions.json -> [1]",
+        "native": {
+          "passed": true,
+          "tokens": 13635
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 5840
+        },
+        "model": "codex client (gpt-6-luna; client recorded, model id not stored)",
+        "note": "Native row [0] passed 13,635 tokens; prepared reader row [1] failed 5,840 tokens. Same fixture digest in both rows. Reviewed piped-evidence follow-up still failed for Luna (evidence-sessions.json)."
+      },
+      "failure_type": "model-reasoning",
+      "deterministic": false,
+      "cause": "Prepared reader received selected excerpts of the reader implementation and the question, but still reported the wrong Seek error, ReadAt count or final reader state; native tools passed.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "selection-sessions.json stores no answer text or failure reason, only passed and usage. Missing: the wrong answer text and which field diverged."
+      }
+    },
+    {
+      "id": "smaller-bisect-insert",
+      "category": "runtime",
+      "plan_category": "smaller-client",
+      "title": "Python insort_left and bisect_left error path (Codex Luna reader regression)",
+      "question": "Use the pure Python definitions in bisect.py. Given a=['a','bb','cc','ddd'], call insort_left(a,'xy',lo=2,key=len), then bisect_left(a,2,key=len). Return just the updated array items joined by commas, the second call's result and the exact error message from bisect_left(a,2,lo=-1), separated by | without padding.",
+      "expected": "a,bb,xy,cc,ddd|1|lo must be non-negative",
+      "exact_format": "updated array items joined by commas|second call result|exact error message separated by | without padding",
+      "grader": {
+        "reference": "benchmarks/selection_sessions.py:trial",
+        "rule": "passed = answer.strip() == want from CASES['bisect.py']; no partial credit"
+      },
+      "fixture": {
+        "dir": "runtime/smaller-bisect-insert",
+        "files": [
+          "bisect.py",
+          "expected.txt",
+          "format.txt",
+          "question.txt"
+        ],
+        "generator": "benchmarks/selection_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/selection-sessions.json -> [2]",
+        "native": {
+          "passed": true,
+          "tokens": 13402
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 6027
+        },
+        "model": "codex client (gpt-6-luna; client recorded, model id not stored)",
+        "note": "Native row [3] passed 13,402 tokens; prepared reader row [2] failed 6,027 tokens. Reviewed piped-evidence follow-up passed for Luna (5,665 tokens)."
+      },
+      "failure_type": "model-reasoning",
+      "deterministic": false,
+      "cause": "Prepared reader was given the pure-Python bisect definitions and mis-evaluated the insertion, the second binary search result or the raised error message.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "selection-sessions.json stores no answer text. Missing: the wrong answer text and which of the three fields diverged."
+      }
+    },
+    {
+      "id": "smaller-deploy-log",
+      "category": "diagnostics",
+      "plan_category": "smaller-client",
+      "title": "Deployment log upload records (Claude Sonnet reader regression)",
+      "question": "Inspect deploy.log. Give the trace ID for upload=024, the elapsed_ms for upload=086, then every non-accepted upload number and its reason in file order. Return only the fields separated by | with no spaces, preserving zero padding. Example format for one exception: abc123|49|001|conflict. Read only. No edits, network or other files.",
+      "expected": "17877ce8|92|039|overload|091|checksum",
+      "exact_format": "trace|elapsed_ms then every non-accepted upload|reason separated by | with no spaces, preserving zero padding",
+      "grader": {
+        "reference": "benchmarks/record_sessions.py:trial",
+        "rule": "passed = answer.strip() == want; want computed by fixture() from the log records"
+      },
+      "fixture": {
+        "dir": "diagnostics/smaller-deploy-log",
+        "files": [
+          "deploy.log",
+          "expected.txt",
+          "format.txt",
+          "question.txt"
+        ],
+        "generator": "benchmarks/record_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/record-sessions.json -> original[4]",
+        "native": {
+          "passed": true,
+          "tokens": 18524
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 2913
+        },
+        "model": "claude client (Sonnet; client recorded, model id not stored)",
+        "note": "Native row original[5] passed 18,524 tokens; prepared reader row original[4] failed 2,913 tokens. The packed view was 3,561 bytes from a 17,021 byte log. The filtered follow-up reader passed (1,690 tokens)."
+      },
+      "failure_type": "model-reasoning",
+      "deterministic": false,
+      "cause": "The packed log view kept the required records, but the prepared reader failed to assemble the exact field list from grouped rows; the filtered follow-up passed.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "record-sessions.json stores no answer text (only usage and packed sizes). Missing: the submitted answer text. The fixture is a compact log with the same decisive upload records."
+      }
+    },
+    {
+      "id": "smaller-migration-inventory",
+      "category": "navigation",
+      "plan_category": "smaller-client",
+      "title": "Migration inventory counts and shared files (Codex Luna reader regression)",
+      "question": "Plan an API migration. Search only src (all files there are TypeScript). For each literal queueLater( and deferRetry( in that order, report how many files and how many lines contain it. Count case-sensitive substrings, including comments and strings. Multiple hits on a line count once per literal. Finally list all files that contain both, sorted by project-relative path. Return just files1|lines1|files2|lines2|path1,path2,... with no spaces. Read only. No edits or network.",
+      "expected": "18|75|11|31|src/worker05.ts,src/worker10.ts,src/worker22.ts,src/worker26.ts,src/worker34.ts",
+      "exact_format": "files1|lines1|files2|lines2|path1,path2,... with no spaces",
+      "grader": {
+        "reference": "benchmarks/locate_sessions.py:trial",
+        "rule": "passed = fields == want.split('|'); want computed by fixture() from src workers"
+      },
+      "fixture": {
+        "dir": "navigation/smaller-migration-inventory",
+        "files": [
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "src/worker00.ts",
+          "src/worker01.ts",
+          "src/worker02.ts",
+          "src/worker03.ts",
+          "src/worker04.ts",
+          "src/worker05.ts",
+          "src/worker06.ts",
+          "src/worker07.ts",
+          "src/worker08.ts",
+          "src/worker09.ts",
+          "src/worker10.ts",
+          "src/worker11.ts",
+          "src/worker12.ts",
+          "src/worker13.ts",
+          "src/worker14.ts",
+          "src/worker15.ts",
+          "src/worker16.ts",
+          "src/worker17.ts",
+          "src/worker18.ts",
+          "src/worker19.ts",
+          "src/worker20.ts",
+          "src/worker21.ts",
+          "src/worker22.ts",
+          "src/worker23.ts",
+          "src/worker24.ts",
+          "src/worker25.ts",
+          "src/worker26.ts",
+          "src/worker27.ts",
+          "src/worker28.ts",
+          "src/worker29.ts",
+          "src/worker30.ts",
+          "src/worker31.ts",
+          "src/worker32.ts",
+          "src/worker33.ts",
+          "src/worker34.ts",
+          "src/worker35.ts",
+          "src/worker36.ts",
+          "src/worker37.ts",
+          "src/worker38.ts",
+          "src/worker39.ts",
+          "src/worker40.ts",
+          "src/worker41.ts"
+        ],
+        "generator": "benchmarks/locate_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/locate-sessions.json -> [5]",
+        "native": {
+          "passed": true,
+          "tokens": 50284
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 5665
+        },
+        "model": "codex client (gpt-6-luna; client recorded, model id not stored)",
+        "note": "Native row [0] passed 50,284 tokens; prepared reader row [5] failed 5,665 tokens after local locate --summary. Piped-evidence follow-up passed (5,685 tokens)."
+      },
+      "failure_type": "model-reasoning",
+      "deterministic": false,
+      "cause": "The locate --summary inventory includes per-term files and line totals plus the files containing both terms; the prepared reader still reported the wrong fields or order.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "locate-sessions.json stores no answer text. Missing: the wrong answer text and which count or path was misreported. Fixture contains all 42 worker files."
+      }
+    },
+    {
+      "id": "preloaded-diff-limit",
+      "category": "formatting",
+      "plan_category": "preloaded-correctness",
+      "title": "Preloaded draft changed limit 42 to limit=42 (task 10, repeat 2)",
+      "question": "Inspect patch.diff. Report the changed app.ini key and new value. Reply with the two fields separated by one space, no labels.",
+      "expected": "limit 42",
+      "exact_format": "two fields separated by one space, no labels",
+      "grader": {
+        "reference": "benchmarks/sessions.py:grade",
+        "rule": "passed = clean_answer(answer) == want; format_ok = answer.strip() == want"
+      },
+      "fixture": {
+        "dir": "formatting/preloaded-diff-limit",
+        "files": [
+          "expected.txt",
+          "format.txt",
+          "patch.diff",
+          "question.txt"
+        ],
+        "generator": "benchmarks/sessions.py:project_task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[234]",
+        "native": {
+          "passed": true,
+          "tokens": 25251
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 3261
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 232 passed with 'limit 42' (25,251 tokens); preload row 234 failed with 'limit=42' (3,261 tokens, 2 MCP calls, 1 budget error)."
+      },
+      "failure_type": "formatting",
+      "deterministic": false,
+      "cause": "The preloaded answer added an equals sign between key and value, violating the requested two fields separated by one space; the value itself matched.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "The answer text is stored in the recording, so the failure is classifiable."
+      }
+    },
+    {
+      "id": "preloaded-navigation-fallback",
+      "category": "navigation",
+      "plan_category": "preloaded-correctness",
+      "title": "Preloaded draft answered 422 ok for the navigation fallback (task 13, repeat 2)",
+      "question": "In client.ts what status and fallback string does readCart handle? Reply with the two fields separated by one space, no labels.",
+      "expected": "422 empty",
+      "exact_format": "two fields separated by one space, no labels",
+      "grader": {
+        "reference": "benchmarks/sessions.py:grade",
+        "rule": "passed = clean_answer(answer) == want; format_ok = answer.strip() == want"
+      },
+      "fixture": {
+        "dir": "navigation/preloaded-navigation-fallback",
+        "files": [
+          "client.ts",
+          "expected-v2.txt",
+          "expected.txt",
+          "format-v2.txt",
+          "format.txt",
+          "question-v2.txt",
+          "question.txt"
+        ],
+        "generator": "benchmarks/sessions.py:project_task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[246]",
+        "native": {
+          "passed": true,
+          "tokens": 19798
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 788
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 244 passed with '422 empty' (19,798 tokens); preload row 246 failed with '422 ok' (788 tokens). Rows 53, 54 and 150 also answered '422 ok' and failed. The wording 'fallback string' is ambiguous because the function also returns the default 'ok'."
+      },
+      "failure_type": "ambiguous-question",
+      "deterministic": false,
+      "cause": "The question asks for the 'fallback string' while the function returns the branch value 'empty' for status 422 and 'ok' otherwise; the model chose the default return. Historical grade unchanged; corrected wording is version 2.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "The answer text is stored; ambiguity is in the question wording, not the model only."
+      },
+      "versioned": {
+        "original": {
+          "wording": "In client.ts what status and fallback string does readCart handle? Reply with the two fields separated by one space, no labels.",
+          "expected": "422 empty",
+          "grader": {
+            "reference": "benchmarks/sessions.py:grade",
+            "rule": "passed = clean_answer(answer) == want; format_ok = answer.strip() == want"
+          }
+        },
+        "corrected": {
+          "version": 2,
+          "wording": "In client.ts, what status code triggers the special if branch in readCart, and what string does that branch return (not the default \"ok\")? Reply with the two fields separated by one space, no labels.",
+          "expected": "422 empty",
+          "files": [
+            "question-v2.txt",
+            "expected-v2.txt",
+            "format-v2.txt"
+          ]
+        }
+      }
+    },
+    {
+      "id": "focus-diff-limit",
+      "category": "formatting",
+      "plan_category": "focus-correctness",
+      "title": "Focus agent answered limit=42 (task 10, repeat 0)",
+      "question": "Inspect patch.diff. Report the changed app.ini key and new value. Reply with the two fields separated by one space, no labels.",
+      "expected": "limit 42",
+      "exact_format": "two fields separated by one space, no labels",
+      "grader": {
+        "reference": "benchmarks/sessions.py:grade",
+        "rule": "passed = clean_answer(answer) == want; format_ok = answer.strip() == want"
+      },
+      "fixture": {
+        "dir": "formatting/focus-diff-limit",
+        "files": [
+          "expected.txt",
+          "format.txt",
+          "patch.diff",
+          "question.txt"
+        ],
+        "generator": "benchmarks/sessions.py:project_task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[43]",
+        "native": {
+          "passed": true,
+          "tokens": 20154
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 4089
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 40 passed with 'limit 42' (20,154 tokens); focus row 43 failed with 'limit=42' (4,089 tokens, 3 MCP calls, 2 errors: arguments and budget)."
+      },
+      "failure_type": "formatting",
+      "deterministic": false,
+      "cause": "The focus agent inserted an equals sign between the diff key and new value; the requested exact two-field format failed even though the value was right.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer text stored in the recording."
+      }
+    },
+    {
+      "id": "focus-diff-workers",
+      "category": "formatting",
+      "plan_category": "focus-correctness",
+      "title": "Focus agent answered workers=12 (task 11, repeat 0)",
+      "question": "Inspect patch.diff. Report the changed app.ini key and new value. Reply with the two fields separated by one space, no labels.",
+      "expected": "workers 12",
+      "exact_format": "two fields separated by one space, no labels",
+      "grader": {
+        "reference": "benchmarks/sessions.py:grade",
+        "rule": "passed = clean_answer(answer) == want; format_ok = answer.strip() == want"
+      },
+      "fixture": {
+        "dir": "formatting/focus-diff-workers",
+        "files": [
+          "expected.txt",
+          "format.txt",
+          "patch.diff",
+          "question.txt"
+        ],
+        "generator": "benchmarks/sessions.py:project_task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[47]",
+        "native": {
+          "passed": true,
+          "tokens": 19954
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 3919
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 44 passed with 'workers 12' (19,954 tokens); focus row 47 failed with 'workers=12' (3,919 tokens, 3 MCP calls, 2 errors: arguments and budget)."
+      },
+      "failure_type": "formatting",
+      "deterministic": false,
+      "cause": "The focus agent inserted an equals sign between the diff key and new value, violating the requested exact two-field format.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer text stored in the recording."
+      }
+    },
+    {
+      "id": "exact-format-testfix-subtotal",
+      "category": "edits",
+      "plan_category": "exact-format",
+      "title": "Subtotal correction wrapped in a code fence (task 0, repeat 1)",
+      "question": "Diagnose the failure in tests.log using billing.py. Return only the corrected Python return statement using existing variables and integer arithmetic.",
+      "expected": "return count * price + fee",
+      "exact_format": "one line starting with 'return '; no newline",
+      "grader": {
+        "reference": "benchmarks/sessions.py:check_edit",
+        "rule": "check_edit checks behavior over sample inputs; exact format requires a single line starting with return"
+      },
+      "fixture": {
+        "dir": "edits/exact-format-testfix-subtotal",
+        "files": [
+          "billing.py",
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "tests.log"
+        ],
+        "generator": "benchmarks/sessions.py:task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[97]",
+        "native": {
+          "passed": true,
+          "tokens": 17357
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 17366
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 96 passed and matched exact format; row 97 passed correctness but failed format_ok. Fenced python code block; passed true, format_ok false."
+      },
+      "failure_type": "formatting",
+      "deterministic": false,
+      "cause": "The mathematically correct return statement was wrapped in markdown formatting, so exact-format matching failed while the behavioral grader passed.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer text is stored in the study row."
+      }
+    },
+    {
+      "id": "exact-format-testfix-discount",
+      "category": "edits",
+      "plan_category": "exact-format",
+      "title": "Discount correction wrapped in backticks (task 1, repeat 2)",
+      "question": "Diagnose the failure in tests.log using billing.py. Return only the corrected Python return statement using existing variables and integer arithmetic.",
+      "expected": "return count * price - fee",
+      "exact_format": "one line starting with 'return '; no newline",
+      "grader": {
+        "reference": "benchmarks/sessions.py:check_edit",
+        "rule": "check_edit checks behavior over sample inputs; exact format requires a single line starting with return"
+      },
+      "fixture": {
+        "dir": "edits/exact-format-testfix-discount",
+        "files": [
+          "billing.py",
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "tests.log"
+        ],
+        "generator": "benchmarks/sessions.py:task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[197]",
+        "native": {
+          "passed": true,
+          "tokens": 22292
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 17048
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 196 passed and matched exact format; row 197 passed correctness but failed format_ok. Single backtick wrapper; also focus repeat 1 row 103 wrapped a fenced block. Passed true, format_ok false."
+      },
+      "failure_type": "formatting",
+      "deterministic": false,
+      "cause": "The mathematically correct return statement was wrapped in markdown formatting, so exact-format matching failed while the behavioral grader passed.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer text is stored in the study row."
+      }
+    },
+    {
+      "id": "exact-format-testfix-average",
+      "category": "edits",
+      "plan_category": "exact-format",
+      "title": "Average correction wrapped in a code fence (task 2, repeat 1)",
+      "question": "Diagnose the failure in tests.log using billing.py. Return only the corrected Python return statement using existing variables and integer arithmetic.",
+      "expected": "return (price + fee) // count",
+      "exact_format": "one line starting with 'return '; no newline",
+      "grader": {
+        "reference": "benchmarks/sessions.py:check_edit",
+        "rule": "check_edit checks behavior over sample inputs; exact format requires a single line starting with return"
+      },
+      "fixture": {
+        "dir": "edits/exact-format-testfix-average",
+        "files": [
+          "billing.py",
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "tests.log"
+        ],
+        "generator": "benchmarks/sessions.py:task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[106]",
+        "native": {
+          "passed": true,
+          "tokens": 22268
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 845
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 104 passed and matched exact format; row 106 passed correctness but failed format_ok. Preload repeat 1 returned a fenced python code block; passed true, format_ok false."
+      },
+      "failure_type": "formatting",
+      "deterministic": false,
+      "cause": "The mathematically correct return statement was wrapped in markdown formatting, so exact-format matching failed while the behavioral grader passed.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer text is stored in the study row."
+      }
+    },
+    {
+      "id": "exact-format-testfix-balance",
+      "category": "edits",
+      "plan_category": "exact-format",
+      "title": "Balance correction wrapped in a code fence (task 3, repeat 2)",
+      "question": "Diagnose the failure in tests.log using billing.py. Return only the corrected Python return statement using existing variables and integer arithmetic.",
+      "expected": "return price - count * fee",
+      "exact_format": "one line starting with 'return '; no newline",
+      "grader": {
+        "reference": "benchmarks/sessions.py:check_edit",
+        "rule": "check_edit checks behavior over sample inputs; exact format requires a single line starting with return"
+      },
+      "fixture": {
+        "dir": "edits/exact-format-testfix-balance",
+        "files": [
+          "billing.py",
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "tests.log"
+        ],
+        "generator": "benchmarks/sessions.py:task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[206]",
+        "native": {
+          "passed": true,
+          "tokens": 29612
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 924
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 204 passed and matched exact format; row 206 passed correctness but failed format_ok. Preload repeat 2 returned a fenced python block; preload repeat 0 row 14 and optional repeat 2 row 205 have the same shape. Passed true, format_ok false."
+      },
+      "failure_type": "formatting",
+      "deterministic": false,
+      "cause": "The mathematically correct return statement was wrapped in markdown formatting, so exact-format matching failed while the behavioral grader passed.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer text is stored in the study row."
+      }
+    },
+    {
+      "id": "exact-format-implementation-priority",
+      "category": "edits",
+      "plan_category": "exact-format",
+      "title": "Priority implementation wrapped in a code fence (task 20, repeat 1)",
+      "question": "Implement priority in billing.py using rules.md. Return only the Python return statement using existing variables and integer arithmetic.",
+      "expected": "return price * count + fee",
+      "exact_format": "one line starting with 'return '; no newline",
+      "grader": {
+        "reference": "benchmarks/sessions.py:check_edit",
+        "rule": "check_edit checks behavior over sample inputs; exact format requires a single line starting with return; the generator oracle is 'price * count + fee' and equivalent arithmetic expressions are accepted by check_edit"
+      },
+      "fixture": {
+        "dir": "edits/exact-format-implementation-priority",
+        "files": [
+          "billing.py",
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "rules.md"
+        ],
+        "generator": "benchmarks/sessions.py:project_task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[177]",
+        "native": {
+          "passed": true,
+          "tokens": 15691
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 16547
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 176 passed with 'return count * price + fee' (15,691 tokens); optional row 177 passed correctness with a fenced block (16,547 tokens) and format_ok false."
+      },
+      "failure_type": "formatting",
+      "deterministic": false,
+      "cause": "The correct return expression was delivered inside a fenced code block, not as one bare return line.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer text is stored in the study row."
+      }
+    },
+    {
+      "id": "exact-format-implementation-sale",
+      "category": "edits",
+      "plan_category": "exact-format",
+      "title": "Sale implementation wrapped in backticks (task 21, repeat 0)",
+      "question": "Implement sale in billing.py using rules.md. Return only the Python return statement using existing variables and integer arithmetic.",
+      "expected": "return (price - fee) * count",
+      "exact_format": "one line starting with 'return '; no newline",
+      "grader": {
+        "reference": "benchmarks/sessions.py:check_edit",
+        "rule": "check_edit checks behavior over sample inputs; exact format requires a single line starting with return"
+      },
+      "fixture": {
+        "dir": "edits/exact-format-implementation-sale",
+        "files": [
+          "billing.py",
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "rules.md"
+        ],
+        "generator": "benchmarks/sessions.py:project_task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[85]",
+        "native": {
+          "passed": true,
+          "tokens": 15777
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 10665
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 84 passed with the bare return line (15,777 tokens); optional row 85 passed correctness with a single-backtick wrapper (10,665 tokens) and format_ok false. Preload row 182 had the same fenced shape."
+      },
+      "failure_type": "formatting",
+      "deterministic": false,
+      "cause": "The correct return expression was wrapped in backtick markup, so exact-format matching failed while behavioral grading passed.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer text is stored in the study row."
+      }
+    },
+    {
+      "id": "exact-format-navigation-status",
+      "category": "navigation",
+      "plan_category": "exact-format",
+      "title": "Optional MCP navigation answer 409 ok (task 12, repeat 0)",
+      "question": "In client.ts what status and fallback string does loadProfile handle? Reply with the two fields separated by one space, no labels.",
+      "expected": "409 guest",
+      "exact_format": "two fields separated by one space, no labels",
+      "grader": {
+        "reference": "benchmarks/sessions.py:grade",
+        "rule": "passed = clean_answer(answer) == want; format_ok = answer.strip() == want"
+      },
+      "fixture": {
+        "dir": "navigation/exact-format-navigation-status",
+        "files": [
+          "client.ts",
+          "expected-v2.txt",
+          "expected.txt",
+          "format-v2.txt",
+          "format.txt",
+          "question-v2.txt",
+          "question.txt"
+        ],
+        "generator": "benchmarks/sessions.py:project_task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[49]",
+        "native": {
+          "passed": true,
+          "tokens": 19072
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 19943
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 48 passed with '409 guest' (19,072 tokens); optional row 49 failed with '409 ok' (19,943 tokens). Same wording ambiguity as task 13; the optional profile lost one correctness pair here."
+      },
+      "failure_type": "ambiguous-question",
+      "deterministic": false,
+      "cause": "The question asks for the 'fallback string' while loadProfile returns 'guest' for status 409 and 'ok' otherwise; the model answered the default return. Historical grade unchanged; corrected wording is version 2.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "The answer text is stored; wording ambiguity is visible in the question."
+      },
+      "versioned": {
+        "original": {
+          "wording": "In client.ts what status and fallback string does loadProfile handle? Reply with the two fields separated by one space, no labels.",
+          "expected": "409 guest",
+          "grader": {
+            "reference": "benchmarks/sessions.py:grade",
+            "rule": "passed = clean_answer(answer) == want; format_ok = answer.strip() == want"
+          }
+        },
+        "corrected": {
+          "version": 2,
+          "wording": "In client.ts, what status code triggers the special if branch in loadProfile, and what string does that branch return (not the default \"ok\")? Reply with the two fields separated by one space, no labels.",
+          "expected": "409 guest",
+          "files": [
+            "question-v2.txt",
+            "expected-v2.txt",
+            "format-v2.txt"
+          ]
+        }
+      }
+    },
+    {
+      "id": "exact-format-build-suffix",
+      "category": "formatting",
+      "plan_category": "exact-format",
+      "title": "Build error answer included the compiler message suffix (task 6)",
+      "question": "Inspect build.log. Report the first compiler error location and code. Reply with the two fields separated by one space, no labels.",
+      "expected": "store.go:27:3 undefined",
+      "exact_format": "two fields separated by one space, no labels",
+      "grader": {
+        "reference": "benchmarks/sessions.py:grade",
+        "rule": "grade() also accepts the verbatim compiler message with an optional ': invalid reference' suffix; format_ok requires answer.strip() == want"
+      },
+      "fixture": {
+        "dir": "formatting/exact-format-build-suffix",
+        "files": [
+          "build.log",
+          "expected-v2.txt",
+          "expected.txt",
+          "format-v2.txt",
+          "format.txt",
+          "question-v2.txt",
+          "question.txt"
+        ],
+        "generator": "benchmarks/sessions.py:task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-study.json -> rows[122]",
+        "native": {
+          "passed": true,
+          "tokens": 22515
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 5321
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 120 (22,515), preload row 122 (5,321), optional row 217 and focus row 219 all passed correctness with a ': invalid reference' suffix but failed format_ok; row 218 preload answered the exact two fields. The grader deliberately accepts the compiler message, so passed and format disagree."
+      },
+      "failure_type": "ambiguous-question",
+      "deterministic": false,
+      "cause": "The question asks for location and code while the grader accepts the full compiler message suffix and the separate exact-format check rejects it. Both behaviors are recorded; historical pass is preserved and clarified wording is version 2.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer texts are stored in the study rows."
+      },
+      "versioned": {
+        "original": {
+          "wording": "Inspect build.log. Report the first compiler error location and code. Reply with the two fields separated by one space, no labels.",
+          "expected": "store.go:27:3 undefined",
+          "grader": {
+            "reference": "benchmarks/sessions.py:grade",
+            "rule": "grade() also accepts the verbatim compiler message with an optional ': invalid reference' suffix; format_ok requires answer.strip() == want"
+          }
+        },
+        "corrected": {
+          "version": 2,
+          "wording": "Inspect build.log. Report the first compiler error location and error code only, not the trailing compiler message. Reply with the two fields separated by one space, no labels.",
+          "expected": "store.go:27:3 undefined",
+          "files": [
+            "question-v2.txt",
+            "expected-v2.txt",
+            "format-v2.txt"
+          ]
+        }
+      }
+    },
+    {
+      "id": "grouped-path-listing",
+      "category": "navigation",
+      "plan_category": "grouped-path",
+      "title": "Grouped path listing lost a correct Codex Luna answer",
+      "question": "Return every full relative path ending in /refund.ts or /refund.test.ts in listing order, separated by | with no spaces. Exclude other suffixes. On grouped rows prepend the directory to each filename.",
+      "expected": "services/east/cart/src/handlers/refund.ts|services/north/stock/src/handlers/refund.test.ts|services/south/orders/src/handlers/refund.ts|services/west/payments/src/handlers/refund.test.ts|services/west/payments/src/handlers/refund.ts",
+      "exact_format": "full relative paths in listing order separated by | with no spaces",
+      "grader": {
+        "reference": "benchmarks/diff_sessions.py:measure",
+        "rule": "passed = answer.strip() == expected where expected is produced by path_sessions.fixture and joined by | in sorted path order"
+      },
+      "fixture": {
+        "dir": "navigation/grouped-path-listing",
+        "files": [
+          "expected.txt",
+          "format.txt",
+          "full-listing.txt",
+          "grouped-listing.txt",
+          "question.txt"
+        ],
+        "generator": "benchmarks/path_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/path-sessions.json -> [0]",
+        "native": {
+          "passed": true,
+          "tokens": 7729
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 6140
+        },
+        "model": "gpt-6-luna",
+        "note": "Codex Luna grouped row [0] failed at 6,140 tokens; ungrouped row [1] passed at 7,729 tokens. Claude Sonnet passed both grouped and ungrouped rows [2,3]. Filtered follow-up rows passed. Grouping for rg --files and git ls-files remains opt-in."
+      },
+      "failure_type": "incorrect-selection",
+      "deterministic": false,
+      "cause": "Grouped listing rows put the directory once per row; the reader misassociated filenames with directories and lost the exact full-path answer, while the ungrouped listing passed.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "path-sessions.json stores no answer text. Missing: the reader's wrong path list. The fixture freezes compact full and grouped listings with the same five target paths."
+      }
+    },
+    {
+      "id": "runtime-state-ring",
+      "category": "runtime",
+      "plan_category": "runtime-state",
+      "title": "Ring state trace wrong value and formatted preload answers (quality task 0)",
+      "question": "In ring.py, a new Ring gets push(4), push(7), push(4), push(9), push(2), push(7), push(5), then pop(), pop(), then push(9). Return the two popped values joined by a comma, then the last item and the item count joined by a comma, then dropped, separated by | without spaces.",
+      "expected": "5,7|9,2|3",
+      "exact_format": "a,b|last,count|dropped separated by | without spaces",
+      "grader": {
+        "reference": "benchmarks/opencode_quality.py:correct",
+        "rule": "correct() compares the last non-empty line after backtick and whitespace removal; format_ok requires answer.strip() == want"
+      },
+      "fixture": {
+        "dir": "runtime/runtime-state-ring",
+        "files": [
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "ring.py"
+        ],
+        "generator": "benchmarks/opencode_quality.py:task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-quality.json -> rows[25]",
+        "native": {
+          "passed": false,
+          "tokens": 10546
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 1452
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Native row 24 answered '5,7|9,3|3' and failed; preload row 25 repeated the right state but ended with '**5,7|9,2|3**' (bold) and failed; preload row 49 had the right value followed by a trace and failed. Focus passed all three repeats."
+      },
+      "failure_type": "model-reasoning",
+      "deterministic": false,
+      "cause": "The native run mis-traced the ring eviction state; the two preload rows produced the right value inside bold or narrative text that fails the exact last-line grader.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer texts are stored in the quality rows; native and preload failure modes differ."
+      }
+    },
+    {
+      "id": "codex-runtime-state-ring",
+      "category": "runtime",
+      "plan_category": "runtime-state",
+      "title": "Codex Luna ring state wrong values, native and focus (task 0)",
+      "question": "In ring.py, a new Ring gets push(4), push(7), push(4), push(9), push(2), push(7), push(5), then pop(), pop(), then push(9). Return the two popped values joined by a comma, then the last item and the item count joined by a comma, then dropped, separated by | without spaces.",
+      "expected": "5,7|9,2|3",
+      "exact_format": "a,b|last,count|dropped separated by | without spaces",
+      "grader": {
+        "reference": "benchmarks/opencode_quality.py:correct",
+        "rule": "correct() compares the last non-empty line after backtick and whitespace removal; format_ok requires answer.strip() == want"
+      },
+      "fixture": {
+        "dir": "runtime/codex-runtime-state-ring",
+        "files": [
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "ring.py"
+        ],
+        "generator": "benchmarks/opencode_quality.py:task"
+      },
+      "historical": {
+        "source": "benchmarks/codex-quality-luna.json -> rows[0]",
+        "native": {
+          "passed": false,
+          "tokens": 12486
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 40538
+        },
+        "model": "gpt-6-luna",
+        "note": "Focus row 0 answered '7,4|9,3|3' (40,538 tokens) and native row 1 answered '5,2|9,3|6' (12,486 tokens); both failed. RESULTS notes both arms failed the two state traces."
+      },
+      "failure_type": "model-reasoning",
+      "deterministic": false,
+      "cause": "Both arms mis-simulated Ring.push dedupe and eviction counts; the failure is model state tracing, not evidence loss.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer texts are stored in the codex quality rows."
+      }
+    },
+    {
+      "id": "codex-runtime-state-bucket",
+      "category": "runtime",
+      "plan_category": "runtime-state",
+      "title": "Codex Luna bucket state wrong values, native and focus (task 1)",
+      "question": "In bucket.py, create Bucket(10, 2) and call take with (now, count) (1,7), (2,6), (3,6), (4,2), (9,11), (10,10) in order. Return yes or no for each call joined by commas, then the final level, separated by | without spaces.",
+      "expected": "yes,no,yes,yes,no,yes|0",
+      "exact_format": "yes/no per call joined by commas|final level separated by | without spaces",
+      "grader": {
+        "reference": "benchmarks/opencode_quality.py:correct",
+        "rule": "correct() compares the last non-empty line after backtick and whitespace removal; format_ok requires answer.strip() == want"
+      },
+      "fixture": {
+        "dir": "runtime/codex-runtime-state-bucket",
+        "files": [
+          "bucket.py",
+          "expected.txt",
+          "format.txt",
+          "question.txt"
+        ],
+        "generator": "benchmarks/opencode_quality.py:task"
+      },
+      "historical": {
+        "source": "benchmarks/codex-quality-luna.json -> rows[3]",
+        "native": {
+          "passed": false,
+          "tokens": 12485
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 17266
+        },
+        "model": "gpt-6-luna",
+        "note": "Native row 2 answered 'yes,no,no,yes,no,yes|0' (12,485 tokens); focus row 3 answered 'no,no,no,yes,no,yes|0' (17,266 tokens); both failed."
+      },
+      "failure_type": "model-reasoning",
+      "deterministic": false,
+      "cause": "Both arms mis-simulated Bucket.take refill and level updates across the six ordered calls.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer texts are stored in the codex quality rows."
+      }
+    },
+    {
+      "id": "exhaustive-post-legacy-prefix",
+      "category": "navigation",
+      "plan_category": "exhaustive-listing",
+      "title": "Exhaustive post_legacy search answered with src/ prefixes (quality task 5)",
+      "question": "Which files in src call post_legacy? Comments do not count. Return the count, then the file names sorted and joined by commas, separated by | without spaces.",
+      "expected": "7|m01.py,m07.py,m13.py,m19.py,m25.py,m31.py,m37.py",
+      "exact_format": "count|base file names sorted joined by commas separated by | without spaces",
+      "grader": {
+        "reference": "benchmarks/opencode_quality.py:correct",
+        "rule": "correct() compares the last non-empty line after backtick and whitespace removal; format_ok requires answer.strip() == want"
+      },
+      "fixture": {
+        "dir": "navigation/exhaustive-post-legacy-prefix",
+        "files": [
+          "expected-v2.txt",
+          "expected.txt",
+          "format-v2.txt",
+          "format.txt",
+          "question-v2.txt",
+          "question.txt",
+          "src/m00.py",
+          "src/m01.py",
+          "src/m02.py",
+          "src/m03.py",
+          "src/m04.py",
+          "src/m05.py",
+          "src/m06.py",
+          "src/m07.py",
+          "src/m08.py",
+          "src/m09.py",
+          "src/m10.py",
+          "src/m11.py",
+          "src/m12.py",
+          "src/m13.py",
+          "src/m14.py",
+          "src/m15.py",
+          "src/m16.py",
+          "src/m17.py",
+          "src/m18.py",
+          "src/m19.py",
+          "src/m20.py",
+          "src/m21.py",
+          "src/m22.py",
+          "src/m23.py",
+          "src/m24.py",
+          "src/m25.py",
+          "src/m26.py",
+          "src/m27.py",
+          "src/m28.py",
+          "src/m29.py",
+          "src/m30.py",
+          "src/m31.py",
+          "src/m32.py",
+          "src/m33.py",
+          "src/m34.py",
+          "src/m35.py",
+          "src/m36.py",
+          "src/m37.py",
+          "src/m38.py",
+          "src/m39.py"
+        ],
+        "generator": "benchmarks/opencode_quality.py:task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-quality.json -> rows[16]",
+        "native": {
+          "passed": true,
+          "tokens": 30030
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 1510
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Preload rows 16, 40 and 64 and focus rows 41 and 65 all returned '7|src/m01.py,src/m07.py,...' and failed; native rows 15, 39 and 63 passed. RESULTS records all five exhaustive failures naming the right seven files with a src/ prefix."
+      },
+      "failure_type": "ambiguous-question",
+      "deterministic": false,
+      "cause": "The question said 'file names' after asking about files in src; the model included the src/ directory prefix. The grader and historical result were not changed; corrected wording is version 2.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer texts are stored in the quality rows."
+      },
+      "versioned": {
+        "original": {
+          "wording": "Which files in src call post_legacy? Comments do not count. Return the count, then the file names sorted and joined by commas, separated by | without spaces.",
+          "expected": "7|m01.py,m07.py,m13.py,m19.py,m25.py,m31.py,m37.py",
+          "grader": {
+            "reference": "benchmarks/opencode_quality.py:correct",
+            "rule": "correct() compares the last non-empty line after backtick and whitespace removal; format_ok requires answer.strip() == want"
+          }
+        },
+        "corrected": {
+          "version": 2,
+          "wording": "Which files in src call post_legacy? Comments do not count. Return the count, then the base file names (without the src/ directory prefix) sorted and joined by commas, separated by | without spaces.",
+          "expected": "7|m01.py,m07.py,m13.py,m19.py,m25.py,m31.py,m37.py",
+          "files": [
+            "question-v2.txt",
+            "expected-v2.txt",
+            "format-v2.txt"
+          ]
+        }
+      }
+    },
+    {
+      "id": "codex-exhaustive-job-count",
+      "category": "diagnostics",
+      "plan_category": "exhaustive-listing",
+      "title": "Codex Luna miscounted ERROR lines in jobs.log (task 4)",
+      "question": "In jobs.log count the ERROR lines, list the distinct error codes sorted and joined by commas, and list the job numbers with code E12 in file order joined by commas. Return the three separated by | without spaces.",
+      "expected": "6|E12,E40,E77|1031,1388,1871",
+      "exact_format": "count|distinct codes sorted joined by commas|E12 job numbers in file order separated by | without spaces",
+      "grader": {
+        "reference": "benchmarks/opencode_quality.py:correct",
+        "rule": "correct() compares the last non-empty line after backtick and whitespace removal; format_ok requires answer.strip() == want"
+      },
+      "fixture": {
+        "dir": "diagnostics/codex-exhaustive-job-count",
+        "files": [
+          "expected.txt",
+          "format.txt",
+          "jobs.log",
+          "question.txt"
+        ],
+        "generator": "benchmarks/opencode_quality.py:task"
+      },
+      "historical": {
+        "source": "benchmarks/codex-quality-luna.json -> rows[9]",
+        "native": {
+          "passed": false,
+          "tokens": 18646
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 23421
+        },
+        "model": "gpt-6-luna",
+        "note": "Native row 9 answered '7|E12,E40,E77|1031,1388,1871' (18,646 tokens) and failed; focus row 8 answered the exact expected string (23,421 tokens) and passed. The log has six ERROR lines."
+      },
+      "failure_type": "model-reasoning",
+      "deterministic": false,
+      "cause": "The native run overcounted the six ERROR lines as seven while the codes and E12 job list were correct.",
+      "status": "documented",
+      "check": null,
+      "evidence": {
+        "answer_saved": true,
+        "note": "Answer text is stored in the codex quality row."
+      }
+    },
+    {
+      "id": "config-values-versions",
+      "category": "configuration",
+      "plan_category": "configuration-lookup",
+      "title": "Version and CI mismatch lookup failed for Codex Luna (values-sessions trials 1, 2, 4, 10)",
+      "question": "Check these settings in order: package.json#/dependencies/@sample~1queue, Cargo.toml#/dependencies/queue/version, ci.yaml#/jobs/integration/steps/1/env/QUEUE_VERSION, release.ini#/integration/approved, package.json#/devDependencies/@sample~1queue, ci.yaml#/jobs/staging/steps/1/env/QUEUE_VERSION, release.ini#/staging/approved. After # use JSON Pointer syntax, ~1 means slash, arrays start at zero. Give the runtime npm, Cargo and development npm versions in that order. Then list CI environments whose configured version differs from the approved version in release.ini as environment:configured->approved, in listed order. Separate fields with | and give no spaces or extra text.",
+      "expected": "3.7.5|3.7.6|3.7.8|staging:3.7.2->3.7.3",
+      "exact_format": "runtime|Cargo|development followed by |environment:configured->approved with no spaces or extra text",
+      "grader": {
+        "reference": "benchmarks/values_sessions.py:trial",
+        "rule": "passed = answer == ANSWER (ask/review use diff_sessions.measure with ANSWER); local select --values was verified against EXPECTED first"
+      },
+      "fixture": {
+        "dir": "configuration/config-values-versions",
+        "files": [
+          "Cargo.toml",
+          "ci.yaml",
+          "expected.txt",
+          "format.txt",
+          "package.json",
+          "question.txt",
+          "release.ini"
+        ],
+        "generator": "benchmarks/values_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/values-sessions.json -> trials[2]",
+        "native": {
+          "passed": false,
+          "tokens": 20911
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 17638
+        },
+        "model": "gpt-6-luna",
+        "note": "Codex Luna failed trials 1 (native, 20,911), 2 (focus MCP, 17,638), 4 (ask, 5,848) and 10 (native clearer format, 20,550). Claude Sonnet passed all six of its trials. Diagnostic[0] (Luna focus, 17,623) received all seven values but flagged a matching pair and missed the format; diagnostic[1] (Sonnet) passed after two refused requests."
+      },
+      "failure_type": "model-reasoning",
+      "deterministic": false,
+      "cause": "Luna could not produce the exact ordered string; the stored diagnostic says it flagged a matching pair of versions and missed the requested format.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "values-sessions.json stores no answer text for trials or diagnostics. Missing: the wrong answers for trials 1, 2, 4 and 10; only passed and usage are recorded."
+      }
+    },
+    {
+      "id": "config-focus-unguided",
+      "category": "configuration",
+      "plan_category": "configuration-lookup",
+      "title": "Unguided Codex focus answered UNRESOLVED on the setting lookup",
+      "question": "Read cache.ini. Give the cache region and TTL in that order. Return region|ttl with no spaces.",
+      "expected": "east-3|421",
+      "exact_format": "region|ttl with no spaces",
+      "grader": {
+        "reference": "benchmarks/focus_sessions.py:trial",
+        "rule": "passed = answer == want where want comes from fixture('config')"
+      },
+      "fixture": {
+        "dir": "configuration/config-focus-unguided",
+        "files": [
+          "cache.ini",
+          "expected.txt",
+          "format.txt",
+          "question.txt"
+        ],
+        "generator": "benchmarks/focus_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/focus-sessions.json -> unguided.rows[1]",
+        "native": {
+          "passed": true,
+          "tokens": 12281
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 28251
+        },
+        "model": "codex client (client recorded; model id not stored)",
+        "note": "Native row native[1] passed (12,281 tokens); unguided focus row 1 failed (28,251 tokens) with zero local TokenSaver calls and zero errors. RESULTS records that Codex returned UNRESOLVED without reaching TokenSaver; the guided focus retry later passed all 12 tasks."
+      },
+      "failure_type": "tool-misuse",
+      "deterministic": false,
+      "cause": "Without the routing hint the model answered UNRESOLVED without making a successful TokenSaver call, so it never obtained the cache.ini evidence.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "focus-sessions.json stores no answer text. Missing: the exact answer text; RESULTS reports it as UNRESOLVED, but no field in the row preserves it."
+      }
+    },
+    {
+      "id": "config-legacy-setting-lookup",
+      "category": "configuration",
+      "plan_category": "configuration-lookup",
+      "title": "Legacy read summary lost the settings.txt line 434 value (fixed)",
+      "question": "What is the exact invoice_region value?",
+      "expected": "cobalt-west-7",
+      "exact_format": "one short line from the evidence containing the exact value; UNKNOWN if absent",
+      "grader": {
+        "reference": "benchmarks/opencode.py:main",
+        "rule": "row.contains_expected = all word-boundary matches of expected tokens in the answer; UNKNOWN fails"
+      },
+      "fixture": {
+        "dir": "configuration/config-legacy-setting-lookup",
+        "files": [
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "settings.txt"
+        ],
+        "generator": "benchmarks/opencode.py:main"
+      },
+      "historical": {
+        "source": "benchmarks/RESULTS.md -> File lookups table, Setting at line 434 (line 3881)",
+        "native": {
+          "passed": true,
+          "tokens": 110714
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 174545
+        },
+        "model": "subq/subq-savant-1.4 (OpenCode 2.4.6)",
+        "note": "Built-in read passed at 110,714 tokens; v0.1 discovery failed at 174,545 tokens; v0.2 discovery passed at 95,176 and v0.2 direct with match passed at 62,443. RESULTS says SubQ answered UNKNOWN twice because the old summary lost the setting and filled the diagnostic sample with warnings."
+      },
+      "failure_type": "incorrect-selection",
+      "deterministic": true,
+      "cause": "The old summary sampled warnings instead of the requested literal setting, so the evidence for line 434 was missing from the summarized output; literal filtering before summarization now returns the whole matching line.",
+      "status": "fixed",
+      "check": "internal/condense/condense_test.go::TestLosslessMatchWholeLine",
+      "evidence": {
+        "answer_saved": false,
+        "note": "RESULTS.md reports the failure but the original answer text is not stored in a JSON recording. Missing: the exact submitted text beyond the reported UNKNOWN."
+      }
+    },
+    {
+      "id": "config-values-root-path-fix",
+      "category": "configuration",
+      "plan_category": "configuration-lookup",
+      "title": "Configured project root refused for select --values (fixed)",
+      "question": "Check these settings in order: package.json#/dependencies/@sample~1queue, Cargo.toml#/dependencies/queue/version, ci.yaml#/jobs/integration/steps/1/env/QUEUE_VERSION, release.ini#/integration/approved, package.json#/devDependencies/@sample~1queue, ci.yaml#/jobs/staging/steps/1/env/QUEUE_VERSION, release.ini#/staging/approved. After # use JSON Pointer syntax, ~1 means slash, arrays start at zero. Give the runtime npm, Cargo and development npm versions in that order. Then list CI environments whose configured version differs from the approved version in release.ini as environment:configured->approved, in listed order. Separate fields with | and give no spaces or extra text.",
+      "expected": "3.7.5|3.7.6|3.7.8|staging:3.7.2->3.7.3",
+      "exact_format": "runtime|Cargo|development followed by |environment:configured->approved with no spaces or extra text",
+      "grader": {
+        "reference": "benchmarks/values_sessions.py:trial",
+        "rule": "compare mode uses diff_sessions.measure with ANSWER and compare_ok on the preview; select --values was verified locally first"
+      },
+      "fixture": {
+        "dir": "configuration/config-values-root-path-fix",
+        "files": [
+          "Cargo.toml",
+          "ci.yaml",
+          "expected.txt",
+          "format.txt",
+          "package.json",
+          "question.txt",
+          "release.ini"
+        ],
+        "generator": "benchmarks/values_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/values-sessions.json -> diagnostics[1]",
+        "native": {
+          "passed": true,
+          "tokens": 10221
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 9922
+        },
+        "model": "sonnet (claude)",
+        "note": "Claude Sonnet native row trials[0] passed (10,221 tokens); diagnostic[1] passed (9,922 tokens) after two failed tool requests (errors=2, local_calls=3). RESULTS says the failed requests passed a redundant root path and the revised tool accepts the configured root."
+      },
+      "failure_type": "tool-misuse",
+      "deterministic": true,
+      "cause": "The first compare requests repeated the configured project root in --values arguments and were refused; the revised project-path handling accepts the configured root, and TestSelectValuesProjectPath enforces it.",
+      "status": "fixed",
+      "check": "internal/server/values_test.go::TestSelectValuesProjectPath",
+      "evidence": {
+        "answer_saved": false,
+        "note": "values-sessions.json diagnostics stores usage and counts but no answer text. Missing: the exact answer text; the pass and failed call counts are recorded."
+      }
+    },
+    {
+      "id": "migration-delay-units",
+      "category": "multi-file",
+      "plan_category": "migration",
+      "title": "Five-file delay-units migration patch failed import/syntax and behavior stages",
+      "question": "Migrate internal jobs from integer seconds to integer milliseconds under delay_ms. Public options and wire rows stay in seconds under delay_s. Wire delays must be nonnegative integers (reject booleans, None, floats and negatives with ValueError). In options only, missing or None uses the 2-second default, explicit zero stays zero, and negatives still fail. Convert once when options or wire data enter internal jobs, convert back at wire and display boundaries, and pass internal milliseconds directly to the scheduler. Keep pending false at zero. Target files, in order: settings.py, queue.py, wire.py, screen.py, metrics.py. Match literals: delay_s, isinstance. Make only the requested changes. Preserve unrelated behavior. Do not run commands that change state outside the listed files or access the network. Tests are run separately.",
+      "expected": "applied diff passes all delay-units behavior invariants; failure is null (passed true)",
+      "exact_format": null,
+      "grader": {
+        "reference": "benchmarks/line_behavior.py:verify",
+        "rule": "verify(fixture_case(case)) runs edits.verify over TESTS['delay-units'] in a read-only sandbox; a null failure means pass"
+      },
+      "fixture": {
+        "dir": "multi-file/migration-delay-units",
+        "files": [
+          "expected.txt",
+          "metrics.py",
+          "question.txt",
+          "queue.py",
+          "screen.py",
+          "settings.py",
+          "wire.py"
+        ],
+        "generator": "benchmarks/line_edits.py:write_project"
+      },
+      "historical": {
+        "source": "benchmarks/standalone.json -> revised[22]",
+        "native": {
+          "passed": false,
+          "tokens": 90974
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": 7018
+        },
+        "model": "gpt-6-luna",
+        "note": "Native attempt line-pilot[1] failed at 90,974 tokens. Prepared attempts: line-tiny[0] applied but failed behavior (22,395); standalone revised[22] applied but failed TEST_IMPORT_OR_SYNTAX (7,018). Coordinate runs: initial match invalid (7,172), initial numbered DELAY_WIRE_ROUNDTRIP (6,451), review numbered DELAY_DISPLAY_SECONDS (6,510), review match invalid (6,621), coordinate_pilot match DELAY_OPTIONS_DEFAULT (6,674), indentation_pilot match TEST_IMPORT_OR_SYNTAX (6,734), coordinate_pilot numbered passed (6,441), exact mode passed (7,080)."
+      },
+      "failure_type": "model-reasoning",
+      "deterministic": false,
+      "cause": "The model-generated multi-file patch converted units inconsistently, broke imports/syntax or dropped the default option depending on the round; the fixture behavior tests expose different failure stages.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "The recordings store applied, failure stage and token totals but no proposal text. Missing: the patch text for each failed stage. Fixture contains the exact five original project files."
+      }
+    },
+    {
+      "id": "mcp-column-lookup-recovery",
+      "category": "diagnostics",
+      "plan_category": "mcp-recovery",
+      "title": "Kimi column lookup retried invalid tool calls and over-budget reads",
+      "question": "Inspect bundle.js. For EVERY register(\"shipment\",...) call, return the second argument and the numeric timeout in source order. Use the format name:timeout|name:timeout without quotes or extra text. Read only this file. No edits, network or other files.",
+      "expected": "fn3fdba3:17|fn5ef6fd:1098|fn580811:905|fnbba589:58",
+      "exact_format": "name:timeout|name:timeout without quotes or extra text",
+      "grader": {
+        "reference": "benchmarks/column_sessions.py:trial",
+        "rule": "passed = answer.strip() == want; field_checks records each expected field match"
+      },
+      "fixture": {
+        "dir": "diagnostics/mcp-column-lookup-recovery",
+        "files": [
+          "bundle.js",
+          "expected.txt",
+          "format.txt",
+          "question.txt"
+        ],
+        "generator": "benchmarks/column_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/column-sessions.json -> [1]",
+        "native": {
+          "passed": true,
+          "tokens": null
+        },
+        "prepared": {
+          "passed": false,
+          "tokens": null
+        },
+        "model": "kimi-k3",
+        "note": "Kimi native row 0 passed (1.28186 credits). MCP rows 1, 2, 7, 8 and 10 failed: row 1 stopped after at least 18 calls/17 errors; row 2 stopped after 3 calls/3 errors despite long-line hints; row 7 traced except, except, read with 3 errors; rows 8 and 10 made one select:columns call, no errors, but missed the first field (field_checks first false) at 1.67723 and 1.79551 credits. Grok MCP row 4 passed with one call; Grok native row 5 missed the first field."
+      },
+      "failure_type": "recovery-failure",
+      "deterministic": false,
+      "cause": "The model combined except with context and no literal and then issued an over-budget whole-line read; after refusals it repeated calls, and completed MCP attempts still missed the first field. Error wording changed but the server refuses the same inputs.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "column-sessions.json stores field_checks, call/error counts and credits but no answer text. Missing: the submitted answer strings. Fixture is the full single-line 280-call bundle.js."
+      }
+    },
+    {
+      "id": "mcp-focus-initial-config-retry",
+      "category": "configuration",
+      "plan_category": "mcp-recovery",
+      "title": "Initial focused config lookup needed a retry after a redundant path error",
+      "question": "Read cache.ini. Give the cache region and TTL in that order. Return region|ttl with no spaces.",
+      "expected": "east-3|421",
+      "exact_format": "region|ttl with no spaces",
+      "grader": {
+        "reference": "benchmarks/focus_sessions.py:trial",
+        "rule": "passed = answer == want where want comes from fixture('config')"
+      },
+      "fixture": {
+        "dir": "configuration/mcp-focus-initial-config-retry",
+        "files": [
+          "cache.ini",
+          "expected.txt",
+          "format.txt",
+          "question.txt"
+        ],
+        "generator": "benchmarks/focus_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/focus-sessions.json -> initial.rows[0]",
+        "native": {
+          "passed": true,
+          "tokens": 10662
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 4933
+        },
+        "model": "claude client (client recorded; model id not stored)",
+        "note": "Native row native[0] passed (10,662 tokens). Initial focus row 0 passed (4,933 tokens) but recorded one failed tool call (errors=1, local_calls=2). Initial diagnosis row 2 showed the same one-error retry. RESULTS says both Claude trials needed a retry and an isolated diagnostic reproduced a redundant path."
+      },
+      "failure_type": "tool-misuse",
+      "deterministic": false,
+      "cause": "The focused call included a redundant path argument and was refused; a second call succeeded. Recovery worked, so the regression is the avoidable failed tool call, not a wrong final answer.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "focus-sessions.json stores no answer text and no tool error text. Missing: the submitted answer and the exact refused arguments."
+      }
+    },
+    {
+      "id": "mcp-focus-initial-diagnosis-retry",
+      "category": "diagnostics",
+      "plan_category": "mcp-recovery",
+      "title": "Initial focused diagnosis needed a retry after a failed tool call",
+      "question": "Diagnose the failure in shipping.log using shipping.py, plans.json and delivery.md. Give the failed case name, plan, required comparison operator for free shipping, and the correct fees at 3499, 3500 and 3501 for that plan. Return only case|plan|operator|fee1|fee2|fee3 with no spaces.",
+      "expected": "exact_threshold|priority|>=|475|0|0",
+      "exact_format": "case|plan|operator|fee1|fee2|fee3 with no spaces",
+      "grader": {
+        "reference": "benchmarks/focus_sessions.py:trial",
+        "rule": "passed = answer == want where want comes from fixture('diagnosis')"
+      },
+      "fixture": {
+        "dir": "diagnostics/mcp-focus-initial-diagnosis-retry",
+        "files": [
+          "delivery.md",
+          "expected.txt",
+          "format.txt",
+          "plans.json",
+          "question.txt",
+          "shipping.log",
+          "shipping.py"
+        ],
+        "generator": "benchmarks/focus_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/focus-sessions.json -> initial.rows[2]",
+        "native": {
+          "passed": true,
+          "tokens": 29824
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 5790
+        },
+        "model": "claude client (client recorded; model id not stored)",
+        "note": "Native row native[2] passed (29,824 tokens). Initial focus row 2 passed (5,790 tokens) with one failed tool call (errors=1, local_calls=2). RESULTS says both initial Claude trials needed a retry."
+      },
+      "failure_type": "tool-misuse",
+      "deterministic": false,
+      "cause": "The focused call failed once before the retry succeeded; the final diagnosis was correct, so recovery succeeded but the failed call was avoidable.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "focus-sessions.json stores no answer text or error text. Missing: the submitted answer and the failed call arguments."
+      }
+    },
+    {
+      "id": "mcp-focus-unguided-diagnosis",
+      "category": "diagnostics",
+      "plan_category": "mcp-recovery",
+      "title": "Unguided focus diagnosis made 11 calls including 6 errors before passing",
+      "question": "Diagnose the failure in shipping.log using shipping.py, plans.json and delivery.md. Give the failed case name, plan, required comparison operator for free shipping, and the correct fees at 3499, 3500 and 3501 for that plan. Return only case|plan|operator|fee1|fee2|fee3 with no spaces.",
+      "expected": "exact_threshold|priority|>=|475|0|0",
+      "exact_format": "case|plan|operator|fee1|fee2|fee3 with no spaces",
+      "grader": {
+        "reference": "benchmarks/focus_sessions.py:trial",
+        "rule": "passed = answer == want where want comes from fixture('diagnosis')"
+      },
+      "fixture": {
+        "dir": "diagnostics/mcp-focus-unguided-diagnosis",
+        "files": [
+          "delivery.md",
+          "expected.txt",
+          "format.txt",
+          "plans.json",
+          "question.txt",
+          "shipping.log",
+          "shipping.py"
+        ],
+        "generator": "benchmarks/focus_sessions.py:fixture"
+      },
+      "historical": {
+        "source": "benchmarks/focus-sessions.json -> unguided.rows[2]",
+        "native": {
+          "passed": true,
+          "tokens": 29824
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 23467
+        },
+        "model": "claude client (client recorded; model id not stored)",
+        "note": "Native row native[2] passed (29,824 tokens); unguided focus row 2 passed (23,467 tokens) with 11 local calls and 6 errors. RESULTS says the unguided total was 80,485 with 3/4 correct and Claude made 11 calls including six errors for the diagnosis."
+      },
+      "failure_type": "recovery-failure",
+      "deterministic": false,
+      "cause": "Without the hint the model repeated failing tool calls before finding the evidence; even though the diagnosis eventually passed, more than half the calls failed.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "focus-sessions.json stores no answer text or error text. Missing: the exact failed calls and final answer."
+      }
+    },
+    {
+      "id": "mcp-opencode-focus-call-errors",
+      "category": "diagnostics",
+      "plan_category": "mcp-recovery",
+      "title": "Focus agent logged 37 calls and 14 errors on one test-fix task (pilot run 1)",
+      "question": "Diagnose the failure in tests.log using billing.py. Return only the corrected Python return statement using existing variables and integer arithmetic.",
+      "expected": "return count * price - fee",
+      "exact_format": "one line starting with 'return '; no newline",
+      "grader": {
+        "reference": "benchmarks/sessions.py:check_edit",
+        "rule": "check_edit validates behavior; exact format requires a single return line"
+      },
+      "fixture": {
+        "dir": "diagnostics/mcp-opencode-focus-call-errors",
+        "files": [
+          "billing.py",
+          "expected.txt",
+          "format.txt",
+          "question.txt",
+          "tests.log"
+        ],
+        "generator": "benchmarks/sessions.py:task"
+      },
+      "historical": {
+        "source": "benchmarks/opencode-subq-pilot-1.json -> rows[15]",
+        "native": {
+          "passed": true,
+          "tokens": 17114
+        },
+        "prepared": {
+          "passed": true,
+          "tokens": 97647
+        },
+        "model": "subq/subq-savant-1.5",
+        "note": "Task 1 repeat 1 native row 12 passed in 17,114 tokens; focus row 15 passed in 97,647 tokens with 37 MCP calls, 14 errors and failures budget=2, tool=12, 21 steps. Run 1 focus aggregate: 83 calls/34 errors; run 2 (opencode-subq-pilot-2.json): 38/14; run 3 (opencode-subq-pilot-3.json): 22/11, all 6/6 correct. RESULTS notes range, absolute-path and stray task-field errors and later clearer messages."
+      },
+      "failure_type": "recovery-failure",
+      "deterministic": false,
+      "cause": "The focus agent repeatedly issued refused tool arguments (ranges past EOF, absolute paths, log files or a stray task field), spending most of its tokens on failed calls before answering; the recorded message changes clarified recovery but did not change the server refusals.",
+      "status": "evidence-incomplete",
+      "check": null,
+      "evidence": {
+        "answer_saved": false,
+        "note": "opencode-subq-pilot-1.json row 15 has no answer field (sessions.keep_answer was not written for the pilot rows); only calls, errors, failures and usage are recorded. Missing: the answer text, though passed is true."
+      }
+    }
+  ]
+}

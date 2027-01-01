@@ -1,0 +1,454 @@
+{
+  "encoding": "o200k_base",
+  "totals": {
+    "default": 112611,
+    "deny": 13209,
+    "reader": 9186,
+    "vs_default": {
+      "reduction": 91.84,
+      "median": 91.35,
+      "saved_90": 24,
+      "smaller": 24
+    },
+    "vs_deny": {
+      "reduction": 30.46,
+      "median": 29.41,
+      "saved_90": 0,
+      "smaller": 24
+    }
+  },
+  "rows": [
+    {
+      "task": 0,
+      "family": "test-fix",
+      "prompt_tokens": 150,
+      "prompt_digest": "30363c8f391edefc7345c5042713e76e9f94d369b886e78a8cc6f797e3f1bd5c",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4711
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 578
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 411
+      }
+    },
+    {
+      "task": 1,
+      "family": "test-fix",
+      "prompt_tokens": 152,
+      "prompt_digest": "24c0ae2eaff7fc2eadc26c7b8fa163c074067dd0fc06c7f9b4071dec2f574855",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4718
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 576
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 409
+      }
+    },
+    {
+      "task": 2,
+      "family": "test-fix",
+      "prompt_tokens": 153,
+      "prompt_digest": "4c64b057c7b8f212e0d5f38b9e1292932801af434533c2915cd8b150ada64e0e",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4722
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 577
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 410
+      }
+    },
+    {
+      "task": 3,
+      "family": "test-fix",
+      "prompt_tokens": 153,
+      "prompt_digest": "00124b9c55d96a202d394002e4a49262f88de5bb31b39315910c13c7a7b574f1",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4719
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 577
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 410
+      }
+    },
+    {
+      "task": 4,
+      "family": "build",
+      "prompt_tokens": 161,
+      "prompt_digest": "0d3c5248572d47dc72a9692cc178674e94ecc6019cfafd842908e94471ab7a47",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4721
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 585
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 415
+      }
+    },
+    {
+      "task": 5,
+      "family": "build",
+      "prompt_tokens": 161,
+      "prompt_digest": "fabf21b9ddebb23003fcb6941f54c87e5d547bcefefdea123f12223b04c25be6",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4724
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 579
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 415
+      }
+    },
+    {
+      "task": 6,
+      "family": "build",
+      "prompt_tokens": 159,
+      "prompt_digest": "9368440b046de644e22f676dbf16b28093f77f46dcc3a0780b43613559f49df2",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4722
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 577
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 413
+      }
+    },
+    {
+      "task": 7,
+      "family": "build",
+      "prompt_tokens": 161,
+      "prompt_digest": "0578562fd74e46851d96b4ddd637e1f6418fa7ba638403ed704a86061b4fba22",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4730
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 582
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 409
+      }
+    },
+    {
+      "task": 8,
+      "family": "logs",
+      "prompt_tokens": 154,
+      "prompt_digest": "102481f5a1cfe297ef42fbb041588fc216ca65ad520444b849d9a6086f5b2164",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4717
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 578
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 408
+      }
+    },
+    {
+      "task": 9,
+      "family": "logs",
+      "prompt_tokens": 154,
+      "prompt_digest": "8774a1dad7c16fe397c08e8766d1cd868c2fec2f7297122f55fd2e2870e62506",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4717
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 578
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 408
+      }
+    },
+    {
+      "task": 10,
+      "family": "diff",
+      "prompt_tokens": 182,
+      "prompt_digest": "90067101305069b0d3594e341b8a2717e8c3d3e615cc1d9953d11b243d67940a",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4744
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 611
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 441
+      }
+    },
+    {
+      "task": 11,
+      "family": "diff",
+      "prompt_tokens": 182,
+      "prompt_digest": "e157c2701b58458cb0d3a95f8dea65f2ba634cd48b1cd8c86d0425866ee971d7",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4747
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 602
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 438
+      }
+    },
+    {
+      "task": 12,
+      "family": "navigation",
+      "prompt_tokens": 84,
+      "prompt_digest": "9728a03f22a6242e6d09dd4fed605750eaaea75e6c503eb02abe08a06c253532",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4654
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 509
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 342
+      }
+    },
+    {
+      "task": 13,
+      "family": "navigation",
+      "prompt_tokens": 84,
+      "prompt_digest": "a724fc51831cdb55c05b388d9abeba4a86af1dc2675cbb664527c70733c8d59f",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4651
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 506
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 339
+      }
+    },
+    {
+      "task": 14,
+      "family": "refactor",
+      "prompt_tokens": 140,
+      "prompt_digest": "6c6d30199430a223f6dd96eb046c8be5455566f82c0787619618915dccd85298",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4704
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 568
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 398
+      }
+    },
+    {
+      "task": 15,
+      "family": "refactor",
+      "prompt_tokens": 140,
+      "prompt_digest": "36438d9d5d6efcd9e2e557d7a16e5641781674324ee85d7cd3914a9371712016",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4704
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 568
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 392
+      }
+    },
+    {
+      "task": 16,
+      "family": "configuration",
+      "prompt_tokens": 59,
+      "prompt_digest": "2755fc6cca4ebd55527ec8cbbfe0176b5440ca105f43a69dee315648fef818ca",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4624
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 479
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 315
+      }
+    },
+    {
+      "task": 17,
+      "family": "configuration",
+      "prompt_tokens": 59,
+      "prompt_digest": "5f8a724a21293480502f727d8993af47e4501626d9d530f3b2338f6397f97e92",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4627
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 482
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 315
+      }
+    },
+    {
+      "task": 18,
+      "family": "docs",
+      "prompt_tokens": 158,
+      "prompt_digest": "b541df7424ee0dac28cc05cd02852bf940bf92550a0be1abd63caa33c8f0d8ed",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4725
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 580
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 419
+      }
+    },
+    {
+      "task": 19,
+      "family": "docs",
+      "prompt_tokens": 158,
+      "prompt_digest": "feb52a864cca45ab134f28e57e7f5a13cb08387b7fa6834b9f9f579eb6b9056f",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4728
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 583
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 419
+      }
+    },
+    {
+      "task": 20,
+      "family": "implementation",
+      "prompt_tokens": 77,
+      "prompt_digest": "a0922ac6eaa8866bfc7c80f16364dd322c071ad2265f9e14255338ad741c6a8d",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4646
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 501
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 331
+      }
+    },
+    {
+      "task": 21,
+      "family": "implementation",
+      "prompt_tokens": 77,
+      "prompt_digest": "7d590baad040739cbf13d84366ff8bacf0fac3ca5d30336d4313c13f368516bb",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4646
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 501
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 325
+      }
+    },
+    {
+      "task": 22,
+      "family": "small-file",
+      "prompt_tokens": 48,
+      "prompt_digest": "18bc4104bf546b1d023feaebc79b17e22591b1979619a3dda48434d0bea21ff2",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4605
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 466
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 299
+      }
+    },
+    {
+      "task": 23,
+      "family": "small-file",
+      "prompt_tokens": 48,
+      "prompt_digest": "675df69ada9d0a711d2a2aeae5fc5fc09eb5184fecfa26b130fa3e9940fa8260",
+      "default": {
+        "tools": 12,
+        "request_tokens": 4605
+      },
+      "deny": {
+        "tools": 0,
+        "request_tokens": 466
+      },
+      "reader": {
+        "tools": 0,
+        "request_tokens": 305
+      }
+    }
+  ]
+}

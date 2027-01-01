@@ -1,0 +1,7 @@
+2026-12-24T01:00:01 [info] GET /health 200 1ms
+  (×60 similar)
+2026-12-24T01:01:00 [info] starting migration 0042
+2026-12-24T01:01:01 [error] migration 0042 failed: relation "orders" already exists
+2026-12-24T01:01:01 [error]     at runMigration (/app/db/migrate.js:88:11)
+2026-12-24T01:02:01 [info] GET /health 200 1ms
+  (×40 similar)

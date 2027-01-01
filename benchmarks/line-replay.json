@@ -1,0 +1,80 @@
+{
+  "revision": "315643960648397cba7511483e8df44add98eeef",
+  "encoding": "o200k_base",
+  "files": 129,
+  "eligible": 1937,
+  "grep_tokens": 1662021,
+  "cases": 1937,
+  "targets": 9020,
+  "matching_lines": 18513,
+  "occurrences": 19559,
+  "full_tokens": 21879075,
+  "prompt_tokens": 1543093,
+  "verified_prompts": 1926,
+  "verified_diffs": 1925,
+  "verified_edits": 17892,
+  "smaller_than_grep": 743,
+  "smaller": 1925,
+  "at_least_90": 1322,
+  "diff_refused": 1,
+  "grep_fallback_tokens": 52219,
+  "fallback_tokens": 334822,
+  "budget_refused": 11,
+  "tokens_with_grep_fallback": 1595312,
+  "saved_vs_grep_percent": 4.01,
+  "incomplete_evidence": 0,
+  "incorrect_diff": 0,
+  "misses": [
+    [
+      "Bearer",
+      "diff_refused"
+    ],
+    [
+      "Message",
+      "budget_refused"
+    ],
+    [
+      "order",
+      "budget_refused"
+    ],
+    [
+      "Writer",
+      "budget_refused"
+    ],
+    [
+      "Serve",
+      "budget_refused"
+    ],
+    [
+      "Request",
+      "budget_refused"
+    ],
+    [
+      "Printf",
+      "budget_refused"
+    ],
+    [
+      "Summary",
+      "budget_refused"
+    ],
+    [
+      "Input",
+      "budget_refused"
+    ],
+    [
+      "regex",
+      "budget_refused"
+    ],
+    [
+      "Limits",
+      "budget_refused"
+    ],
+    [
+      "syntax",
+      "budget_refused"
+    ]
+  ],
+  "tokens_including_fallbacks": 1877915,
+  "median_percent_including_fallbacks": 92.02,
+  "saved_percent": 91.42
+}

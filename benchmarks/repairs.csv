@@ -1,0 +1,13 @@
+agent,model,task,enabled,guided,fixture,tools,repeats,failed_tools,input,cache_read,cache_write,output,reasoning,total,usd,seconds,mcp_calls,mcp_errors,source_bytes,returned_bytes,exact,passed
+codex,gpt-6-luna,context,False,True,5b2c92c8a04879b05a1a3d9d7b7cd935f28fc5c94c80d4f9a7b335d55429cc98,command_execution command_execution,0,0,71716,57027,,160,0,71876,,9.3,0,0,0,0,False,False
+codex,gpt-6-luna,context,True,True,5b2c92c8a04879b05a1a3d9d7b7cd935f28fc5c94c80d4f9a7b335d55429cc98,mcp_tool_call mcp_tool_call mcp_tool_call,0,0,113591,108572,,292,0,113883,,13.09,3,0,71662,8723,False,False
+codex,gpt-6-luna,utf16,True,True,731d6dfda1366c50c0adf143132df4f1356853613682123bf717193a98a4dcc9,mcp_tool_call,0,0,65012,42174,,115,0,65127,,9.23,1,0,4176,4215,False,True
+codex,gpt-6-luna,utf16,False,True,731d6dfda1366c50c0adf143132df4f1356853613682123bf717193a98a4dcc9,command_execution command_execution,0,0,64397,53613,,202,0,64599,,11.16,0,0,0,0,False,True
+codex,gpt-6-luna,settings,False,True,1ad945601f50c72c6495f5bc191330a592f3ceaf8f807848842d7ab5c2389bcf,command_execution command_execution command_execution,0,0,101371,83232,,223,0,101594,,11.09,0,0,0,0,True,True
+codex,gpt-6-luna,settings,True,True,1ad945601f50c72c6495f5bc191330a592f3ceaf8f807848842d7ab5c2389bcf,mcp_tool_call,0,0,63775,62159,,190,0,63965,,9.68,1,0,54872,445,True,True
+claude,sonnet,context,True,True,8030f198deac6c45f7e2d85db1e5fa187d4fb82e7dc88bb14f5eefa823c1e92e,mcp__tokensaver__condense,0,0,15167,6277,8886,237,,15404,0.0385497,4.58,1,0,23446,5048,True,True
+claude,sonnet,context,False,True,8030f198deac6c45f7e2d85db1e5fa187d4fb82e7dc88bb14f5eefa823c1e92e,Read Read,0,0,25523,9011,16508,356,,25879,0.0705011,6.01,0,0,0,0,True,True
+claude,sonnet,utf16,False,True,dac9e2aea7f15c9f94f147ae3d0791357acac4ce7c3b52503dce724cfbcd3f4a,Read Read,0,0,13927,9007,4916,171,,14098,0.0222827,4.19,0,0,0,0,False,True
+claude,sonnet,utf16,True,True,dac9e2aea7f15c9f94f147ae3d0791357acac4ce7c3b52503dce724cfbcd3f4a,mcp__tokensaver__condense,0,0,14751,9990,4757,175,,14926,0.021785,4.38,1,0,4176,4257,False,True
+claude,sonnet,settings,True,True,1ad945601f50c72c6495f5bc191330a592f3ceaf8f807848842d7ab5c2389bcf,mcp__tokensaver__condense,0,0,13118,9968,3146,373,,13491,0.0173188,4.84,1,0,54872,485,True,True
+claude,sonnet,settings,False,True,1ad945601f50c72c6495f5bc191330a592f3ceaf8f807848842d7ab5c2389bcf,Grep,0,0,11721,8985,2732,206,,11927,0.0138945,4.24,0,0,0,0,True,True

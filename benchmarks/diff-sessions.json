@@ -1,0 +1,71 @@
+[
+  {
+    "agent": "codex",
+    "model": "gpt-6-luna",
+    "prepared": true,
+    "fixture": "af0d70f1493609d5febf6193d561500f9022283d851aa708d9f15a8665b4a4a9",
+    "effort": "low",
+    "prompt_bytes": 1127,
+    "input": 5785,
+    "cache_read": 0,
+    "output": 15,
+    "total": 5800,
+    "passed": true
+  },
+  {
+    "agent": "codex",
+    "model": "gpt-6-luna",
+    "prepared": false,
+    "fixture": "af0d70f1493609d5febf6193d561500f9022283d851aa708d9f15a8665b4a4a9",
+    "effort": "low",
+    "prompt_bytes": 279,
+    "tools": [
+      "command_execution"
+    ],
+    "repeats": 0,
+    "failed_tools": 0,
+    "input": 17160,
+    "cache_read": 6078,
+    "cache_write": null,
+    "output": 50,
+    "reasoning": 0,
+    "total": 17210,
+    "usd": null,
+    "passed": true
+  },
+  {
+    "agent": "claude",
+    "model": "sonnet",
+    "prepared": false,
+    "fixture": "af0d70f1493609d5febf6193d561500f9022283d851aa708d9f15a8665b4a4a9",
+    "effort": "low",
+    "prompt_bytes": 279,
+    "tools": [
+      "Glob",
+      "Read"
+    ],
+    "repeats": 0,
+    "failed_tools": 0,
+    "input": 20898,
+    "cache_read": 9523,
+    "cache_write": 11369,
+    "output": 141,
+    "reasoning": null,
+    "total": 21039,
+    "usd": 0.047850300000000005,
+    "passed": true
+  },
+  {
+    "agent": "claude",
+    "model": "sonnet",
+    "prepared": true,
+    "fixture": "af0d70f1493609d5febf6193d561500f9022283d851aa708d9f15a8665b4a4a9",
+    "effort": "low",
+    "prompt_bytes": 1081,
+    "input": 1251,
+    "cache_read": 0,
+    "output": 13,
+    "total": 1264,
+    "passed": true
+  }
+]

@@ -1,0 +1,253 @@
+{
+  "encoding": "o200k_base",
+  "output": {
+    "original": 196297,
+    "returned": 2260,
+    "saved_percent": 98.85,
+    "median_percent": 99.29,
+    "smaller": 24,
+    "saved_90": 24
+  },
+  "cli_output": {
+    "original": 196297,
+    "returned": 2936,
+    "saved_percent": 98.5,
+    "median_percent": 98.96,
+    "smaller": 24,
+    "saved_90": 24
+  },
+  "mcp_vs_cat": {
+    "original": 196417,
+    "returned": 3244,
+    "saved_percent": 98.35,
+    "median_percent": 98.81,
+    "smaller": 24,
+    "saved_90": 24
+  },
+  "mcp_vs_rg": {
+    "original": 2986,
+    "returned": 3244,
+    "saved_percent": -8.64,
+    "median_percent": -26.59,
+    "smaller": 8,
+    "saved_90": 0
+  },
+  "cases": [
+    {
+      "file": "tests-00.log",
+      "raw": 9062,
+      "view": 77,
+      "cli": 119,
+      "cat": 9067,
+      "mcp": 128,
+      "rg": 105
+    },
+    {
+      "file": "tests-01.log",
+      "raw": 7352,
+      "view": 215,
+      "cli": 253,
+      "cat": 7357,
+      "mcp": 266,
+      "rg": 274
+    },
+    {
+      "file": "tests-02.log",
+      "raw": 7844,
+      "view": 143,
+      "cli": 181,
+      "cat": 7849,
+      "mcp": 194,
+      "rg": 196
+    },
+    {
+      "file": "tests-03.log",
+      "raw": 9722,
+      "view": 77,
+      "cli": 119,
+      "cat": 9727,
+      "mcp": 128,
+      "rg": 105
+    },
+    {
+      "file": "tests-04.log",
+      "raw": 7865,
+      "view": 215,
+      "cli": 253,
+      "cat": 7870,
+      "mcp": 266,
+      "rg": 274
+    },
+    {
+      "file": "tests-05.log",
+      "raw": 8384,
+      "view": 143,
+      "cli": 181,
+      "cat": 8389,
+      "mcp": 194,
+      "rg": 196
+    },
+    {
+      "file": "tests-06.log",
+      "raw": 10382,
+      "view": 77,
+      "cli": 119,
+      "cat": 10387,
+      "mcp": 128,
+      "rg": 105
+    },
+    {
+      "file": "tests-07.log",
+      "raw": 8378,
+      "view": 215,
+      "cli": 253,
+      "cat": 8383,
+      "mcp": 266,
+      "rg": 274
+    },
+    {
+      "file": "tests-08.log",
+      "raw": 8924,
+      "view": 143,
+      "cli": 181,
+      "cat": 8929,
+      "mcp": 194,
+      "rg": 196
+    },
+    {
+      "file": "tests-09.log",
+      "raw": 11042,
+      "view": 81,
+      "cli": 123,
+      "cat": 11047,
+      "mcp": 132,
+      "rg": 107
+    },
+    {
+      "file": "tests-10.log",
+      "raw": 8891,
+      "view": 215,
+      "cli": 253,
+      "cat": 8896,
+      "mcp": 266,
+      "rg": 274
+    },
+    {
+      "file": "tests-11.log",
+      "raw": 9464,
+      "view": 143,
+      "cli": 181,
+      "cat": 9469,
+      "mcp": 194,
+      "rg": 196
+    },
+    {
+      "file": "logs-00.log",
+      "raw": 6215,
+      "view": 43,
+      "cli": 60,
+      "cat": 6220,
+      "mcp": 74,
+      "rg": 57
+    },
+    {
+      "file": "logs-01.log",
+      "raw": 6714,
+      "view": 43,
+      "cli": 60,
+      "cat": 6719,
+      "mcp": 74,
+      "rg": 57
+    },
+    {
+      "file": "logs-02.log",
+      "raw": 7010,
+      "view": 43,
+      "cli": 60,
+      "cat": 7015,
+      "mcp": 74,
+      "rg": 57
+    },
+    {
+      "file": "logs-03.log",
+      "raw": 6455,
+      "view": 43,
+      "cli": 60,
+      "cat": 6460,
+      "mcp": 74,
+      "rg": 57
+    },
+    {
+      "file": "logs-04.log",
+      "raw": 6970,
+      "view": 43,
+      "cli": 60,
+      "cat": 6975,
+      "mcp": 74,
+      "rg": 57
+    },
+    {
+      "file": "logs-05.log",
+      "raw": 7274,
+      "view": 43,
+      "cli": 60,
+      "cat": 7279,
+      "mcp": 74,
+      "rg": 57
+    },
+    {
+      "file": "logs-06.log",
+      "raw": 9304,
+      "view": 43,
+      "cli": 60,
+      "cat": 9309,
+      "mcp": 74,
+      "rg": 57
+    },
+    {
+      "file": "logs-07.log",
+      "raw": 7226,
+      "view": 43,
+      "cli": 60,
+      "cat": 7231,
+      "mcp": 74,
+      "rg": 57
+    },
+    {
+      "file": "logs-08.log",
+      "raw": 7538,
+      "view": 43,
+      "cli": 60,
+      "cat": 7543,
+      "mcp": 74,
+      "rg": 57
+    },
+    {
+      "file": "logs-09.log",
+      "raw": 6935,
+      "view": 43,
+      "cli": 60,
+      "cat": 6940,
+      "mcp": 74,
+      "rg": 57
+    },
+    {
+      "file": "logs-10.log",
+      "raw": 7482,
+      "view": 43,
+      "cli": 60,
+      "cat": 7487,
+      "mcp": 74,
+      "rg": 57
+    },
+    {
+      "file": "logs-11.log",
+      "raw": 9864,
+      "view": 43,
+      "cli": 60,
+      "cat": 9869,
+      "mcp": 74,
+      "rg": 57
+    }
+  ]
+}

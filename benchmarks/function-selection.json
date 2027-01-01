@@ -1,0 +1,30 @@
+{
+  "revision": "315643960648397cba7511483e8df44add98eeef",
+  "python": "3.14.10",
+  "go": {
+    "corpus": "d14e497e4b7d495d6a4a09b108911886ca1c88affea45f8da994d91a9a1f503f",
+    "pairs": 200,
+    "complete": 200,
+    "failures": {},
+    "original": 962759,
+    "returned": 179903,
+    "saved_percent": 81.31,
+    "median_percent": 80.04,
+    "smaller": 200,
+    "saved_90": 23
+  },
+  "python_stdlib": {
+    "corpus": "deea94d5d53ee44e098069ef7e1cf334d49f35a6356d09eb7944f7e04eb3228c",
+    "pairs": 200,
+    "complete": 199,
+    "failures": {
+      "sensitive": 1
+    },
+    "original": 6115290,
+    "returned": 160322,
+    "saved_percent": 97.38,
+    "median_percent": 97.5,
+    "smaller": 199,
+    "saved_90": 190
+  }
+}

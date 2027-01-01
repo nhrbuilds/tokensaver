@@ -1,0 +1,320 @@
+make[1]: Entering directory '/home/dev/shop/pkg/mod0'
+gcc -O2 -Wall -c src/mod0_part1.c -o build/mod0_part1.o
+
+gcc -O2 -Wall -c src/mod0_part2.c -o build/mod0_part2.o
+
+gcc -O2 -Wall -c src/mod0_part3.c -o build/mod0_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod0'
+make[1]: Entering directory '/home/dev/shop/pkg/mod1'
+gcc -O2 -Wall -c src/mod1_part1.c -o build/mod1_part1.o
+
+gcc -O2 -Wall -c src/mod1_part2.c -o build/mod1_part2.o
+
+gcc -O2 -Wall -c src/mod1_part3.c -o build/mod1_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod1'
+make[1]: Entering directory '/home/dev/shop/pkg/mod2'
+gcc -O2 -Wall -c src/mod2_part1.c -o build/mod2_part1.o
+
+gcc -O2 -Wall -c src/mod2_part2.c -o build/mod2_part2.o
+
+gcc -O2 -Wall -c src/mod2_part3.c -o build/mod2_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod2'
+make[1]: Entering directory '/home/dev/shop/pkg/mod3'
+gcc -O2 -Wall -c src/mod3_part1.c -o build/mod3_part1.o
+
+gcc -O2 -Wall -c src/mod3_part2.c -o build/mod3_part2.o
+
+gcc -O2 -Wall -c src/mod3_part3.c -o build/mod3_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod3'
+make[1]: Entering directory '/home/dev/shop/pkg/mod4'
+gcc -O2 -Wall -c src/mod4_part1.c -o build/mod4_part1.o
+
+gcc -O2 -Wall -c src/mod4_part2.c -o build/mod4_part2.o
+
+gcc -O2 -Wall -c src/mod4_part3.c -o build/mod4_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod4'
+make[1]: Entering directory '/home/dev/shop/pkg/mod5'
+gcc -O2 -Wall -c src/mod5_part1.c -o build/mod5_part1.o
+
+gcc -O2 -Wall -c src/mod5_part2.c -o build/mod5_part2.o
+
+gcc -O2 -Wall -c src/mod5_part3.c -o build/mod5_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod5'
+make[1]: Entering directory '/home/dev/shop/pkg/mod6'
+gcc -O2 -Wall -c src/mod6_part1.c -o build/mod6_part1.o
+
+gcc -O2 -Wall -c src/mod6_part2.c -o build/mod6_part2.o
+
+gcc -O2 -Wall -c src/mod6_part3.c -o build/mod6_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod6'
+make[1]: Entering directory '/home/dev/shop/pkg/mod7'
+gcc -O2 -Wall -c src/mod7_part1.c -o build/mod7_part1.o
+
+gcc -O2 -Wall -c src/mod7_part2.c -o build/mod7_part2.o
+
+gcc -O2 -Wall -c src/mod7_part3.c -o build/mod7_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod7'
+make[1]: Entering directory '/home/dev/shop/pkg/mod8'
+gcc -O2 -Wall -c src/mod8_part1.c -o build/mod8_part1.o
+
+gcc -O2 -Wall -c src/mod8_part2.c -o build/mod8_part2.o
+
+gcc -O2 -Wall -c src/mod8_part3.c -o build/mod8_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod8'
+make[1]: Entering directory '/home/dev/shop/pkg/mod9'
+gcc -O2 -Wall -c src/mod9_part1.c -o build/mod9_part1.o
+
+gcc -O2 -Wall -c src/mod9_part2.c -o build/mod9_part2.o
+
+gcc -O2 -Wall -c src/mod9_part3.c -o build/mod9_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod9'
+make[1]: Entering directory '/home/dev/shop/pkg/mod10'
+gcc -O2 -Wall -c src/mod10_part1.c -o build/mod10_part1.o
+
+gcc -O2 -Wall -c src/mod10_part2.c -o build/mod10_part2.o
+
+gcc -O2 -Wall -c src/mod10_part3.c -o build/mod10_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod10'
+make[1]: Entering directory '/home/dev/shop/pkg/mod11'
+gcc -O2 -Wall -c src/mod11_part1.c -o build/mod11_part1.o
+
+gcc -O2 -Wall -c src/mod11_part2.c -o build/mod11_part2.o
+
+gcc -O2 -Wall -c src/mod11_part3.c -o build/mod11_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod11'
+make[1]: Entering directory '/home/dev/shop/pkg/mod12'
+gcc -O2 -Wall -c src/mod12_part1.c -o build/mod12_part1.o
+
+gcc -O2 -Wall -c src/mod12_part2.c -o build/mod12_part2.o
+
+gcc -O2 -Wall -c src/mod12_part3.c -o build/mod12_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod12'
+make[1]: Entering directory '/home/dev/shop/pkg/mod13'
+gcc -O2 -Wall -c src/mod13_part1.c -o build/mod13_part1.o
+
+gcc -O2 -Wall -c src/mod13_part2.c -o build/mod13_part2.o
+
+gcc -O2 -Wall -c src/mod13_part3.c -o build/mod13_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod13'
+make[1]: Entering directory '/home/dev/shop/pkg/mod14'
+gcc -O2 -Wall -c src/mod14_part1.c -o build/mod14_part1.o
+
+gcc -O2 -Wall -c src/mod14_part2.c -o build/mod14_part2.o
+
+gcc -O2 -Wall -c src/mod14_part3.c -o build/mod14_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod14'
+make[1]: Entering directory '/home/dev/shop/pkg/mod15'
+gcc -O2 -Wall -c src/mod15_part1.c -o build/mod15_part1.o
+
+gcc -O2 -Wall -c src/mod15_part2.c -o build/mod15_part2.o
+
+gcc -O2 -Wall -c src/mod15_part3.c -o build/mod15_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod15'
+make[1]: Entering directory '/home/dev/shop/pkg/mod16'
+gcc -O2 -Wall -c src/mod16_part1.c -o build/mod16_part1.o
+
+gcc -O2 -Wall -c src/mod16_part2.c -o build/mod16_part2.o
+
+gcc -O2 -Wall -c src/mod16_part3.c -o build/mod16_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod16'
+make[1]: Entering directory '/home/dev/shop/pkg/mod17'
+gcc -O2 -Wall -c src/mod17_part1.c -o build/mod17_part1.o
+
+gcc -O2 -Wall -c src/mod17_part2.c -o build/mod17_part2.o
+
+gcc -O2 -Wall -c src/mod17_part3.c -o build/mod17_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod17'
+make[1]: Entering directory '/home/dev/shop/pkg/mod18'
+gcc -O2 -Wall -c src/mod18_part1.c -o build/mod18_part1.o
+
+gcc -O2 -Wall -c src/mod18_part2.c -o build/mod18_part2.o
+
+gcc -O2 -Wall -c src/mod18_part3.c -o build/mod18_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod18'
+make[1]: Entering directory '/home/dev/shop/pkg/mod19'
+gcc -O2 -Wall -c src/mod19_part1.c -o build/mod19_part1.o
+
+gcc -O2 -Wall -c src/mod19_part2.c -o build/mod19_part2.o
+
+gcc -O2 -Wall -c src/mod19_part3.c -o build/mod19_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod19'
+make[1]: Entering directory '/home/dev/shop/pkg/mod20'
+gcc -O2 -Wall -c src/mod20_part1.c -o build/mod20_part1.o
+
+gcc -O2 -Wall -c src/mod20_part2.c -o build/mod20_part2.o
+
+gcc -O2 -Wall -c src/mod20_part3.c -o build/mod20_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod20'
+make[1]: Entering directory '/home/dev/shop/pkg/mod21'
+gcc -O2 -Wall -c src/mod21_part1.c -o build/mod21_part1.o
+
+gcc -O2 -Wall -c src/mod21_part2.c -o build/mod21_part2.o
+
+gcc -O2 -Wall -c src/mod21_part3.c -o build/mod21_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod21'
+make[1]: Entering directory '/home/dev/shop/pkg/mod22'
+gcc -O2 -Wall -c src/mod22_part1.c -o build/mod22_part1.o
+
+gcc -O2 -Wall -c src/mod22_part2.c -o build/mod22_part2.o
+
+gcc -O2 -Wall -c src/mod22_part3.c -o build/mod22_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod22'
+make[1]: Entering directory '/home/dev/shop/pkg/mod23'
+gcc -O2 -Wall -c src/mod23_part1.c -o build/mod23_part1.o
+
+gcc -O2 -Wall -c src/mod23_part2.c -o build/mod23_part2.o
+
+gcc -O2 -Wall -c src/mod23_part3.c -o build/mod23_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod23'
+make[1]: Entering directory '/home/dev/shop/pkg/mod24'
+gcc -O2 -Wall -c src/mod24_part1.c -o build/mod24_part1.o
+
+gcc -O2 -Wall -c src/mod24_part2.c -o build/mod24_part2.o
+
+gcc -O2 -Wall -c src/mod24_part3.c -o build/mod24_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod24'
+make[1]: Entering directory '/home/dev/shop/pkg/mod25'
+gcc -O2 -Wall -c src/mod25_part1.c -o build/mod25_part1.o
+
+gcc -O2 -Wall -c src/mod25_part2.c -o build/mod25_part2.o
+
+gcc -O2 -Wall -c src/mod25_part3.c -o build/mod25_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod25'
+make[1]: Entering directory '/home/dev/shop/pkg/mod26'
+gcc -O2 -Wall -c src/mod26_part1.c -o build/mod26_part1.o
+
+gcc -O2 -Wall -c src/mod26_part2.c -o build/mod26_part2.o
+
+gcc -O2 -Wall -c src/mod26_part3.c -o build/mod26_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod26'
+make[1]: Entering directory '/home/dev/shop/pkg/mod27'
+gcc -O2 -Wall -c src/mod27_part1.c -o build/mod27_part1.o
+
+gcc -O2 -Wall -c src/mod27_part2.c -o build/mod27_part2.o
+
+gcc -O2 -Wall -c src/mod27_part3.c -o build/mod27_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod27'
+make[1]: Entering directory '/home/dev/shop/pkg/mod28'
+gcc -O2 -Wall -c src/mod28_part1.c -o build/mod28_part1.o
+
+gcc -O2 -Wall -c src/mod28_part2.c -o build/mod28_part2.o
+
+gcc -O2 -Wall -c src/mod28_part3.c -o build/mod28_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod28'
+make[1]: Entering directory '/home/dev/shop/pkg/mod29'
+gcc -O2 -Wall -c src/mod29_part1.c -o build/mod29_part1.o
+
+gcc -O2 -Wall -c src/mod29_part2.c -o build/mod29_part2.o
+
+gcc -O2 -Wall -c src/mod29_part3.c -o build/mod29_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod29'
+make[1]: Entering directory '/home/dev/shop/pkg/mod30'
+gcc -O2 -Wall -c src/mod30_part1.c -o build/mod30_part1.o
+
+gcc -O2 -Wall -c src/mod30_part2.c -o build/mod30_part2.o
+
+gcc -O2 -Wall -c src/mod30_part3.c -o build/mod30_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod30'
+make[1]: Entering directory '/home/dev/shop/pkg/mod31'
+gcc -O2 -Wall -c src/mod31_part1.c -o build/mod31_part1.o
+
+gcc -O2 -Wall -c src/mod31_part2.c -o build/mod31_part2.o
+
+gcc -O2 -Wall -c src/mod31_part3.c -o build/mod31_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod31'
+make[1]: Entering directory '/home/dev/shop/pkg/mod32'
+gcc -O2 -Wall -c src/mod32_part1.c -o build/mod32_part1.o
+
+gcc -O2 -Wall -c src/mod32_part2.c -o build/mod32_part2.o
+
+gcc -O2 -Wall -c src/mod32_part3.c -o build/mod32_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod32'
+make[1]: Entering directory '/home/dev/shop/pkg/mod33'
+gcc -O2 -Wall -c src/mod33_part1.c -o build/mod33_part1.o
+
+gcc -O2 -Wall -c src/mod33_part2.c -o build/mod33_part2.o
+
+gcc -O2 -Wall -c src/mod33_part3.c -o build/mod33_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod33'
+make[1]: Entering directory '/home/dev/shop/pkg/mod34'
+gcc -O2 -Wall -c src/mod34_part1.c -o build/mod34_part1.o
+
+gcc -O2 -Wall -c src/mod34_part2.c -o build/mod34_part2.o
+
+gcc -O2 -Wall -c src/mod34_part3.c -o build/mod34_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod34'
+make[1]: Entering directory '/home/dev/shop/pkg/mod35'
+gcc -O2 -Wall -c src/mod35_part1.c -o build/mod35_part1.o
+
+gcc -O2 -Wall -c src/mod35_part2.c -o build/mod35_part2.o
+
+gcc -O2 -Wall -c src/mod35_part3.c -o build/mod35_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod35'
+make[1]: Entering directory '/home/dev/shop/pkg/mod36'
+gcc -O2 -Wall -c src/mod36_part1.c -o build/mod36_part1.o
+
+gcc -O2 -Wall -c src/mod36_part2.c -o build/mod36_part2.o
+
+gcc -O2 -Wall -c src/mod36_part3.c -o build/mod36_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod36'
+make[1]: Entering directory '/home/dev/shop/pkg/mod37'
+gcc -O2 -Wall -c src/mod37_part1.c -o build/mod37_part1.o
+
+gcc -O2 -Wall -c src/mod37_part2.c -o build/mod37_part2.o
+
+gcc -O2 -Wall -c src/mod37_part3.c -o build/mod37_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod37'
+make[1]: Entering directory '/home/dev/shop/pkg/mod38'
+gcc -O2 -Wall -c src/mod38_part1.c -o build/mod38_part1.o
+
+gcc -O2 -Wall -c src/mod38_part2.c -o build/mod38_part2.o
+
+gcc -O2 -Wall -c src/mod38_part3.c -o build/mod38_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod38'
+make[1]: Entering directory '/home/dev/shop/pkg/mod39'
+gcc -O2 -Wall -c src/mod39_part1.c -o build/mod39_part1.o
+
+gcc -O2 -Wall -c src/mod39_part2.c -o build/mod39_part2.o
+
+gcc -O2 -Wall -c src/mod39_part3.c -o build/mod39_part3.o
+
+make[1]: Leaving directory '/home/dev/shop/pkg/mod39'

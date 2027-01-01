@@ -1,0 +1,23 @@
+model,requested,fixture,observed_tools,route_matches,contains_expected,steps,input_including_cache,input_uncached,output,reasoning,reported_cost
+opencode/deepseek-v4.1-flash-free,grep,build.log,grep,True,True,2,10225,7665,72,167,0
+opencode/deepseek-v4.1-flash-free,grep,settings.txt,grep,True,True,2,10205,4061,77,14,0
+opencode/deepseek-v4.1-flash-free,grep,warnings.log,grep,True,True,2,10254,4110,94,155,0
+opencode/deepseek-v4.1-flash-free,direct,build.log,execute,True,True,2,10235,7547,80,207,0
+opencode/deepseek-v4.1-flash-free,direct,settings.txt,execute,True,True,2,10309,4165,74,70,0
+opencode/deepseek-v4.1-flash-free,direct,warnings.log,execute,True,True,2,10201,473,101,115,0
+opencode/deepseek-v4.1-flash-free,grep-all,all,grep grep grep,True,True,2,10491,4347,280,203,0
+opencode/deepseek-v4.1-flash-free,batch,all,execute,True,True,2,10459,8155,138,149,0
+opencode/deepseek-v4.1-flash-free,builtin,build.log,read,True,True,2,19202,13058,74,23,0
+opencode/deepseek-v4.1-flash-free,builtin,settings.txt,read read,True,True,3,32495,13807,101,191,0
+opencode/deepseek-v4.1-flash-free,builtin,warnings.log,read read,True,True,3,34691,18051,145,254,0
+opencode/mimo-v2.6-flash-free,grep,build.log,grep,True,True,2,9846,374,47,50,0
+opencode/mimo-v2.6-flash-free,grep,settings.txt,grep,True,True,2,9793,193,39,48,0
+opencode/mimo-v2.6-flash-free,grep,warnings.log,grep,True,True,2,9834,234,54,56,0
+opencode/mimo-v2.6-flash-free,direct,build.log,execute,True,True,2,9958,422,68,141,0
+opencode/mimo-v2.6-flash-free,direct,settings.txt,execute,True,True,2,9895,231,53,50,0
+opencode/mimo-v2.6-flash-free,direct,warnings.log,execute,True,True,2,9885,221,67,52,0
+opencode/mimo-v2.6-flash-free,grep-all,all,read read read grep,False,True,3,86480,36304,116,93,0
+opencode/mimo-v2.6-flash-free,batch,all,execute,True,True,2,10036,500,110,87,0
+opencode/mimo-v2.6-flash-free,builtin,build.log,read,True,True,2,22283,12811,45,43,0
+opencode/mimo-v2.6-flash-free,builtin,settings.txt,read,True,True,2,21354,11882,37,26,0
+opencode/mimo-v2.6-flash-free,builtin,warnings.log,read read,True,True,3,38097,12113,85,224,0

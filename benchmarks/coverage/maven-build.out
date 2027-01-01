@@ -1,0 +1,16 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project shop: Compilation failure
+[ERROR] /w/src/main/java/Shop.java:[42,17] cannot find symbol
+[ERROR]   symbol:   variable totalCount
+[ERROR]   location: class Shop
+[ERROR] /w/src/main/java/Cart.java:[8,5] cannot find symbol
+[ERROR]   symbol:   class TaxTable
+[ERROR]   location: class Cart
+[INFO] ------------------------------------------------------------------------
+[INFO] For more information, run Maven with the -e switch
+[INFO] Total time:  1.234 s
+[INFO] Finished at: 2026-01-01T00:00:00Z
+[INFO] ------------------------------------------------------------------------

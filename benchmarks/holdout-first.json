@@ -1,0 +1,399 @@
+{
+ "totals": {
+  "o200k_base": {
+   "original": 195080,
+   "returned": 150293,
+   "reduction": 22.96
+  },
+  "cl100k_base": {
+   "original": 194956,
+   "returned": 150175,
+   "reduction": 22.97
+  },
+  "cases": 21,
+  "cases_with_lost_facts": 1,
+  "cases_90": 8
+ },
+ "rows": [
+  {
+   "name": "compiler-0",
+   "family": "compiler",
+   "sha256": "c8df832a5ed8127723132ba1d64544071841b001ecf6e2c0a60c9153d90f8042",
+   "path": "raw",
+   "recall": false,
+   "facts": 424,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    4229,
+    4229
+   ],
+   "cl100k_base": [
+    4228,
+    4228
+   ]
+  },
+  {
+   "name": "compiler-1",
+   "family": "compiler",
+   "sha256": "11135736dd39468d4989e173065b2140d538bb66b9e2917c4c52aa3fdf19ef86",
+   "path": "cc",
+   "recall": true,
+   "facts": 124,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2924,
+    183
+   ],
+   "cl100k_base": [
+    2924,
+    167
+   ]
+  },
+  {
+   "name": "compiler-2",
+   "family": "compiler",
+   "sha256": "d4a7cade385d7f43582c694c0ea6cc85bcc28b791b34245eec0e585a7e6b0030",
+   "path": "cargo-build",
+   "recall": true,
+   "facts": 12,
+   "lost": 1,
+   "lost_sample": [
+    "immutable borrow occurs here"
+   ],
+   "o200k_base": [
+    5613,
+    242
+   ],
+   "cl100k_base": [
+    5618,
+    242
+   ]
+  },
+  {
+   "name": "compiler-3",
+   "family": "compiler",
+   "sha256": "770e5eefebb66948a67572bbd7a4cd23d5f942540e398b41d0baec5201aeda01",
+   "path": "make",
+   "recall": true,
+   "facts": 2,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    5747,
+    71
+   ],
+   "cl100k_base": [
+    5746,
+    70
+   ]
+  },
+  {
+   "name": "compiler-4",
+   "family": "compiler",
+   "sha256": "cd357d26f4a1047cce6d1d6f7b323c89b7fcb50012a842be270d1c5b3e14b4df",
+   "path": "go-build",
+   "recall": true,
+   "facts": 480,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    4770,
+    4583
+   ],
+   "cl100k_base": [
+    4500,
+    4343
+   ]
+  },
+  {
+   "name": "tests-0",
+   "family": "tests",
+   "sha256": "d09c8c93391fde6a56b561df3e031dd4c9c8a17fd34d0d438b38f9eba9432ee5",
+   "path": "go-test",
+   "recall": true,
+   "facts": 8,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    5859,
+    220
+   ],
+   "cl100k_base": [
+    5867,
+    228
+   ]
+  },
+  {
+   "name": "tests-1",
+   "family": "tests",
+   "sha256": "11cee81d11f3b4eb6fa5667c7a90925853b1a958df1db0c5676f1adc6cbd039d",
+   "path": "pytest",
+   "recall": true,
+   "facts": 7,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    5002,
+    218
+   ],
+   "cl100k_base": [
+    4998,
+    217
+   ]
+  },
+  {
+   "name": "tests-2",
+   "family": "tests",
+   "sha256": "ab42cbc49279daa77e27603dcdc0dd912f3f6d0f75400e6951228727cca957ee",
+   "path": "guard",
+   "recall": false,
+   "facts": 8,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    3797,
+    3797
+   ],
+   "cl100k_base": [
+    3793,
+    3793
+   ]
+  },
+  {
+   "name": "tests-3",
+   "family": "tests",
+   "sha256": "fb8cf8acf70606e3846652ec47b0e07bccf11fc61cfda59d44b2137d8c116a42",
+   "path": "raw",
+   "recall": false,
+   "facts": 5,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    4654,
+    4654
+   ],
+   "cl100k_base": [
+    4652,
+    4652
+   ]
+  },
+  {
+   "name": "tests-4",
+   "family": "tests",
+   "sha256": "7ba9775d9793c67c9f46289043dceac1a58c41faab64c630ce1d4506f10ad936",
+   "path": "go-test",
+   "recall": true,
+   "facts": 4,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    3856,
+    110
+   ],
+   "cl100k_base": [
+    3856,
+    110
+   ]
+  },
+  {
+   "name": "logs-0",
+   "family": "logs",
+   "sha256": "b1fa2e48b12f78d457272d8c2deb968d0438551070ed6d952160b1d70c486b23",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    27903,
+    27903
+   ],
+   "cl100k_base": [
+    27903,
+    27903
+   ]
+  },
+  {
+   "name": "logs-1",
+   "family": "logs",
+   "sha256": "8331975db24c4720cf8645456a9d7bfcaf6cf7fc55743a33f6b401906f97765c",
+   "path": "raw",
+   "recall": false,
+   "facts": 5,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    27855,
+    27855
+   ],
+   "cl100k_base": [
+    27855,
+    27855
+   ]
+  },
+  {
+   "name": "logs-2",
+   "family": "logs",
+   "sha256": "3449a939ee713f96410a69929e2189b7606eb5a4fdf2f58a38975f9ed81d3ba2",
+   "path": "raw",
+   "recall": false,
+   "facts": 1,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    27901,
+    27901
+   ],
+   "cl100k_base": [
+    27901,
+    27901
+   ]
+  },
+  {
+   "name": "logs-3",
+   "family": "logs",
+   "sha256": "11ea2ccebffeb1cc8dfc57abb4bc951b0d2704bdbc8da4b5e680738f1efbe9b7",
+   "path": "raw",
+   "recall": false,
+   "facts": 4,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    15551,
+    15551
+   ],
+   "cl100k_base": [
+    15549,
+    15549
+   ]
+  },
+  {
+   "name": "logs-4",
+   "family": "logs",
+   "sha256": "b01434bdd4cdda1c25d84e58474f5ae11a802e2e3b31b08d8379ef8f63e80d57",
+   "path": "raw",
+   "recall": false,
+   "facts": 2,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    18594,
+    18594
+   ],
+   "cl100k_base": [
+    18594,
+    18594
+   ]
+  },
+  {
+   "name": "diff-0",
+   "family": "diff",
+   "sha256": "cd229d2253cea21ce6a64c326c0fc031ab0a0f18b9cb618e506eabb451fa2b17",
+   "path": "git-diff",
+   "recall": true,
+   "facts": 90,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    10740,
+    3197
+   ],
+   "cl100k_base": [
+    10710,
+    3167
+   ]
+  },
+  {
+   "name": "diff-1",
+   "family": "diff",
+   "sha256": "ea589ec07d1430ecaa519425e0c202f5e7d988dea2017c562e9520198b88303d",
+   "path": "git-diff",
+   "recall": true,
+   "facts": 3,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    3670,
+    110
+   ],
+   "cl100k_base": [
+    3667,
+    107
+   ]
+  },
+  {
+   "name": "diff-2",
+   "family": "diff",
+   "sha256": "718e491931ea342d1e5773f740cb8dea6b27ad6c89751c71ddd828277b0f3d2f",
+   "path": "git-diff",
+   "recall": true,
+   "facts": 400,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    5633,
+    93
+   ],
+   "cl100k_base": [
+    5632,
+    86
+   ]
+  },
+  {
+   "name": "migrations-0",
+   "family": "migrations",
+   "sha256": "6ce0bcdc1e831f17d106aaa72c7d287727a3fbc3435e57f54980f14685958b1c",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    4844,
+    4844
+   ],
+   "cl100k_base": [
+    4844,
+    4844
+   ]
+  },
+  {
+   "name": "migrations-1",
+   "family": "migrations",
+   "sha256": "352577441715382f064f49fcfed87eb86a38da6d3f4741433bacbc0578138f1f",
+   "path": "raw",
+   "recall": false,
+   "facts": 440,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    3740,
+    3740
+   ],
+   "cl100k_base": [
+    3740,
+    3740
+   ]
+  },
+  {
+   "name": "migrations-2",
+   "family": "migrations",
+   "sha256": "d149449de9fbb672ae4c367fd0391655a5482da6a58fb1aa38e682a83e81a960",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2198,
+    2198
+   ],
+   "cl100k_base": [
+    2379,
+    2379
+   ]
+  }
+ ]
+}

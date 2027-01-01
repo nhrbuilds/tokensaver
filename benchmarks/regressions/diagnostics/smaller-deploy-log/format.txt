@@ -1,0 +1,1 @@
+trace|elapsed_ms then every non-accepted upload|reason separated by | with no spaces, preserving zero padding

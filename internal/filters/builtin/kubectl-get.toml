@@ -1,0 +1,21 @@
+[filters.kubectl-get]
+description = "Compact kubectl get tables — strip ANSI"
+match_command = "^kubectl\\s+get(\\s|$|[;|&()<>])"
+exclude_command = "--output|-o[ =]"
+strip_ansi = true
+on_empty = "(no resources)"
+
+[[tests.kubectl-get]]
+name = "strips ANSI colour codes from the table"
+input = "\x1b[36mpod-name-1\x1b[0m   1/1   \x1b[32mRunning\x1b[0m   0     3d\npod-name-2   0/1   \x1b[31mCrashLoopBackOff\x1b[0m   12    5d"
+expected = "pod-name-1   1/1   Running   0     3d\npod-name-2   0/1   CrashLoopBackOff   12    5d"
+
+[[tests.kubectl-get]]
+name = "empty result says no resources"
+input = "No resources found in default namespace."
+expected = "No resources found in default namespace."
+
+[[tests.kubectl-get]]
+name = "keeps very wide rows whole"
+input = "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\nplain"
+expected = "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\nplain"

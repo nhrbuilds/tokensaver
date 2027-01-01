@@ -1,0 +1,235 @@
+[
+  {
+    "model": "kimi-k3",
+    "mode": "native",
+    "fixture": "3c532bc4ea50cd70cd971ca36f03ade1c93e1d2f79cc07286fe39f821f04ba45",
+    "raw_bytes": 15852,
+    "excerpt_bytes": 755,
+    "prompt_bytes": 253,
+    "tools": [
+      "other"
+    ],
+    "credits": 1.2818573797678277,
+    "context_percent": 2.7597,
+    "turn_ms": 8664,
+    "passed": true,
+    "field_checks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "local_calls": 0,
+    "errors": 0,
+    "returned_bytes": 0
+  },
+  {
+    "model": "kimi-k3",
+    "fixture": "3c532bc4ea50cd70cd971ca36f03ade1c93e1d2f79cc07286fe39f821f04ba45",
+    "raw_bytes": 15852,
+    "excerpt_bytes": 755,
+    "mode": "mcp",
+    "prompt_bytes": 432,
+    "passed": false,
+    "stopped": "manual stop after repeated tool errors",
+    "observed_calls_at_least": 18,
+    "observed_errors_at_least": 17,
+    "credits": null
+  },
+  {
+    "model": "kimi-k3",
+    "mode": "mcp",
+    "fixture": "3c532bc4ea50cd70cd971ca36f03ade1c93e1d2f79cc07286fe39f821f04ba45",
+    "raw_bytes": 15852,
+    "excerpt_bytes": 755,
+    "prompt_bytes": 432,
+    "stopped": "tool errors",
+    "credits": null,
+    "passed": false,
+    "local_calls": 3,
+    "errors": 3,
+    "returned_bytes": 0,
+    "attempt": "after adding long-line hints"
+  },
+  {
+    "model": "kimi-k3",
+    "mode": "reader",
+    "fixture": "3c532bc4ea50cd70cd971ca36f03ade1c93e1d2f79cc07286fe39f821f04ba45",
+    "prompt_bytes": 1197,
+    "raw_bytes": 15852,
+    "credits": 0.91451,
+    "passed": true,
+    "exit_code": 0
+  },
+  {
+    "model": "grok-4.7",
+    "mode": "mcp",
+    "fixture": "3c532bc4ea50cd70cd971ca36f03ade1c93e1d2f79cc07286fe39f821f04ba45",
+    "raw_bytes": 15852,
+    "excerpt_bytes": 755,
+    "prompt_bytes": 432,
+    "tools": [
+      "load",
+      "tokensaver"
+    ],
+    "credits": 0.7323766500829186,
+    "context_percent": 3.2710001,
+    "turn_ms": 13672,
+    "passed": true,
+    "field_checks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "local_calls": 1,
+    "errors": 0,
+    "returned_bytes": 755
+  },
+  {
+    "model": "grok-4.7",
+    "mode": "native",
+    "fixture": "3c532bc4ea50cd70cd971ca36f03ade1c93e1d2f79cc07286fe39f821f04ba45",
+    "raw_bytes": 15852,
+    "excerpt_bytes": 755,
+    "prompt_bytes": 253,
+    "tools": [
+      "other",
+      "load",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "credits": 3.5419666666666663,
+    "context_percent": 9.0213995,
+    "turn_ms": 113852,
+    "passed": false,
+    "field_checks": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "local_calls": 0,
+    "errors": 0,
+    "returned_bytes": 0
+  },
+  {
+    "model": "grok-4.7",
+    "mode": "reader",
+    "fixture": "3c532bc4ea50cd70cd971ca36f03ade1c93e1d2f79cc07286fe39f821f04ba45",
+    "prompt_bytes": 1197,
+    "raw_bytes": 15852,
+    "credits": 0.47638,
+    "passed": true,
+    "exit_code": 0
+  },
+  {
+    "model": "kimi-k3",
+    "mode": "mcp",
+    "fixture": "3c532bc4ea50cd70cd971ca36f03ade1c93e1d2f79cc07286fe39f821f04ba45",
+    "raw_bytes": 15852,
+    "excerpt_bytes": 755,
+    "prompt_bytes": 432,
+    "stopped": "tool errors",
+    "credits": null,
+    "passed": false,
+    "local_calls": 3,
+    "errors": 3,
+    "returned_bytes": 0,
+    "attempt": "trace before guidance change",
+    "operations": [
+      "except",
+      "except",
+      "read"
+    ]
+  },
+  {
+    "model": "kimi-k3",
+    "mode": "mcp",
+    "fixture": "3c532bc4ea50cd70cd971ca36f03ade1c93e1d2f79cc07286fe39f821f04ba45",
+    "raw_bytes": 15852,
+    "excerpt_bytes": 755,
+    "prompt_bytes": 432,
+    "tools": [
+      "load",
+      "tokensaver",
+      "other"
+    ],
+    "credits": 1.677226368159204,
+    "context_percent": 2.9459,
+    "turn_ms": 18874,
+    "passed": false,
+    "field_checks": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "local_calls": 1,
+    "errors": 0,
+    "returned_bytes": 783,
+    "attempt": "trace with experimental catalog guidance",
+    "operations": [
+      "select:columns"
+    ]
+  },
+  {
+    "model": "grok-4.7",
+    "mode": "mcp",
+    "fixture": "3c532bc4ea50cd70cd971ca36f03ade1c93e1d2f79cc07286fe39f821f04ba45",
+    "raw_bytes": 15852,
+    "excerpt_bytes": 755,
+    "prompt_bytes": 432,
+    "tools": [
+      "load",
+      "tokensaver",
+      "other"
+    ],
+    "credits": 1.0882819900497511,
+    "context_percent": 4.5076003,
+    "turn_ms": 63271,
+    "passed": true,
+    "field_checks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "local_calls": 1,
+    "errors": 0,
+    "returned_bytes": 755,
+    "attempt": "trace with experimental catalog guidance",
+    "operations": [
+      "select:columns"
+    ]
+  },
+  {
+    "model": "kimi-k3",
+    "mode": "mcp",
+    "fixture": "3c532bc4ea50cd70cd971ca36f03ade1c93e1d2f79cc07286fe39f821f04ba45",
+    "raw_bytes": 15852,
+    "excerpt_bytes": 755,
+    "prompt_bytes": 432,
+    "tools": [
+      "load",
+      "tokensaver",
+      "other"
+    ],
+    "credits": 1.7955099502487564,
+    "context_percent": 2.9928,
+    "turn_ms": 18172,
+    "passed": false,
+    "field_checks": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "local_calls": 1,
+    "errors": 0,
+    "returned_bytes": 755,
+    "attempt": "error guidance only"
+  }
+]

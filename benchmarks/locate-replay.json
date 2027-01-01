@@ -1,0 +1,1576 @@
+{
+  "encoding": "o200k_base",
+  "totals": {
+    "single_locations_vs_full": {
+      "queries": 48,
+      "matches": 19109,
+      "before": 1142633,
+      "after": 69069,
+      "saved_percent": 93.96,
+      "median_saved_percent": 78.42,
+      "smaller": 45,
+      "larger": 2,
+      "saved_90": 8
+    },
+    "single_columns_vs_full": {
+      "queries": 48,
+      "matches": 19109,
+      "before": 1142633,
+      "after": 318664,
+      "saved_percent": 72.11,
+      "median_saved_percent": 16.98,
+      "smaller": 32,
+      "larger": 16,
+      "saved_90": 4
+    },
+    "single_locations_vs_only": {
+      "queries": 48,
+      "matches": 19109,
+      "before": 242477,
+      "after": 69069,
+      "saved_percent": 71.52,
+      "median_saved_percent": 57.88,
+      "smaller": 42,
+      "larger": 6,
+      "saved_90": 0
+    },
+    "single_counts_vs_rg_counts": {
+      "queries": 48,
+      "matches": 19109,
+      "before": 41857,
+      "after": 38310,
+      "saved_percent": 8.47,
+      "median_saved_percent": -10.77,
+      "smaller": 13,
+      "larger": 35,
+      "saved_90": 0
+    },
+    "single_summary_vs_rg_counts": {
+      "queries": 48,
+      "matches": 19109,
+      "before": 41857,
+      "after": 1770,
+      "saved_percent": 95.77,
+      "median_saved_percent": 93.04,
+      "smaller": 41,
+      "larger": 7,
+      "saved_90": 29
+    },
+    "batch_locations_vs_full": {
+      "queries": 6,
+      "matches": 19109,
+      "before": 1142633,
+      "after": 60906,
+      "saved_percent": 94.67,
+      "median_saved_percent": 84.31,
+      "smaller": 6,
+      "larger": 0,
+      "saved_90": 1
+    },
+    "batch_locations_vs_only": {
+      "queries": 6,
+      "matches": 19109,
+      "before": 242477,
+      "after": 60906,
+      "saved_percent": 74.88,
+      "median_saved_percent": 71.51,
+      "smaller": 6,
+      "larger": 0,
+      "saved_90": 0
+    },
+    "batch_counts_vs_rg_counts": {
+      "queries": 6,
+      "matches": 19109,
+      "before": 41857,
+      "after": 29495,
+      "saved_percent": 29.53,
+      "median_saved_percent": 16.71,
+      "smaller": 4,
+      "larger": 2,
+      "saved_90": 0
+    },
+    "batch_summary_vs_rg_counts": {
+      "queries": 6,
+      "matches": 19109,
+      "before": 41857,
+      "after": 991,
+      "saved_percent": 97.63,
+      "median_saved_percent": 96.7,
+      "smaller": 6,
+      "larger": 0,
+      "saved_90": 4
+    }
+  },
+  "rows": [
+    {
+      "path": "net",
+      "terms": [
+        "if err != nil {"
+      ],
+      "matches": 2547,
+      "full": 35102,
+      "only": 33991,
+      "rg_counts": 1954,
+      "locations": {
+        "tokens": 7555,
+        "pages": 2
+      },
+      "counts": {
+        "tokens": 2101,
+        "pages": 2
+      },
+      "summary": {
+        "tokens": 40,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 22801,
+        "pages": 15,
+        "windows": 2547
+      }
+    },
+    {
+      "path": "net",
+      "terms": [
+        "return err"
+      ],
+      "matches": 513,
+      "full": 7338,
+      "only": 5267,
+      "rg_counts": 739,
+      "locations": {
+        "tokens": 1813,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 773,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 5511,
+        "pages": 4,
+        "windows": 513
+      }
+    },
+    {
+      "path": "net",
+      "terms": [
+        "errors.New("
+      ],
+      "matches": 454,
+      "full": 10248,
+      "only": 5046,
+      "rg_counts": 698,
+      "locations": {
+        "tokens": 1517,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 700,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 8881,
+        "pages": 4,
+        "windows": 454
+      }
+    },
+    {
+      "path": "net",
+      "terms": [
+        "context.Context"
+      ],
+      "matches": 334,
+      "full": 10200,
+      "only": 3829,
+      "rg_counts": 560,
+      "locations": {
+        "tokens": 1198,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 601,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 6669,
+        "pages": 3,
+        "windows": 342
+      }
+    },
+    {
+      "path": "net",
+      "terms": [
+        "func Test"
+      ],
+      "matches": 1650,
+      "full": 39404,
+      "only": 20039,
+      "rg_counts": 1203,
+      "locations": {
+        "tokens": 5032,
+        "pages": 2
+      },
+      "counts": {
+        "tokens": 1224,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 37,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 25656,
+        "pages": 9,
+        "windows": 1650
+      }
+    },
+    {
+      "path": "net",
+      "terms": [
+        "TODO"
+      ],
+      "matches": 149,
+      "full": 3651,
+      "only": 1596,
+      "rg_counts": 477,
+      "locations": {
+        "tokens": 723,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 489,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 2977,
+        "pages": 2,
+        "windows": 150
+      }
+    },
+    {
+      "path": "net",
+      "terms": [
+        "strings."
+      ],
+      "matches": 859,
+      "full": 20315,
+      "only": 9571,
+      "rg_counts": 1049,
+      "locations": {
+        "tokens": 2765,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 1015,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 15430,
+        "pages": 6,
+        "windows": 873
+      }
+    },
+    {
+      "path": "net",
+      "terms": [
+        "panic("
+      ],
+      "matches": 215,
+      "full": 4208,
+      "only": 2344,
+      "rg_counts": 658,
+      "locations": {
+        "tokens": 980,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 628,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 3475,
+        "pages": 2,
+        "windows": 215
+      }
+    },
+    {
+      "path": "net",
+      "terms": [
+        "if err != nil {",
+        "return err",
+        "errors.New(",
+        "context.Context",
+        "func Test",
+        "TODO",
+        "strings.",
+        "panic("
+      ],
+      "matches": 6721,
+      "full": 130466,
+      "only": 81683,
+      "rg_counts": 7338,
+      "locations": {
+        "tokens": 20444,
+        "pages": 5
+      },
+      "counts": {
+        "tokens": 6160,
+        "pages": 2
+      },
+      "summary": {
+        "tokens": 192,
+        "pages": 1
+      }
+    },
+    {
+      "path": "cmd/go",
+      "terms": [
+        "if err != nil {"
+      ],
+      "matches": 1177,
+      "full": 16977,
+      "only": 16411,
+      "rg_counts": 1546,
+      "locations": {
+        "tokens": 3673,
+        "pages": 2
+      },
+      "counts": {
+        "tokens": 1346,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 40,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 10997,
+        "pages": 7,
+        "windows": 1177
+      }
+    },
+    {
+      "path": "cmd/go",
+      "terms": [
+        "return err"
+      ],
+      "matches": 436,
+      "full": 6199,
+      "only": 4718,
+      "rg_counts": 755,
+      "locations": {
+        "tokens": 1527,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 721,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 4261,
+        "pages": 3,
+        "windows": 436
+      }
+    },
+    {
+      "path": "cmd/go",
+      "terms": [
+        "errors.New("
+      ],
+      "matches": 134,
+      "full": 3084,
+      "only": 1530,
+      "rg_counts": 408,
+      "locations": {
+        "tokens": 640,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 445,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 2720,
+        "pages": 1,
+        "windows": 134
+      }
+    },
+    {
+      "path": "cmd/go",
+      "terms": [
+        "context.Context"
+      ],
+      "matches": 388,
+      "full": 12374,
+      "only": 4671,
+      "rg_counts": 614,
+      "locations": {
+        "tokens": 1273,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 569,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 7740,
+        "pages": 3,
+        "windows": 391
+      }
+    },
+    {
+      "path": "cmd/go",
+      "terms": [
+        "func Test"
+      ],
+      "matches": 239,
+      "full": 5167,
+      "only": 2830,
+      "rg_counts": 581,
+      "locations": {
+        "tokens": 1053,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 624,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 4252,
+        "pages": 2,
+        "windows": 239
+      }
+    },
+    {
+      "path": "cmd/go",
+      "terms": [
+        "TODO"
+      ],
+      "matches": 178,
+      "full": 4815,
+      "only": 1850,
+      "rg_counts": 490,
+      "locations": {
+        "tokens": 771,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 482,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 3584,
+        "pages": 2,
+        "windows": 178
+      }
+    },
+    {
+      "path": "cmd/go",
+      "terms": [
+        "strings."
+      ],
+      "matches": 1073,
+      "full": 25455,
+      "only": 12046,
+      "rg_counts": 1237,
+      "locations": {
+        "tokens": 3152,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 1137,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 19738,
+        "pages": 7,
+        "windows": 1125
+      }
+    },
+    {
+      "path": "cmd/go",
+      "terms": [
+        "panic("
+      ],
+      "matches": 148,
+      "full": 3299,
+      "only": 1583,
+      "rg_counts": 541,
+      "locations": {
+        "tokens": 763,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 556,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 2635,
+        "pages": 2,
+        "windows": 148
+      }
+    },
+    {
+      "path": "cmd/go",
+      "terms": [
+        "if err != nil {",
+        "return err",
+        "errors.New(",
+        "context.Context",
+        "func Test",
+        "TODO",
+        "strings.",
+        "panic("
+      ],
+      "matches": 3773,
+      "full": 77370,
+      "only": 45639,
+      "rg_counts": 6172,
+      "locations": {
+        "tokens": 11598,
+        "pages": 3
+      },
+      "counts": {
+        "tokens": 4427,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 170,
+        "pages": 1
+      }
+    },
+    {
+      "path": "asyncio",
+      "terms": [
+        "raise ValueError("
+      ],
+      "matches": 90,
+      "full": 1470,
+      "only": 924,
+      "rg_counts": 81,
+      "locations": {
+        "tokens": 318,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 132,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 37,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 1433,
+        "pages": 1,
+        "windows": 90
+      }
+    },
+    {
+      "path": "asyncio",
+      "terms": [
+        "return None"
+      ],
+      "matches": 17,
+      "full": 187,
+      "only": 132,
+      "rg_counts": 69,
+      "locations": {
+        "tokens": 125,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 117,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 233,
+        "pages": 1,
+        "windows": 17
+      }
+    },
+    {
+      "path": "asyncio",
+      "terms": [
+        "except "
+      ],
+      "matches": 288,
+      "full": 3992,
+      "only": 2363,
+      "rg_counts": 141,
+      "locations": {
+        "tokens": 777,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 200,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 4213,
+        "pages": 2,
+        "windows": 288
+      }
+    },
+    {
+      "path": "asyncio",
+      "terms": [
+        "import os"
+      ],
+      "matches": 9,
+      "full": 83,
+      "only": 83,
+      "rg_counts": 56,
+      "locations": {
+        "tokens": 99,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 101,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 143,
+        "pages": 1,
+        "windows": 9
+      }
+    },
+    {
+      "path": "asyncio",
+      "terms": [
+        "def __init__"
+      ],
+      "matches": 61,
+      "full": 1150,
+      "only": 537,
+      "rg_counts": 133,
+      "locations": {
+        "tokens": 269,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 194,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 38,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 1167,
+        "pages": 1,
+        "windows": 61
+      }
+    },
+    {
+      "path": "asyncio",
+      "terms": [
+        "logger."
+      ],
+      "matches": 78,
+      "full": 1475,
+      "only": 660,
+      "rg_counts": 55,
+      "locations": {
+        "tokens": 259,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 99,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 1231,
+        "pages": 1,
+        "windows": 78
+      }
+    },
+    {
+      "path": "asyncio",
+      "terms": [
+        "warnings.warn("
+      ],
+      "matches": 6,
+      "full": 94,
+      "only": 52,
+      "rg_counts": 23,
+      "locations": {
+        "tokens": 66,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 63,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 153,
+        "pages": 1,
+        "windows": 6
+      }
+    },
+    {
+      "path": "asyncio",
+      "terms": [
+        "return False"
+      ],
+      "matches": 23,
+      "full": 240,
+      "only": 180,
+      "rg_counts": 57,
+      "locations": {
+        "tokens": 129,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 103,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 262,
+        "pages": 1,
+        "windows": 23
+      }
+    },
+    {
+      "path": "asyncio",
+      "terms": [
+        "raise ValueError(",
+        "return None",
+        "except ",
+        "import os",
+        "def __init__",
+        "logger.",
+        "warnings.warn(",
+        "return False"
+      ],
+      "matches": 572,
+      "full": 8691,
+      "only": 4931,
+      "rg_counts": 615,
+      "locations": {
+        "tokens": 1771,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 727,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 158,
+        "pages": 1
+      }
+    },
+    {
+      "path": "unittest",
+      "terms": [
+        "raise ValueError("
+      ],
+      "matches": 4,
+      "full": 55,
+      "only": 39,
+      "rg_counts": 10,
+      "locations": {
+        "tokens": 55,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 49,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 37,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 114,
+        "pages": 1,
+        "windows": 4
+      }
+    },
+    {
+      "path": "unittest",
+      "terms": [
+        "return None"
+      ],
+      "matches": 9,
+      "full": 91,
+      "only": 65,
+      "rg_counts": 15,
+      "locations": {
+        "tokens": 66,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 54,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 145,
+        "pages": 1,
+        "windows": 9
+      }
+    },
+    {
+      "path": "unittest",
+      "terms": [
+        "except "
+      ],
+      "matches": 88,
+      "full": 1046,
+      "only": 653,
+      "rg_counts": 41,
+      "locations": {
+        "tokens": 277,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 84,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 1151,
+        "pages": 1,
+        "windows": 88
+      }
+    },
+    {
+      "path": "unittest",
+      "terms": [
+        "import os"
+      ],
+      "matches": 3,
+      "full": 28,
+      "only": 26,
+      "rg_counts": 17,
+      "locations": {
+        "tokens": 54,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 56,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 82,
+        "pages": 1,
+        "windows": 3
+      }
+    },
+    {
+      "path": "unittest",
+      "terms": [
+        "def __init__"
+      ],
+      "matches": 34,
+      "full": 624,
+      "only": 285,
+      "rg_counts": 51,
+      "locations": {
+        "tokens": 157,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 99,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 38,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 657,
+        "pages": 1,
+        "windows": 34
+      }
+    },
+    {
+      "path": "unittest",
+      "terms": [
+        "logger."
+      ],
+      "matches": 11,
+      "full": 163,
+      "only": 77,
+      "rg_counts": 10,
+      "locations": {
+        "tokens": 54,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 47,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 218,
+        "pages": 1,
+        "windows": 11
+      }
+    },
+    {
+      "path": "unittest",
+      "terms": [
+        "warnings.warn("
+      ],
+      "matches": 6,
+      "full": 123,
+      "only": 49,
+      "rg_counts": 11,
+      "locations": {
+        "tokens": 56,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 49,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 154,
+        "pages": 1,
+        "windows": 6
+      }
+    },
+    {
+      "path": "unittest",
+      "terms": [
+        "return False"
+      ],
+      "matches": 24,
+      "full": 226,
+      "only": 178,
+      "rg_counts": 25,
+      "locations": {
+        "tokens": 112,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 66,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 237,
+        "pages": 1,
+        "windows": 24
+      }
+    },
+    {
+      "path": "unittest",
+      "terms": [
+        "raise ValueError(",
+        "return None",
+        "except ",
+        "import os",
+        "def __init__",
+        "logger.",
+        "warnings.warn(",
+        "return False"
+      ],
+      "matches": 179,
+      "full": 2356,
+      "only": 1372,
+      "rg_counts": 180,
+      "locations": {
+        "tokens": 691,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 353,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 158,
+        "pages": 1
+      }
+    },
+    {
+      "path": "lib",
+      "terms": [
+        "throw "
+      ],
+      "matches": 289,
+      "full": 5511,
+      "only": 2600,
+      "rg_counts": 517,
+      "locations": {
+        "tokens": 1028,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 594,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 4402,
+        "pages": 2,
+        "windows": 289
+      }
+    },
+    {
+      "path": "lib",
+      "terms": [
+        "new Error("
+      ],
+      "matches": 140,
+      "full": 3211,
+      "only": 1279,
+      "rg_counts": 394,
+      "locations": {
+        "tokens": 641,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 470,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 2591,
+        "pages": 1,
+        "windows": 140
+      }
+    },
+    {
+      "path": "lib",
+      "terms": [
+        "module.exports"
+      ],
+      "matches": 141,
+      "full": 2012,
+      "only": 1516,
+      "rg_counts": 1025,
+      "locations": {
+        "tokens": 1159,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 1153,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 2538,
+        "pages": 2,
+        "windows": 141
+      }
+    },
+    {
+      "path": "lib",
+      "terms": [
+        "async "
+      ],
+      "matches": 301,
+      "full": 4972,
+      "only": 2685,
+      "rg_counts": 707,
+      "locations": {
+        "tokens": 1209,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 801,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 4939,
+        "pages": 2,
+        "windows": 301
+      }
+    },
+    {
+      "path": "lib",
+      "terms": [
+        "Promise.all("
+      ],
+      "matches": 11,
+      "full": 243,
+      "only": 113,
+      "rg_counts": 64,
+      "locations": {
+        "tokens": 112,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 109,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 279,
+        "pages": 1,
+        "windows": 11
+      }
+    },
+    {
+      "path": "lib",
+      "terms": [
+        "process.env"
+      ],
+      "matches": 19,
+      "full": 434,
+      "only": 199,
+      "rg_counts": 54,
+      "locations": {
+        "tokens": 118,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 98,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 426,
+        "pages": 1,
+        "windows": 19
+      }
+    },
+    {
+      "path": "lib",
+      "terms": [
+        "require("
+      ],
+      "matches": 680,
+      "full": 13403,
+      "only": 6292,
+      "rg_counts": 986,
+      "locations": {
+        "tokens": 1456,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 1109,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 35,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 12720,
+        "pages": 5,
+        "windows": 681
+      }
+    },
+    {
+      "path": "lib",
+      "terms": [
+        "return null"
+      ],
+      "matches": 32,
+      "full": 418,
+      "only": 343,
+      "rg_counts": 130,
+      "locations": {
+        "tokens": 212,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 182,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 36,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 366,
+        "pages": 1,
+        "windows": 32
+      }
+    },
+    {
+      "path": "lib",
+      "terms": [
+        "throw ",
+        "new Error(",
+        "module.exports",
+        "async ",
+        "Promise.all(",
+        "process.env",
+        "require(",
+        "return null"
+      ],
+      "matches": 1613,
+      "full": 30204,
+      "only": 15027,
+      "rg_counts": 3877,
+      "locations": {
+        "tokens": 4743,
+        "pages": 2
+      },
+      "counts": {
+        "tokens": 3204,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 149,
+        "pages": 1
+      }
+    },
+    {
+      "path": "node_modules",
+      "terms": [
+        "throw "
+      ],
+      "matches": 1741,
+      "full": 221049,
+      "only": 28272,
+      "rg_counts": 4483,
+      "locations": {
+        "tokens": 6587,
+        "pages": 3
+      },
+      "counts": {
+        "tokens": 3684,
+        "pages": 2
+      },
+      "summary": {
+        "tokens": 41,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 36903,
+        "pages": 13,
+        "windows": 2094
+      }
+    },
+    {
+      "path": "node_modules",
+      "terms": [
+        "new Error("
+      ],
+      "matches": 629,
+      "full": 193593,
+      "only": 10798,
+      "rg_counts": 2561,
+      "locations": {
+        "tokens": 3177,
+        "pages": 2
+      },
+      "counts": {
+        "tokens": 2224,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 41,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 17145,
+        "pages": 7,
+        "windows": 816
+      }
+    },
+    {
+      "path": "node_modules",
+      "terms": [
+        "module.exports"
+      ],
+      "matches": 691,
+      "full": 90110,
+      "only": 9634,
+      "rg_counts": 5296,
+      "locations": {
+        "tokens": 4200,
+        "pages": 2
+      },
+      "counts": {
+        "tokens": 3856,
+        "pages": 2
+      },
+      "summary": {
+        "tokens": 41,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 13495,
+        "pages": 6,
+        "windows": 691
+      }
+    },
+    {
+      "path": "node_modules",
+      "terms": [
+        "async "
+      ],
+      "matches": 552,
+      "full": 81292,
+      "only": 8199,
+      "rg_counts": 2303,
+      "locations": {
+        "tokens": 2717,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 1938,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 40,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 11090,
+        "pages": 4,
+        "windows": 593
+      }
+    },
+    {
+      "path": "node_modules",
+      "terms": [
+        "Promise.all("
+      ],
+      "matches": 61,
+      "full": 46678,
+      "only": 956,
+      "rg_counts": 432,
+      "locations": {
+        "tokens": 486,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 437,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 41,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 1351,
+        "pages": 1,
+        "windows": 61
+      }
+    },
+    {
+      "path": "node_modules",
+      "terms": [
+        "process.env"
+      ],
+      "matches": 110,
+      "full": 62010,
+      "only": 1878,
+      "rg_counts": 618,
+      "locations": {
+        "tokens": 741,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 640,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 41,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 2771,
+        "pages": 1,
+        "windows": 122
+      }
+    },
+    {
+      "path": "node_modules",
+      "terms": [
+        "require("
+      ],
+      "matches": 2316,
+      "full": 119301,
+      "only": 31969,
+      "rg_counts": 7069,
+      "locations": {
+        "tokens": 6931,
+        "pages": 3
+      },
+      "counts": {
+        "tokens": 5261,
+        "pages": 2
+      },
+      "summary": {
+        "tokens": 41,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 46498,
+        "pages": 16,
+        "windows": 2342
+      }
+    },
+    {
+      "path": "node_modules",
+      "terms": [
+        "return null"
+      ],
+      "matches": 151,
+      "full": 79513,
+      "only": 2119,
+      "rg_counts": 913,
+      "locations": {
+        "tokens": 987,
+        "pages": 1
+      },
+      "counts": {
+        "tokens": 830,
+        "pages": 1
+      },
+      "summary": {
+        "tokens": 41,
+        "pages": 1
+      },
+      "columns": {
+        "tokens": 2230,
+        "pages": 2,
+        "windows": 152
+      }
+    },
+    {
+      "path": "node_modules",
+      "terms": [
+        "throw ",
+        "new Error(",
+        "module.exports",
+        "async ",
+        "Promise.all(",
+        "process.env",
+        "require(",
+        "return null"
+      ],
+      "matches": 6251,
+      "full": 893546,
+      "only": 93825,
+      "rg_counts": 23675,
+      "locations": {
+        "tokens": 21659,
+        "pages": 6
+      },
+      "counts": {
+        "tokens": 14624,
+        "pages": 4
+      },
+      "summary": {
+        "tokens": 164,
+        "pages": 1
+      }
+    }
+  ]
+}

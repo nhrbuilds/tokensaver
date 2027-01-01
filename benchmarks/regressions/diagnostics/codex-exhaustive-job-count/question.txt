@@ -1,0 +1,1 @@
+In jobs.log count the ERROR lines, list the distinct error codes sorted and joined by commas, and list the job numbers with code E12 in file order joined by commas. Return the three separated by | without spaces.

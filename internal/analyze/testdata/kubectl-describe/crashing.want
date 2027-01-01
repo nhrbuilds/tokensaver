@@ -1,0 +1,43 @@
+Name:             shop-api-7d9f8c6b5-x2abc
+Namespace:        shop
+Priority:         0
+Service Account:  shop-api
+Node:             node-3.internal/10.0.0.13
+Start Time:       Wed, 24 Dec 2026 01:12:03 +0600
+[7 lines omitted]
+Status:           Running
+IP:               10.244.3.17
+IPs:
+  IP:           10.244.3.17
+Controlled By:  ReplicaSet/shop-api-7d9f8c6b5
+Containers:
+  shop-api:
+[1 lines omitted]
+    Image:          registry.example/shop-api:1.4.2
+    Image ID:       registry.example/shop-api@sha256:deadbeef
+[2 lines omitted]
+    State:          Waiting
+      Reason:       CrashLoopBackOff
+    Last State:     Terminated
+      Reason:       Error
+      Exit Code:    1
+[2 lines omitted]
+    Ready:          False
+    Restart Count:  12
+[11 lines omitted]
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True
+  Initialized                 True
+  Ready                       False
+  ContainersReady             False
+  PodScheduled                True
+[10 lines omitted]
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Scheduled  21m                  default-scheduler  Successfully assigned shop/shop-api-7d9f8c6b5-x2abc to node-3.internal
+  Normal   Pulled     19m (x12 over 21m)   kubelet            Container image "registry.example/shop-api:1.4.2" already present on machine
+  Normal   Created    19m (x12 over 21m)   kubelet            Created container: shop-api
+  Normal   Started    19m (x12 over 21m)   kubelet            Started container shop-api
+  Warning  BackOff    45s (x112 over 21m)  kubelet            Back-off restarting failed container shop-api in pod shop-api-7d9f8c6b5-x2abc_shop(9f8e7d6c)

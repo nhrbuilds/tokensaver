@@ -1,0 +1,31 @@
+{
+  "python": "3.14.10",
+  "modules": 86,
+  "corpus": "49ffcd8c4fe7ff30b79ce8f5e41a2631af16b232240432037a8760896c5739bb",
+  "auto": {
+    "questions": 430,
+    "complete": 427,
+    "complete_and_smaller": 427,
+    "at_least_90": 198,
+    "fallbacks": {
+      "budget": 3
+    },
+    "full_file_tokens": 5564198,
+    "tokens_including_fallbacks": 746084,
+    "saved_percent": 86.59,
+    "median_percent_including_fallbacks": 88.4
+  },
+  "related": {
+    "questions": 430,
+    "complete": 427,
+    "complete_and_smaller": 427,
+    "at_least_90": 201,
+    "fallbacks": {
+      "budget": 3
+    },
+    "full_file_tokens": 5564198,
+    "tokens_including_fallbacks": 739252,
+    "saved_percent": 86.71,
+    "median_percent_including_fallbacks": 88.7
+  }
+}

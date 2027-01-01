@@ -1,0 +1,1 @@
+In client.ts, what status code triggers the special if branch in readCart, and what string does that branch return (not the default "ok")? Reply with the two fields separated by one space, no labels.

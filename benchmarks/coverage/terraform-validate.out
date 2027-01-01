@@ -1,0 +1,14 @@
+{
+  "format_version": "1.0",
+  "valid": false,
+  "error_count": 1,
+  "warning_count": 0,
+  "diagnostics": [
+    {
+      "severity": "error",
+      "summary": "Unsupported argument",
+      "detail": "An argument named \"ami_ids\" is not expected here. Did you mean \"ami\"?",
+      "range": {"filename": "main.tf", "start": {"line": 12, "column": 3, "byte": 210}}
+    }
+  ]
+}

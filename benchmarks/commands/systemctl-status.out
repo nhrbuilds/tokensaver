@@ -1,0 +1,54 @@
+● containerd.service - containerd container runtime
+     Loaded: loaded (/usr/lib/systemd/system/containerd.service; disabled; preset: disabled)
+     Active: active (running) since Thu 2026-12-17 09:42:27 +06; 1 day 18h ago
+ Invocation: 017db6df42dd456b857072115ea53663
+       Docs: https://containerd.io
+    Process: 692 ExecStartPre=/usr/bin/modprobe overlay (code=exited, status=0/SUCCESS)
+   Main PID: 704 (containerd)
+      Tasks: 372
+     Memory: 191.3M (peak: 527.7M, swap: 83.1M, swap peak: 172.1M, zswap: 594.4K)
+        CPU: 47min 19.448s
+     CGroup: /system.slice/containerd.service
+             ├─    704 /usr/bin/containerd
+             ├─   2471 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 745e67251cca191ad7bb207ad8dcf4fc9eb182d8e943db0bc120991d5a327337 -address /run/containerd/containerd.sock
+             ├─   2497 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 120e92d3e7fe320d8fbe9595ddb9c6c480dd7d9c75e03c4d8045c1827074dc6d -address /run/containerd/containerd.sock
+             ├─   2549 /usr/bin/containerd-shim-runc-v2 -namespace moby -id b31db7a4cd681709b410f0232cd812356fea0fb91823b2c6936f2ce3cfac2609 -address /run/containerd/containerd.sock
+             ├─   2583 /usr/bin/containerd-shim-runc-v2 -namespace moby -id a2b54a7aa2825ee90538525e2c15d09ef29c84a2074347c7b3ca5a3be02d3a24 -address /run/containerd/containerd.sock
+             ├─   2614 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 9515b217f2c59d2db45079d257d9f0dcbc86159740aecb7fbb4de5b299907eb0 -address /run/containerd/containerd.sock
+             ├─   2617 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 15061ed3cda0b30903843bd34ee69d4d3ff5441c9882a5246f66a9b2d1b79b87 -address /run/containerd/containerd.sock
+             ├─   2682 /usr/bin/containerd-shim-runc-v2 -namespace moby -id b2b50a915adbf8015cf93f900f48e3d3de895cec35ae933f52ba57402333035b -address /run/containerd/containerd.sock
+             ├─   2707 /usr/bin/containerd-shim-runc-v2 -namespace moby -id fb633bc5f489129b9bca7f1611d83fcc2c0f80267d94b76cf7dd52eb3b01d8b5 -address /run/containerd/containerd.sock
+             ├─   2725 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 9089dd51237b1f7c201b7bbff75bb76e9cead161eec80a7cd354e3c0e3cf3ec2 -address /run/containerd/containerd.sock
+             ├─   2780 /usr/bin/containerd-shim-runc-v2 -namespace moby -id a9bd5c5ddfa849fbcdcd6e3fb0d8327ed876aacaa97e9ffaf9287c26b003829a -address /run/containerd/containerd.sock
+             ├─   2790 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 1d2675509229e543fbf2a0b71529a2b9aa9a3998079dece26cce564d48a63928 -address /run/containerd/containerd.sock
+             ├─   2828 /usr/bin/containerd-shim-runc-v2 -namespace moby -id b10c66fe97d129a895312aca740619e112cad10e60b93dcb9ff0443e355746a6 -address /run/containerd/containerd.sock
+             ├─   2856 /usr/bin/containerd-shim-runc-v2 -namespace moby -id a61220f4128edd0d60c80962e04d1489d20c00011daacc4ed2274fa49f512fea -address /run/containerd/containerd.sock
+             ├─   2868 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 5b66620e214838dc2ab0e1c5f3274c41daabbc626917629121635ae85ce1c448 -address /run/containerd/containerd.sock
+             ├─   2930 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 78216ed4fb559397d618d84cc26cbda4cf114b45cda05c45cb9f093566bdd3c8 -address /run/containerd/containerd.sock
+             ├─   2948 /usr/bin/containerd-shim-runc-v2 -namespace moby -id ca5c24efc5ad39c77a439cf009b231f75b6d989dc46c7aacf48f4b73a9c2c0c1 -address /run/containerd/containerd.sock
+             ├─   2960 /usr/bin/containerd-shim-runc-v2 -namespace moby -id eda0ac5ee318da7f5d8d601ad37b75e6c9a4829e8c61269ec94cb08f80a00a62 -address /run/containerd/containerd.sock
+             ├─   2995 /usr/bin/containerd-shim-runc-v2 -namespace moby -id b27eb74840182442e7d9236daaf1d61163df7cad67a5cef86dcf9f0fc5d28d16 -address /run/containerd/containerd.sock
+             ├─   3027 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 0deef8218a661900c5c4303fd9b18c0e0e3fa2e9809f17d1d7d4f5cc2634055a -address /run/containerd/containerd.sock
+             ├─   3065 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 0e945b33e2056b510fbdb88cbed430ae701198b1c83eaa25f5e794283549ab29 -address /run/containerd/containerd.sock
+             ├─   3100 /usr/bin/containerd-shim-runc-v2 -namespace moby -id fc54d9f1aeab04544315325c12163a4a9293fcc64449e37ada57b06cdb70284f -address /run/containerd/containerd.sock
+             ├─   3118 /usr/bin/containerd-shim-runc-v2 -namespace moby -id b66f99b2225e17543d05fefb3b330381587e6460b9cd4a99b5a7a03f1bb23207 -address /run/containerd/containerd.sock
+             ├─   3165 /usr/bin/containerd-shim-runc-v2 -namespace moby -id b9cf5e352043559d8a0a080beacbfddf08bf44be487907aac80b466fe02621f3 -address /run/containerd/containerd.sock
+             ├─   3212 /usr/bin/containerd-shim-runc-v2 -namespace moby -id d060e99e0b4b56fee73099b8f7d60b0d24ee74d329f9d3748f9abf5054af8346 -address /run/containerd/containerd.sock
+             ├─   3230 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 8c962e8d292f4a34f7cf385e9645c10f208498a674be2f1ff43e4a82f34ba5e1 -address /run/containerd/containerd.sock
+             ├─   3254 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 6d7e1951fdda994b48308237809a8fdcaf22cea3ac4d08d2866dbdd24ae6fac6 -address /run/containerd/containerd.sock
+             ├─   3263 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 14fe4f8cb1b0477702082a65ba36580159b705a0c9be0daddf3088b137737236 -address /run/containerd/containerd.sock
+             ├─   3320 /usr/bin/containerd-shim-runc-v2 -namespace moby -id 9f98ea317692e49e28c103dbfeb7bd62fa36b2ee5cb9ffb885c02ef964e9ff69 -address /run/containerd/containerd.sock
+             ├─1966381 /usr/bin/containerd-shim-runc-v2 -namespace moby -id deb955140de10ae232fb5085ebc03c90a462cf31e440c95f61d6fc8b18b2cd99 -address /run/containerd/containerd.sock
+             ├─1966484 /usr/bin/containerd-shim-runc-v2 -namespace moby -id ca938cad36297e704c67d70c82cfaee39148adf5c6fbb394ad1caf58f20b9408 -address /run/containerd/containerd.sock
+             └─1966642 /usr/bin/containerd-shim-runc-v2 -namespace moby -id a425fe7ebbf577daf0bb4e9db487e8242b2cb5f234db1391755ce6b3c59f1114 -address /run/containerd/containerd.sock
+
+Dec 18 07:47:02 manjaro-workstation containerd[704]: time="2026-12-18T07:47:02.764609087+06:00" level=info msg="shim disconnected" id=994a27d2ccd53d4c3bbdaa18b967e625f8971df3e73766789181dd7707f67ffb namespace=moby
+Dec 18 07:47:02 manjaro-workstation containerd[704]: time="2026-12-18T07:47:02.764629788+06:00" level=info msg="cleaning up after shim disconnected" id=994a27d2ccd53d4c3bbdaa18b967e625f8971df3e73766789181dd7707f67ffb namespace=moby
+Dec 18 07:47:02 manjaro-workstation containerd[704]: time="2026-12-18T07:47:02.764637438+06:00" level=info msg="cleaning up dead shim" id=994a27d2ccd53d4c3bbdaa18b967e625f8971df3e73766789181dd7707f67ffb namespace=moby
+Dec 18 07:47:02 manjaro-workstation containerd[704]: time="2026-12-18T07:47:02.947002260+06:00" level=info msg="connecting to shim dd9a39db508c1afe6867d3efcdbd21eca78cd9094acd1b72ec146dd6a90bc835" address="unix:///run/containerd/s/b6696bf84ef15d3a569b22d6e60daf57a0f2a6832d3446a606aa015a575190b5" namespace=moby protocol=ttrpc version=3
+Dec 18 07:47:03 manjaro-workstation containerd[704]: time="2026-12-18T07:47:03.261247478+06:00" level=info msg="connecting to shim deb955140de10ae232fb5085ebc03c90a462cf31e440c95f61d6fc8b18b2cd99" address="unix:///run/containerd/s/0509f336038d469afcdc3f2559268d6786a77d6d9ef6785c7d81404993b163b0" namespace=moby protocol=ttrpc version=3
+Dec 18 07:47:03 manjaro-workstation containerd[704]: time="2026-12-18T07:47:03.379553862+06:00" level=info msg="connecting to shim ca938cad36297e704c67d70c82cfaee39148adf5c6fbb394ad1caf58f20b9408" address="unix:///run/containerd/s/caea1d9f3c6b8b6d16c5daa6cb6ce2f83c78cc71114299cd1ddcaead9d4f243c" namespace=moby protocol=ttrpc version=3
+Dec 18 07:47:08 manjaro-workstation containerd[704]: time="2026-12-18T07:47:08.997056239+06:00" level=info msg="connecting to shim a425fe7ebbf577daf0bb4e9db487e8242b2cb5f234db1391755ce6b3c59f1114" address="unix:///run/containerd/s/e6d487625b10ba129c1e4ae9fefbd9721e2fbd9db68c08bf8d292f8d98e93a4b" namespace=moby protocol=ttrpc version=3
+Dec 18 07:47:19 manjaro-workstation containerd[704]: time="2026-12-18T07:47:19.159432166+06:00" level=info msg="shim disconnected" id=dd9a39db508c1afe6867d3efcdbd21eca78cd9094acd1b72ec146dd6a90bc835 namespace=moby
+Dec 18 07:47:19 manjaro-workstation containerd[704]: time="2026-12-18T07:47:19.159460790+06:00" level=info msg="cleaning up after shim disconnected" id=dd9a39db508c1afe6867d3efcdbd21eca78cd9094acd1b72ec146dd6a90bc835 namespace=moby
+Dec 18 07:47:19 manjaro-workstation containerd[704]: time="2026-12-18T07:47:19.159469836+06:00" level=info msg="cleaning up dead shim" id=dd9a39db508c1afe6867d3efcdbd21eca78cd9094acd1b72ec146dd6a90bc835 namespace=moby

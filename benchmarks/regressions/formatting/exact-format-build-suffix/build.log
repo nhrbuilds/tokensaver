@@ -1,0 +1,6 @@
+INFO build start
+INFO compiling module store
+WARN retrying dependency download
+INFO compiling module app
+store.go:27:3: error undefined: invalid reference
+INFO build finished

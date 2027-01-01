@@ -1,0 +1,12 @@
+[filters.brew-install]
+description = "Recognize a complete sequence of already-current formula notices"
+match_command = '\Abrew[[:blank:]]+install(?:[[:blank:]]|\z)'
+strip_ansi = true
+match_output = [
+  { pattern = '\A(?:Warning: [A-Za-z0-9_+@./-]+ [A-Za-z0-9_.-]+ is already installed and up-to-date\.\r?\nTo reinstall [A-Za-z0-9_.-]+, run:\r?\n  brew reinstall [A-Za-z0-9_+@./-]+\r?\n)+\z', message = "ok (already installed)" },
+]
+
+[[tests.brew-install]]
+name = "retain link instructions"
+input = "Warning: local-recipe 8 is installed but not linked.\nRun brew link local-recipe"
+expected = "Warning: local-recipe 8 is installed but not linked.\nRun brew link local-recipe"

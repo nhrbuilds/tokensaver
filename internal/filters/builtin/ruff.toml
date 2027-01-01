@@ -1,0 +1,28 @@
+[filters.ruff]
+description = "Compact ruff output — drop blank lines, keep every other line"
+match_command = "^ruff(\\s|$|[;|&()<>])"
+# JSON/SARIF/statistics output must reach the agent unchanged.
+exclude_command = "--format|--output-format|--statistics"
+strip_ansi = true
+# This filter sees what the analyzer could not parse, such as a crash or a
+# multi-line diagnostic, so it must not select lines.
+strip_lines_matching = ["\\A[ \\t\\r\\f]*\\z"]
+on_empty = "(no diagnostics)"
+
+[[tests.ruff]]
+name = "keeps diagnostics and the found summary"
+input = """src/app.py:12:5: F401 [*] `os` imported but unused
+src/util.py:3:10: F821 Undefined name `foo`
+Found 2 errors.
+[*] 1 fixable with the `--fix` option."""
+expected = "src/app.py:12:5: F401 [*] `os` imported but unused\nsrc/util.py:3:10: F821 Undefined name `foo`\nFound 2 errors.\n[*] 1 fixable with the `--fix` option."
+
+[[tests.ruff]]
+name = "clean run keeps the passed summary"
+input = "All checks passed!"
+expected = "All checks passed!"
+
+[[tests.ruff]]
+name = "empty output means no diagnostics"
+input = ""
+expected = "(no diagnostics)"

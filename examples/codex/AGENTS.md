@@ -1,0 +1,1 @@
+Use one native command for small reads or `rg` across files. For a large test log plus source, use `tokensaver brief --test-log LOG SOURCE` in one shell call. Reuse unchanged evidence. Read missing context before edits. Verify fixes with fresh tests. For verbose noninteractive commands use `tokensaver run` and recall omitted details.

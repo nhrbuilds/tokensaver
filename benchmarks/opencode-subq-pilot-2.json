@@ -1,0 +1,978 @@
+{
+  "model": "subq/subq-savant-1.5",
+  "note": "after path, EOF and locate messages",
+  "rows": [
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 0,
+      "enabled": false,
+      "first_input": 4962,
+      "input_including_cache": 28834,
+      "input_uncached": 11810,
+      "output": 135,
+      "reasoning": 118,
+      "reported_cost": 0.00147774,
+      "steps": 3,
+      "calls": [
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "grep",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": false,
+      "passed": true,
+      "seconds": 8.21,
+      "mode": "native"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 0,
+      "enabled": true,
+      "first_input": 5016,
+      "input_including_cache": 46792,
+      "input_uncached": 11592,
+      "output": 258,
+      "reasoning": 426,
+      "reported_cost": 0.0018532000000000004,
+      "steps": 5,
+      "calls": [
+        [
+          "glob",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "grep",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 14.99,
+      "mode": "optional"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 0,
+      "mode": "preload",
+      "first_input": 798,
+      "input_including_cache": 8709,
+      "input_uncached": 3461,
+      "output": 550,
+      "reasoning": 5645,
+      "reported_cost": 0.00349608,
+      "steps": 5,
+      "calls": [
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ]
+      ],
+      "mcp_calls": 5,
+      "mcp_errors": 4,
+      "mcp_failures": {
+        "arguments": 3,
+        "tool": 1
+      },
+      "mcp_repeats": 0,
+      "format_ok": false,
+      "passed": true,
+      "seconds": 48.02
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 0,
+      "mode": "focus",
+      "first_input": 662,
+      "input_including_cache": 4767,
+      "input_uncached": 2463,
+      "output": 408,
+      "reasoning": 98,
+      "reported_cost": 0.00052234,
+      "steps": 4,
+      "calls": [
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 4,
+      "mcp_errors": 1,
+      "mcp_failures": {
+        "arguments": 1
+      },
+      "mcp_repeats": 0,
+      "format_ok": false,
+      "passed": true,
+      "seconds": 9.27
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 0,
+      "enabled": false,
+      "first_input": 4960,
+      "input_including_cache": 22161,
+      "input_uncached": 11409,
+      "output": 140,
+      "reasoning": 168,
+      "reported_cost": 0.0014024200000000001,
+      "steps": 3,
+      "calls": [
+        [
+          "glob",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 11.94,
+      "mode": "native"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 0,
+      "enabled": true,
+      "first_input": 5014,
+      "input_including_cache": 22717,
+      "input_uncached": 12093,
+      "output": 252,
+      "reasoning": 243,
+      "reported_cost": 0.0015630400000000001,
+      "steps": 3,
+      "calls": [
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "glob",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": false,
+      "passed": true,
+      "seconds": 9.79,
+      "mode": "optional"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 0,
+      "mode": "preload",
+      "first_input": 794,
+      "input_including_cache": 794,
+      "input_uncached": 794,
+      "output": 8,
+      "reasoning": 55,
+      "reported_cost": 0.00011090000000000001,
+      "steps": 1,
+      "calls": [],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 3.32
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 0,
+      "mode": "focus",
+      "first_input": 664,
+      "input_including_cache": 6186,
+      "input_uncached": 1962,
+      "output": 483,
+      "reasoning": 277,
+      "reported_cost": 0.00061844,
+      "steps": 5,
+      "calls": [
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 6,
+      "mcp_errors": 3,
+      "mcp_failures": {
+        "arguments": 3
+      },
+      "mcp_repeats": 0,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 10.04
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 1,
+      "enabled": false,
+      "first_input": 4960,
+      "input_including_cache": 28885,
+      "input_uncached": 11861,
+      "output": 185,
+      "reasoning": 344,
+      "reported_cost": 0.0016208400000000001,
+      "steps": 3,
+      "calls": [
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "glob",
+          "completed"
+        ],
+        [
+          "grep",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 10.7,
+      "mode": "native"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 1,
+      "enabled": true,
+      "first_input": 5020,
+      "input_including_cache": 29085,
+      "input_uncached": 11933,
+      "output": 150,
+      "reasoning": 248,
+      "reported_cost": 0.00156382,
+      "steps": 3,
+      "calls": [
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": false,
+      "passed": true,
+      "seconds": 7.73,
+      "mode": "optional"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 1,
+      "mode": "preload",
+      "first_input": 792,
+      "input_including_cache": 5254,
+      "input_uncached": 1798,
+      "output": 281,
+      "reasoning": 4532,
+      "reported_cost": 0.00262086,
+      "steps": 4,
+      "calls": [
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 3,
+      "mcp_errors": 1,
+      "mcp_failures": {
+        "arguments": 1
+      },
+      "mcp_repeats": 0,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 43.05
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 1,
+      "mode": "focus",
+      "first_input": 662,
+      "input_including_cache": 4284,
+      "input_uncached": 2876,
+      "output": 291,
+      "reasoning": 1059,
+      "reported_cost": 0.00097668,
+      "steps": 4,
+      "calls": [
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 3,
+      "mcp_errors": 1,
+      "mcp_failures": {
+        "arguments": 1
+      },
+      "mcp_repeats": 0,
+      "format_ok": false,
+      "passed": true,
+      "seconds": 16.07
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 1,
+      "enabled": false,
+      "first_input": 4958,
+      "input_including_cache": 34351,
+      "input_uncached": 12207,
+      "output": 255,
+      "reasoning": 162,
+      "reported_cost": 0.00165064,
+      "steps": 4,
+      "calls": [
+        [
+          "glob",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "grep",
+          "completed"
+        ],
+        [
+          "shell",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 12.37,
+      "mode": "native"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 1,
+      "enabled": true,
+      "first_input": 5014,
+      "input_including_cache": 35414,
+      "input_uncached": 11862,
+      "output": 326,
+      "reasoning": 344,
+      "reported_cost": 0.00175672,
+      "steps": 4,
+      "calls": [
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "glob",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "grep",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": false,
+      "passed": true,
+      "seconds": 9.93,
+      "mode": "optional"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 1,
+      "mode": "preload",
+      "first_input": 794,
+      "input_including_cache": 794,
+      "input_uncached": 794,
+      "output": 8,
+      "reasoning": 50,
+      "reported_cost": 0.0001084,
+      "steps": 1,
+      "calls": [],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 3.9
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 1,
+      "mode": "focus",
+      "first_input": 662,
+      "input_including_cache": 6233,
+      "input_uncached": 2777,
+      "output": 639,
+      "reasoning": 356,
+      "reported_cost": 0.00080976,
+      "steps": 4,
+      "calls": [
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 7,
+      "mcp_errors": 2,
+      "mcp_failures": {
+        "arguments": 1,
+        "budget": 1
+      },
+      "mcp_repeats": 0,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 10.71
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 2,
+      "enabled": false,
+      "first_input": 4960,
+      "input_including_cache": 47138,
+      "input_uncached": 12962,
+      "output": 257,
+      "reasoning": 386,
+      "reported_cost": 0.00195946,
+      "steps": 5,
+      "calls": [
+        [
+          "glob",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "grep",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": false,
+      "passed": true,
+      "seconds": 11.15,
+      "mode": "native"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 2,
+      "enabled": true,
+      "first_input": 5014,
+      "input_including_cache": 28390,
+      "input_uncached": 5990,
+      "output": 279,
+      "reasoning": 187,
+      "reported_cost": 0.001056,
+      "steps": 5,
+      "calls": [
+        [
+          "execute",
+          "completed"
+        ],
+        [
+          "execute",
+          "completed"
+        ],
+        [
+          "execute",
+          "completed"
+        ],
+        [
+          "execute",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 8,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": true,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 14.26,
+      "mode": "optional"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 2,
+      "mode": "preload",
+      "first_input": 796,
+      "input_including_cache": 7754,
+      "input_uncached": 2378,
+      "output": 395,
+      "reasoning": 496,
+      "reported_cost": 0.00073706,
+      "steps": 5,
+      "calls": [
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 4,
+      "mcp_errors": 1,
+      "mcp_failures": {
+        "arguments": 1
+      },
+      "mcp_repeats": 0,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 14.68
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 2,
+      "mode": "focus",
+      "first_input": 664,
+      "input_including_cache": 13183,
+      "input_uncached": 3839,
+      "output": 786,
+      "reasoning": 2450,
+      "reported_cost": 0.0020953400000000002,
+      "steps": 8,
+      "calls": [
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 8,
+      "mcp_errors": 2,
+      "mcp_failures": {
+        "arguments": 2
+      },
+      "mcp_repeats": 0,
+      "format_ok": false,
+      "passed": true,
+      "seconds": 34.06
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 2,
+      "enabled": false,
+      "first_input": 4960,
+      "input_including_cache": 34361,
+      "input_uncached": 12217,
+      "output": 230,
+      "reasoning": 158,
+      "reported_cost": 0.00163714,
+      "steps": 4,
+      "calls": [
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "grep",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 9.34,
+      "mode": "native"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 2,
+      "enabled": true,
+      "first_input": 5014,
+      "input_including_cache": 17066,
+      "input_uncached": 11690,
+      "output": 101,
+      "reasoning": 140,
+      "reported_cost": 0.00134326,
+      "steps": 2,
+      "calls": [
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 7.24,
+      "mode": "optional"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 2,
+      "mode": "preload",
+      "first_input": 792,
+      "input_including_cache": 792,
+      "input_uncached": 792,
+      "output": 13,
+      "reasoning": 41,
+      "reported_cost": 0.0001062,
+      "steps": 1,
+      "calls": [],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "format_ok": false,
+      "passed": true,
+      "seconds": 4.48
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "test-fix",
+      "task": 1,
+      "repeat": 2,
+      "mode": "focus",
+      "first_input": 662,
+      "input_including_cache": 8653,
+      "input_uncached": 2765,
+      "output": 815,
+      "reasoning": 86,
+      "reported_cost": 0.00078588,
+      "steps": 6,
+      "calls": [
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "error"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ],
+        [
+          "tokensaver_condense",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 10,
+      "mcp_errors": 5,
+      "mcp_failures": {
+        "arguments": 3,
+        "budget": 1,
+        "tool": 1
+      },
+      "mcp_repeats": 0,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 18.77
+    }
+  ],
+  "spent": 0.031872
+}

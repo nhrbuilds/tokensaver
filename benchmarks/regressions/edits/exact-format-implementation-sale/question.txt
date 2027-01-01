@@ -1,0 +1,1 @@
+Implement sale in billing.py using rules.md. Return only the Python return statement using existing variables and integer arithmetic.

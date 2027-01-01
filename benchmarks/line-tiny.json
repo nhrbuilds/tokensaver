@@ -1,0 +1,58 @@
+[
+  {
+    "tools": [],
+    "repeats": 0,
+    "failed_tools": 0,
+    "input": 21475,
+    "cache_read": 11648,
+    "cache_write": null,
+    "output": 920,
+    "reasoning": 679,
+    "total": 22395,
+    "usd": null,
+    "case": "delay-units",
+    "agent": "codex",
+    "model": "gpt-6-luna",
+    "effort": "medium",
+    "enabled": true,
+    "files": 5,
+    "matches": [
+      "delay_s",
+      "isinstance"
+    ],
+    "fixture": "895b3eadd8608825ca5a54ad98065a9d2d631134b6272e716c529507211a33e4",
+    "prompt_bytes": 2384,
+    "applied": true,
+    "failure": "behavior",
+    "exact_bytes": false,
+    "passed": false
+  },
+  {
+    "tools": [],
+    "repeats": 0,
+    "failed_tools": 0,
+    "input": 6535,
+    "cache_read": 5031,
+    "cache_write": 1502,
+    "output": 660,
+    "reasoning": null,
+    "total": 7195,
+    "usd": 0.013115100000000001,
+    "case": "label-identity",
+    "agent": "claude",
+    "model": "sonnet",
+    "effort": "low",
+    "enabled": true,
+    "files": 5,
+    "matches": [
+      "label",
+      "normalized"
+    ],
+    "fixture": "4ea86def8f89842c7abb000edf76d146e7835cbafdf0f78a059b6883e1e23e76",
+    "prompt_bytes": 2087,
+    "applied": true,
+    "failure": null,
+    "exact_bytes": false,
+    "passed": true
+  }
+]

@@ -1,0 +1,14 @@
+/tmp/e11/a.js
+  1:5  error  'x' is assigned a value but never used  no-unused-vars
+  2:1  error  'foo' is not defined  no-undef
+  2:6  error  Missing semicolon  semi
+/tmp/e11/b.js
+  6:1  error  Parsing error: Unexpected token
+/tmp/e11/c.js
+  1:5  error  'q' is assigned a value but never used  no-unused-vars
+  2:1  error  'console' is not defined  no-undef
+  2:1  warning  Unexpected console statement  no-console
+  2:17  error  Missing semicolon  semi
+  3:1,4:1  error  'bar' is not defined  no-undef
+✖ 10 problems (9 errors, 1 warning)
+  2 errors and 0 warnings potentially fixable with the `--fix` option.

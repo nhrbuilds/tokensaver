@@ -1,0 +1,1 @@
+updated array items joined by commas|second call result|exact error message separated by | without padding

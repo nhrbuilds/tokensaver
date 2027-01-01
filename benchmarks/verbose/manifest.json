@@ -1,0 +1,546 @@
+[
+  {
+    "name": "compiler-00",
+    "split": "development",
+    "argv": [
+      "tsc",
+      "--noEmit",
+      "--skipLibCheck",
+      "--pretty",
+      "false",
+      "app.ts"
+    ],
+    "exit": 2,
+    "sha256": "64b7861a4baab558382dcf94398beaf0078176fe4bc3da67f28c7bccf0058656"
+  },
+  {
+    "name": "compiler-01",
+    "split": "development",
+    "argv": [
+      "gcc",
+      "-fsyntax-only",
+      "-fdiagnostics-color=never",
+      "calc.c"
+    ],
+    "exit": 1,
+    "sha256": "445a8478b589cd987d8153be249513a7501f7cd2579ba109359447c01af5dcf9"
+  },
+  {
+    "name": "compiler-02",
+    "split": "development",
+    "argv": [
+      "g++",
+      "-fsyntax-only",
+      "-fdiagnostics-color=never",
+      "calc.cpp"
+    ],
+    "exit": 1,
+    "sha256": "5813ca86af149265059b29fbaa74af6ba18f798301024c54159f12b47c05460e"
+  },
+  {
+    "name": "compiler-03",
+    "split": "development",
+    "argv": [
+      "tsc",
+      "--noEmit",
+      "--skipLibCheck",
+      "--pretty",
+      "false",
+      "app.ts"
+    ],
+    "exit": 2,
+    "sha256": "b1acc52dc33c6dc89a20a6489e4a15c8d1d4c1029d4630adf3fd8c759e9d46a6"
+  },
+  {
+    "name": "compiler-04",
+    "split": "validation",
+    "argv": [
+      "gcc",
+      "-fsyntax-only",
+      "-fdiagnostics-color=never",
+      "calc.c"
+    ],
+    "exit": 1,
+    "sha256": "003e69b461f8bd263ab72a0de4305c94fe718f293ec30e3fe58ed9219e72bd1d"
+  },
+  {
+    "name": "compiler-05",
+    "split": "validation",
+    "argv": [
+      "g++",
+      "-fsyntax-only",
+      "-fdiagnostics-color=never",
+      "calc.cpp"
+    ],
+    "exit": 1,
+    "sha256": "ec851b13a71a47faa917eb0cd8a4cc4380d329be493352525dae75210bbc615d"
+  },
+  {
+    "name": "compiler-06",
+    "split": "validation",
+    "argv": [
+      "tsc",
+      "--noEmit",
+      "--skipLibCheck",
+      "--pretty",
+      "false",
+      "app.ts"
+    ],
+    "exit": 2,
+    "sha256": "d01ede89bba9f3d9e0a4b8da78aae19924d521c0724d831f58f5c942b8e78c68"
+  },
+  {
+    "name": "compiler-07",
+    "split": "validation",
+    "argv": [
+      "gcc",
+      "-fsyntax-only",
+      "-fdiagnostics-color=never",
+      "calc.c"
+    ],
+    "exit": 1,
+    "sha256": "94d9b67a39028e1cf1e81c281b99e87d5fa0d3bfbe0d2922c5f03ade11f52f07"
+  },
+  {
+    "name": "compiler-08",
+    "split": "validation",
+    "argv": [
+      "g++",
+      "-fsyntax-only",
+      "-fdiagnostics-color=never",
+      "calc.cpp"
+    ],
+    "exit": 1,
+    "sha256": "3c78af9939ffd4715c08e4d5157944f1de9e8dc26e3d43ad26a4ff96b838fbc4"
+  },
+  {
+    "name": "compiler-09",
+    "split": "validation",
+    "argv": [
+      "tsc",
+      "--noEmit",
+      "--skipLibCheck",
+      "--pretty",
+      "false",
+      "app.ts"
+    ],
+    "exit": 2,
+    "sha256": "896079de568d411030aa5fefe5abc9831e7f43cad6bf54deab4feddf08cd8afa"
+  },
+  {
+    "name": "compiler-10",
+    "split": "validation",
+    "argv": [
+      "gcc",
+      "-fsyntax-only",
+      "-fdiagnostics-color=never",
+      "calc.c"
+    ],
+    "exit": 1,
+    "sha256": "eb18f5dfdf8dc8197334d7c0218c47f62c82edf8fdad36e6bd173bf4e32c71a2"
+  },
+  {
+    "name": "compiler-11",
+    "split": "validation",
+    "argv": [
+      "g++",
+      "-fsyntax-only",
+      "-fdiagnostics-color=never",
+      "calc.cpp"
+    ],
+    "exit": 1,
+    "sha256": "9a5dfdd649a8eb1963656cac4bb33fd312ce6a14c9a05fd79e05ddd38d398166"
+  },
+  {
+    "name": "tests-00",
+    "split": "development",
+    "argv": [
+      "go",
+      "test",
+      "-v",
+      "."
+    ],
+    "exit": 1,
+    "sha256": "0980e5414f6e5f44df01eb3f971601a41450145bfb6c4b0433be1cf4cd3449e2"
+  },
+  {
+    "name": "tests-01",
+    "split": "development",
+    "argv": [
+      "pytest",
+      "-v",
+      "test_cart.py"
+    ],
+    "exit": 1,
+    "sha256": "44554363df2e4f18b3f5bb267d078b37cea171f592d7d389aff992195e7832be"
+  },
+  {
+    "name": "tests-02",
+    "split": "development",
+    "argv": [
+      "python3",
+      "-m",
+      "unittest",
+      "-v"
+    ],
+    "exit": 1,
+    "sha256": "38986115b7e09cf4d3bb8ffe16d6767882453d0ff6186bd313a4f99ef4cbfa81"
+  },
+  {
+    "name": "tests-03",
+    "split": "development",
+    "argv": [
+      "go",
+      "test",
+      "-v",
+      "."
+    ],
+    "exit": 1,
+    "sha256": "392970757a3f4c09d76691c04b0262ebfd3dbd2dc8396f87409e87d192731f07"
+  },
+  {
+    "name": "tests-04",
+    "split": "validation",
+    "argv": [
+      "pytest",
+      "-v",
+      "test_cart.py"
+    ],
+    "exit": 1,
+    "sha256": "4ab6752a0584307f7a5c7ae6bd9b5e7873af3565b8a91cff3fc117cfb994f9af"
+  },
+  {
+    "name": "tests-05",
+    "split": "validation",
+    "argv": [
+      "python3",
+      "-m",
+      "unittest",
+      "-v"
+    ],
+    "exit": 1,
+    "sha256": "89df6bf1af4bfbe9a8417326fa7560620bebb7c534a67fc21316b7873ee468c4"
+  },
+  {
+    "name": "tests-06",
+    "split": "validation",
+    "argv": [
+      "go",
+      "test",
+      "-v",
+      "."
+    ],
+    "exit": 1,
+    "sha256": "75721497d31d939dca4caf3244631634c67f84677da43f76d1c3dab8e4f874a8"
+  },
+  {
+    "name": "tests-07",
+    "split": "validation",
+    "argv": [
+      "pytest",
+      "-v",
+      "test_cart.py"
+    ],
+    "exit": 1,
+    "sha256": "3202e77e1ee6e7842d724c35bd30f2ab9e99f9db13fcecf3ef0a4609cf2bcb91"
+  },
+  {
+    "name": "tests-08",
+    "split": "validation",
+    "argv": [
+      "python3",
+      "-m",
+      "unittest",
+      "-v"
+    ],
+    "exit": 1,
+    "sha256": "112d038a61d6ed2a6218de5efecd8d687419d90976977d484b3f2e0b74a96c9c"
+  },
+  {
+    "name": "tests-09",
+    "split": "validation",
+    "argv": [
+      "go",
+      "test",
+      "-v",
+      "."
+    ],
+    "exit": 1,
+    "sha256": "b4ddf2bfc656b795fae16aa5e3a98125fc4b37dc0d0e772f25e70677b39f9d15"
+  },
+  {
+    "name": "tests-10",
+    "split": "validation",
+    "argv": [
+      "pytest",
+      "-v",
+      "test_cart.py"
+    ],
+    "exit": 1,
+    "sha256": "023d4a139ebf628f8d7672bc544da58d6d59343a9fa2e765a149475339a171ab"
+  },
+  {
+    "name": "tests-11",
+    "split": "validation",
+    "argv": [
+      "python3",
+      "-m",
+      "unittest",
+      "-v"
+    ],
+    "exit": 1,
+    "sha256": "7b584ebe9c87874de0628614ed841ccd13e8823e1c22c840ce695125d83c3e04"
+  },
+  {
+    "name": "logs-00",
+    "split": "development",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "dec6ba41534531115e75764e8f2965677100765e307226ffbfd5a27ab64062c7"
+  },
+  {
+    "name": "logs-01",
+    "split": "development",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "12f2ac1f4208c984c6bc752eb10c9ea5982cf7902a08c37f631dfb71d8595dfe"
+  },
+  {
+    "name": "logs-02",
+    "split": "development",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "aa5ceddaf7356ddfcbb037b2c4a35d01a4b672616f19d25b7fc9bb37b4b66c42"
+  },
+  {
+    "name": "logs-03",
+    "split": "development",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "f198beba8aefa9e9bffa48668ebced939ded6f632c2f45337c4cd926a92751b0"
+  },
+  {
+    "name": "logs-04",
+    "split": "validation",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "63dad74efc7163367413cfcb18bff026c70b9f5228d0cd26c9818fe11791725a"
+  },
+  {
+    "name": "logs-05",
+    "split": "validation",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "54003bf0c50915953ac3d466879e954cf2b9cd332d78975e28921008d47b8587"
+  },
+  {
+    "name": "logs-06",
+    "split": "validation",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "94ca62631b167ee27ac6d9828d1a54fa78a3c0e6f206de115a601dac6504602a"
+  },
+  {
+    "name": "logs-07",
+    "split": "validation",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "ecb065886730d7aa0ca68df4225795e1966733c0b95ae4933994f0ca39008cc3"
+  },
+  {
+    "name": "logs-08",
+    "split": "validation",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "805ec955ec9bf9595563cbc698997d6f68e3f2561ba605c85e4b35521409cea5"
+  },
+  {
+    "name": "logs-09",
+    "split": "validation",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "8eefb6c20e8d4ed36819651d80ebe41e460d7dc054a4214b215a0d582910dcb8"
+  },
+  {
+    "name": "logs-10",
+    "split": "validation",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "e276d23b06b7029029264c215f03d5d4e73ae97dba891bb9be8f187814e2e2f6"
+  },
+  {
+    "name": "logs-11",
+    "split": "validation",
+    "argv": [
+      "docker",
+      "logs",
+      "invoice"
+    ],
+    "exit": 0,
+    "sha256": "a9acecaa2f6677c6495e62cad7f63c1328ad334a6a513fca57e121a080c9d066"
+  },
+  {
+    "name": "diff-00",
+    "split": "development",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "0593524a883b9842057518e45fa860f0abb2bf5d7fa29b0f6899e8619462219d"
+  },
+  {
+    "name": "diff-01",
+    "split": "development",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "4055fbd4885a9d9847f720bdd2cd4dad950436219d56f020a139a21dfb57162f"
+  },
+  {
+    "name": "diff-02",
+    "split": "development",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "66c4cd6df9bfed6ea67208b070431288a690e8412e2f15484b9e1604d607b7d4"
+  },
+  {
+    "name": "diff-03",
+    "split": "development",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "8640b1014b1af9b7764e329e5bb6d4600323c05ad62887738ecd7e3186785f7d"
+  },
+  {
+    "name": "diff-04",
+    "split": "validation",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "281bb81def7063e5ef37fa57ceca59fd983b9bb4c6426eb1fa20be74efacce6c"
+  },
+  {
+    "name": "diff-05",
+    "split": "validation",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "d4d61fe006821de717028f47b0077da216ba4bfc96fec568f6354070aac6d303"
+  },
+  {
+    "name": "diff-06",
+    "split": "validation",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "4167c2fc3e73b7e0601d25a863e3310c4b8f79e5b378ae4fafce4e08b2806a48"
+  },
+  {
+    "name": "diff-07",
+    "split": "validation",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "1dcb1b24909ad90e8d3af08cef1bc23f5a9f68b0f0ba688e447c268e6eb3d6f4"
+  },
+  {
+    "name": "diff-08",
+    "split": "validation",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "e4ec3477167c384003f0aa064a01776ecdb0998a0a8709f725c5c566c9c7a090"
+  },
+  {
+    "name": "diff-09",
+    "split": "validation",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "cb3a5bf9f0e6d7c919986a95100b3538c03aebc07bba1cde8266c3534d6c01c1"
+  },
+  {
+    "name": "diff-10",
+    "split": "validation",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "5c5e34a5489c8396ded6c475f9099026ea00655994639cfdda1eb1bee0f8dd42"
+  },
+  {
+    "name": "diff-11",
+    "split": "validation",
+    "argv": [
+      "git",
+      "diff"
+    ],
+    "exit": 0,
+    "sha256": "8bca23ba140f9e9eed1fdefa6f2cb8aaca134074bd71e96a38025cf8786b9b6f"
+  }
+]

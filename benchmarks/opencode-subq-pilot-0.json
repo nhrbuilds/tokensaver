@@ -1,0 +1,81 @@
+{
+  "model": "subq/subq-savant-1.5",
+  "note": "stopped: preload job timed out after 150 s and reported no usage",
+  "rows": [
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 0,
+      "enabled": false,
+      "first_input": 4964,
+      "input_including_cache": 16770,
+      "input_uncached": 11522,
+      "output": 61,
+      "reasoning": 193,
+      "reported_cost": 0.00133168,
+      "steps": 2,
+      "calls": [
+        [
+          "read",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 7.0,
+      "mode": "native"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 0,
+      "enabled": true,
+      "first_input": 5014,
+      "input_including_cache": 26886,
+      "input_uncached": 6918,
+      "output": 250,
+      "reasoning": 919,
+      "reported_cost": 0.00147598,
+      "steps": 4,
+      "calls": [
+        [
+          "read",
+          "completed"
+        ],
+        [
+          "grep",
+          "completed"
+        ],
+        [
+          "read",
+          "completed"
+        ]
+      ],
+      "mcp_calls": 0,
+      "mcp_errors": 0,
+      "mcp_failures": {},
+      "mcp_repeats": 0,
+      "used_mcp": false,
+      "format_ok": true,
+      "passed": true,
+      "seconds": 15.59,
+      "mode": "optional"
+    },
+    {
+      "model": "subq/subq-savant-1.5",
+      "family": "build",
+      "task": 6,
+      "repeat": 0,
+      "mode": "preload",
+      "failure": "TimeoutExpired",
+      "seconds": 150.07
+    }
+  ]
+}

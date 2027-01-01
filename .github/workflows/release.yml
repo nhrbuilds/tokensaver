@@ -1,0 +1,122 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    uses: ./.github/workflows/ci.yml
+
+  release:
+    needs: checks
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - name: tag matches version.go and release metadata
+        shell: bash
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          embedded=$(sed -n 's/^var Version = "\(.*\)"/\1/p' internal/version/version.go)
+          if [[ "$tag" != "$embedded" ]]; then
+            echo "tag v$tag does not match version.go ($embedded)" >&2
+            exit 1
+          fi
+          grep -Fq "## $tag (" CHANGELOG.md
+          # Compare with the literal shell variables in the installer.
+          # shellcheck disable=SC2016
+          grep -Fq 'asset="tokensaver_${version}_${os_name}_${arch_name}"' scripts/install.sh
+      - name: build CLI and notices archives
+        shell: bash
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          mkdir -p dist
+          tar -czf "dist/tokensaver_${version}_notices.tar.gz" LICENSE THIRD_PARTY_NOTICES.md licenses
+          for os in linux darwin windows; do
+            for arch in amd64 arm64; do
+              name="tokensaver_${version}_${os}_${arch}"
+              out="dist/${name}"
+              [[ "$os" == windows ]] && out+=".exe"
+              CGO_ENABLED=0 GOOS="$os" GOARCH="$arch" \
+                go build -trimpath -ldflags "-s -w -X tokensaver/internal/version.Version=${version}" -o "$out" ./cmd/tokensaver
+            done
+          done
+          python3 scripts/check-notices.py dist/tokensaver_*_linux_* dist/tokensaver_*_darwin_* dist/tokensaver_*_windows_*.exe
+          [[ "$("dist/tokensaver_${version}_linux_amd64" version)" == "tokensaver $version" ]]
+          grep -q 'statically linked' <<< "$(file "dist/tokensaver_${version}_linux_amd64")"
+      - name: Download tested desktop packages from this run
+        uses: actions/download-artifact@v5
+        with:
+          pattern: desktop-*
+          merge-multiple: true
+          path: dist
+      - name: verify artifact list against installer
+        shell: bash
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          for os in linux darwin; do
+            for arch in amd64 arm64; do
+              test -s "dist/tokensaver_${version}_${os}_${arch}"
+            done
+          done
+          for arch in amd64 arm64; do
+            test -s "dist/tokensaver_${version}_windows_${arch}.exe"
+          done
+          test -s "dist/tokensaver_${version}_notices.tar.gz"
+          test -s "dist/tokensaver-desktop_${version}_x86_64.AppImage"
+          test -s "dist/tokensaver-desktop_${version}_amd64.deb"
+          test -s "dist/tokensaver-desktop_${version}_x86_64.rpm"
+          test -s "dist/tokensaver-desktop_${version}_windows_amd64.zip"
+          test -s "dist/tokensaver-desktop_${version}_windows_amd64.exe"
+          test -s "dist/tokensaver-desktop_${version}_windows_amd64.msi"
+          test -s "dist/tokensaver-desktop_${version}_darwin_universal.zip"
+          chmod +x "dist/tokensaver-desktop_${version}_x86_64.AppImage"
+          grep -Fq 'Linux) os_name=linux' scripts/install.sh
+          grep -Fq 'Darwin) os_name=darwin' scripts/install.sh
+          grep -Fq 'x86_64|amd64) arch_name=amd64' scripts/install.sh
+          grep -Fq 'aarch64|arm64) arch_name=arm64' scripts/install.sh
+      - name: Checksums
+        run: |
+          cd dist
+          : > SHA256SUMS
+          for f in tokensaver_* tokensaver-desktop_*; do
+            [[ -f "$f" && "$f" != *.sha256 ]] || continue
+            sha256sum "$f" > "$f.sha256"
+            sha256sum "$f" >> SHA256SUMS
+          done
+      - name: Extract current release notes
+        shell: bash
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v heading="## $version (" -v release_version="$version" '
+            index($0, heading) == 1 { print "# TokenSaver " release_version; print ""; active=1; next }
+            /^## / && active { exit }
+            active { print }
+          ' CHANGELOG.md > "$RUNNER_TEMP/release-notes.md"
+          test -s "$RUNNER_TEMP/release-notes.md"
+      - name: attest build provenance
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: |
+            dist/tokensaver_*
+            dist/tokensaver-desktop_*
+      - name: GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/tokensaver_*
+            dist/tokensaver-desktop_*
+            dist/SHA256SUMS
+          body_path: ${{ runner.temp }}/release-notes.md
+          generate_release_notes: false
+          prerelease: ${{ contains(github.ref_name, '-') }}

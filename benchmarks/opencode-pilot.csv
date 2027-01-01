@@ -1,0 +1,10 @@
+model,task,repeat,enabled,input_including_cache,input_uncached,output,reasoning,steps,seconds,reported_cost,calls,initial_pass,reviewed_correct,format_ok,failure
+opencode/deepseek-v4.1-flash-free,6,2,True,29039,14959,145,365,3,10.56,0,read:completed grep:completed,False,True,False,
+opencode/deepseek-v4.1-flash-free,6,2,False,30159,12239,144,592,3,11.34,0,read:completed read:completed,False,True,False,
+opencode/deepseek-v4.1-flash-free,6,1,True,29530,6490,270,381,5,14.02,0,execute:completed read:completed grep:completed read:completed,False,True,False,
+opencode/deepseek-v4.1-flash-free,6,1,False,16823,10679,63,354,2,10.51,0,read:completed,False,True,False,
+opencode/mimo-v2.6-flash-free,1,0,False,19358,9886,66,48,2,8.53,0,read:completed read:completed,False,True,False,
+opencode/mimo-v2.6-flash-free,1,0,True,,,,,,3.1,,,False,,,RuntimeError
+opencode/deepseek-v4.1-flash-free,11,0,False,,,,,,3.06,,,False,,,RuntimeError
+opencode/deepseek-v4.1-flash-free,11,0,True,,,,,,3.12,,,False,,,RuntimeError
+opencode/deepseek-v4.1-flash-free,3,1,True,,,,,,3.21,,,False,,,RuntimeError

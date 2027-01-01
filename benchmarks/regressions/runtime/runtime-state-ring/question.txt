@@ -1,0 +1,1 @@
+In ring.py, a new Ring gets push(4), push(7), push(4), push(9), push(2), push(7), push(5), then pop(), pop(), then push(9). Return the two popped values joined by a comma, then the last item and the item count joined by a comma, then dropped, separated by | without spaces.

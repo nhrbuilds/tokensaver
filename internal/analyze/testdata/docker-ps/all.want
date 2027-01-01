@@ -1,0 +1,35 @@
+[every row] CONTAINER ID: abcdef123456
+NAMES  IMAGE  STATUS  PORTS  COMMAND  CREATED
+app-frontend  registry.example/app:1.1.10  Up 5 hours (healthy)  -  "/app/sentinel"  5 hours ago
+app-frontend  registry.example/app:4.7.13  Up 14 hours (healthy)  8100/tcp, 8443/tcp, 0.0.0.0:6001-6002->6001-6002/tcp, [::]:6001-6002->6001-6002/tcp, 9000/tcp, 0.0.0.0:8100->8080/tcp, [::]:8100->8080/tcp  "docker-php-serversi…"  3 days ago
+app-frontend  db:16-alpine  Up 14 hours (healthy)  5432/tcp  "docker-entrypoint.s…"  3 days ago
+app-frontend  cache:7-alpine  Up 14 hours (healthy)  6379/tcp  "docker-entrypoint.s…"  3 days ago
+api-svc  internal/build  Up 14 hours  0.0.0.0:2500->2500/tcp, [::]:2500->2500/tcp  "/usr/local/bin/dock…"  2 weeks ago
+worker-svc  internal/build  Up 14 hours  -  "/usr/local/bin/dock…"  2 weeks ago
+worker-svc  internal/build  Up 14 hours  -  "/usr/local/bin/dock…"  2 weeks ago
+client-abcdef123456abcdef123456  abcdef123456  Up 14 hours  0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp  "docker-entrypoint.s…"  2 weeks ago
+mousectl-daemon  abcdef123456  Up 14 hours  -  "/usr/local/bin/mous…"  2 weeks ago
+abcdef123456-edge  caddy:2-alpine  Exited (255) 2 weeks ago  -  "caddy run --config …"  2 weeks ago
+abcdef123456-ai-techcrafts-brand-web-1  abcdef123456-ai-techcrafts-brand-web  Up 14 hours (healthy)  80/tcp, 443/tcp, 2019/tcp, 443/udp, 0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp  "caddy run --config …"  3 weeks ago
+worker-svc  webalza-server:simulation  Up 14 hours  -  "/usr/local/bin/dock…"  3 weeks ago
+whatsapp-abcdef123456abcdef123456  webalza-whatsapp:latest  Up 14 hours (healthy)  3000/tcp  "/usr/local/bin/dock…"  3 weeks ago
+mailer-abcdef123456abcdef123456  webalza-mailer:latest  Up 14 hours (healthy)  3000/tcp  "/usr/local/bin/dock…"  3 weeks ago
+abcdef123456-ai-techcrafts-server-1  abcdef123456-ai-techcrafts-server  Up 14 hours (healthy)  0.0.0.0:3001->3001/tcp, [::]:3001->3001/tcp  "/usr/local/bin/dock…"  3 weeks ago
+abcdef123456-ai-techcrafts-service-web-1  abcdef123456-ai-techcrafts-service-web  Up 14 hours (healthy)  0.0.0.0:3100->3000/tcp, [::]:3100->3000/tcp  "/usr/local/bin/dock…"  3 weeks ago
+aic-mailpit  axllent/mailpit:v1.24  Up 14 hours (healthy)  1025/tcp, 1110/tcp, 0.0.0.0:8026->8025/tcp, [::]:8026->8025/tcp  "/mailpit"  3 weeks ago
+abcdef123456-mongo  mongo:7  Up 14 hours  27017/tcp  "docker-entrypoint.s…"  3 weeks ago
+mongo-init-abcdef123456abcdef123456  mongo:7  Exited (0) 5 weeks ago  -  "bash -c 'mongosh -u…"  5 weeks ago
+mongo-abcdef123456abcdef123456  mongo:7  Up 14 hours (healthy)  0.0.0.0:27018->27017/tcp, [::]:27018->27017/tcp  "bash -c 'if [ ! -f …"  5 weeks ago
+web-worker-svc  abcdef123456  Up 14 hours (healthy)  -  "/usr/local/bin/dock…"  5 weeks ago
+cleaner-abcdef123456abcdef123456  webalza-cleaner:latest  Up 14 hours (healthy)  -  "/usr/local/bin/dock…"  5 weeks ago
+redis-abcdef123456abcdef123456  cache:7-alpine  Up 14 hours (healthy)  6379/tcp  "docker-entrypoint.s…"  5 weeks ago
+email-webhook-abcdef123456abcdef123456  webalza-email-webhook:latest  Up 14 hours (healthy)  3000/tcp  "/usr/local/bin/dock…"  5 weeks ago
+worker-svc  abcdef123456  Up 14 hours (healthy)  -  "/usr/local/bin/dock…"  5 weeks ago
+worker-svc  abcdef123456  Up 14 hours (healthy)  -  "/usr/local/bin/dock…"  5 weeks ago
+worker-svc  abcdef123456  Up 14 hours (healthy)  -  "/usr/local/bin/dock…"  5 weeks ago
+zyrimail-abcdef123456abcdef123456  zyrimail:latest  Up 14 hours (healthy)  0.0.0.0:18789->8787/tcp, [::]:18789->8787/tcp  "/app/zyrimail"  6 weeks ago
+zyrimail-abcdef123456abcdef123456  zyrimail:latest  Up 14 hours (healthy)  0.0.0.0:18788->8787/tcp, [::]:18788->8787/tcp  "/app/zyrimail"  6 weeks ago
+zyrimail-abcdef123456abcdef123456  zyrimail:latest  Up 14 hours (healthy)  0.0.0.0:18787->8787/tcp, [::]:18787->8787/tcp  "/app/zyrimail"  6 weeks ago
+web-abcdef123456abcdef123456-20261104T234803  exparo-website:latest  Up 14 hours (healthy)  80/tcp  "/docker-entrypoint.…"  6 weeks ago
+api-svc-20261104T234803  exparo-api:latest  Up 14 hours (healthy)  3000/tcp  "/usr/local/bin/dock…"  6 weeks ago
+mailpit-abcdef123456abcdef123456  abcdef123456  Up 14 hours (healthy)  1025/tcp, 1110/tcp, 0.0.0.0:8025->8025/tcp, [::]:8025->8025/tcp  "/mailpit"  7 weeks ago

@@ -1,0 +1,5566 @@
+{
+ "model": "subq/subq-savant-1.5",
+ "spent": 0.080476,
+ "rows": [
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 0,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 939,
+   "input_including_cache": 16864,
+   "input_uncached": 16864,
+   "output": 173,
+   "reasoning": 45,
+   "reported_cost": 0.0017954,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "```\nreturn count * price + fee\n```",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 0,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 660,
+   "input_including_cache": 1725,
+   "input_uncached": 1085,
+   "output": 176,
+   "reasoning": 50,
+   "reported_cost": 0.0002279,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "`return count * price + fee`",
+   "mcp_calls": 3,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "budget": 1
+   },
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 1,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 658,
+   "input_including_cache": 1774,
+   "input_uncached": 1134,
+   "output": 207,
+   "reasoning": 41,
+   "reported_cost": 0.00024380000000000002,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return price * count - fee",
+   "mcp_calls": 3,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 1,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 943,
+   "input_including_cache": 18292,
+   "input_uncached": 8436,
+   "output": 283,
+   "reasoning": 67,
+   "reported_cost": 0.00111716,
+   "steps": 4,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "`return price * count - fee`",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 2,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 8904,
+   "input_uncached": 8008,
+   "output": 141,
+   "reasoning": 33,
+   "reported_cost": 0.0008967600000000001,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "return (price + fee) // count",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 2,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 4317,
+   "input_uncached": 1629,
+   "output": 356,
+   "reasoning": 217,
+   "reported_cost": 0.00047628000000000004,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return (price + fee) // count",
+   "mcp_calls": 4,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 3,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 1651,
+   "input_uncached": 1011,
+   "output": 170,
+   "reasoning": 30,
+   "reported_cost": 0.0002075,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return price - fee * count",
+   "mcp_calls": 2,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 3,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 939,
+   "input_including_cache": 18090,
+   "input_uncached": 8234,
+   "output": 241,
+   "reasoning": 83,
+   "reported_cost": 0.0010839600000000001,
+   "steps": 4,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "return price - count * fee",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 4,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 943,
+   "input_including_cache": 3780,
+   "input_uncached": 1860,
+   "output": 279,
+   "reasoning": 25,
+   "reported_cost": 0.0003572,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "app.ts:48:5 TS2322",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 4,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 5152,
+   "input_uncached": 1952,
+   "output": 364,
+   "reasoning": 232,
+   "reported_cost": 0.0005252000000000001,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "app.ts:48:5 TS2322",
+   "mcp_calls": 4,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 5,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 664,
+   "input_including_cache": 6168,
+   "input_uncached": 2328,
+   "output": 614,
+   "reasoning": 174,
+   "reported_cost": 0.0006652,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "lib.rs:18:7 E0308",
+   "mcp_calls": 7,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 5,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 2022,
+   "input_uncached": 1126,
+   "output": 101,
+   "reasoning": 47,
+   "reported_cost": 0.00019556,
+   "steps": 2,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "lib.rs:18:7 E0308",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 6,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 939,
+   "input_including_cache": 19195,
+   "input_uncached": 9467,
+   "output": 271,
+   "reasoning": 726,
+   "reported_cost": 0.0015424800000000002,
+   "steps": 4,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "store.go:27:3 undefined",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 6,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 666,
+   "input_including_cache": 7703,
+   "input_uncached": 2583,
+   "output": 683,
+   "reasoning": 748,
+   "reported_cost": 0.001025,
+   "steps": 6,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "store.go:27:3 undefined",
+   "mcp_calls": 8,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 7,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 666,
+   "input_including_cache": 2901,
+   "input_uncached": 1237,
+   "output": 196,
+   "reasoning": 312,
+   "reported_cost": 0.00039434,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "App.cs:38:12 CS0103",
+   "mcp_calls": 2,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 7,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 17876,
+   "input_uncached": 8148,
+   "output": 192,
+   "reasoning": 44,
+   "reported_cost": 0.00103008,
+   "steps": 4,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "App.cs:38:12 CS0103",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 8,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 947,
+   "input_including_cache": 9905,
+   "input_uncached": 7985,
+   "output": 108,
+   "reasoning": 64,
+   "reported_cost": 0.0009037,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "billing 503",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 8,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 664,
+   "input_including_cache": 1535,
+   "input_uncached": 895,
+   "output": 80,
+   "reasoning": 85,
+   "reported_cost": 0.0001784,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "billing 503",
+   "mcp_calls": 1,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 9,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 664,
+   "input_including_cache": 5212,
+   "input_uncached": 1628,
+   "output": 372,
+   "reasoning": 170,
+   "reported_cost": 0.00046964,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "warehouse 429",
+   "mcp_calls": 4,
+   "mcp_errors": 3,
+   "mcp_failures": {
+    "arguments": 2,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 9,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 945,
+   "input_including_cache": 18494,
+   "input_uncached": 8638,
+   "output": 392,
+   "reasoning": 182,
+   "reported_cost": 0.0012493600000000001,
+   "steps": 4,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "warehouse 429",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 10,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 944,
+   "input_including_cache": 11824,
+   "input_uncached": 10928,
+   "output": 57,
+   "reasoning": 32,
+   "reported_cost": 0.00114626,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "limit 42",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 10,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 667,
+   "input_including_cache": 3899,
+   "input_uncached": 1467,
+   "output": 257,
+   "reasoning": 151,
+   "reported_cost": 0.00037502,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "limit 42",
+   "mcp_calls": 3,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 11,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 665,
+   "input_including_cache": 5445,
+   "input_uncached": 1733,
+   "output": 368,
+   "reasoning": 150,
+   "reported_cost": 0.00046942,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "workers 12",
+   "mcp_calls": 3,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 11,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 948,
+   "input_including_cache": 15273,
+   "input_uncached": 14377,
+   "output": 166,
+   "reasoning": 104,
+   "reported_cost": 0.0015816600000000004,
+   "steps": 2,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "workers 12",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 12,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 943,
+   "input_including_cache": 3869,
+   "input_uncached": 1949,
+   "output": 144,
+   "reasoning": 65,
+   "reported_cost": 0.0003186,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "409 ok",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 12,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 666,
+   "input_including_cache": 7499,
+   "input_uncached": 2635,
+   "output": 525,
+   "reasoning": 357,
+   "reported_cost": 0.00075314,
+   "steps": 6,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "409 guest",
+   "mcp_calls": 5,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 2
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 13,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 4269,
+   "input_uncached": 1965,
+   "output": 283,
+   "reasoning": 280,
+   "reported_cost": 0.00050104,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "422 ok",
+   "mcp_calls": 3,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 13,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 943,
+   "input_including_cache": 3767,
+   "input_uncached": 1847,
+   "output": 187,
+   "reasoning": 48,
+   "reported_cost": 0.0003214,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "422 empty",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 14,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 948,
+   "input_including_cache": 3865,
+   "input_uncached": 1945,
+   "output": 262,
+   "reasoning": 174,
+   "reported_cost": 0.00043170000000000003,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "submit retry",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 14,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 669,
+   "input_including_cache": 8047,
+   "input_uncached": 2671,
+   "output": 920,
+   "reasoning": 328,
+   "reported_cost": 0.0009448600000000001,
+   "steps": 6,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "submit retry",
+   "mcp_calls": 11,
+   "mcp_errors": 6,
+   "mcp_failures": {
+    "arguments": 6
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 15,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 670,
+   "input_including_cache": 5932,
+   "input_uncached": 3116,
+   "output": 536,
+   "reasoning": 189,
+   "reported_cost": 0.00070226,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "accept close",
+   "mcp_calls": 7,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 2
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 15,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 947,
+   "input_including_cache": 2081,
+   "input_uncached": 1185,
+   "output": 67,
+   "reasoning": 0,
+   "reported_cost": 0.00016096000000000003,
+   "steps": 2,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "part0.go accept part1.go close",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 16,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 7358,
+   "input_uncached": 5438,
+   "output": 160,
+   "reasoning": 48,
+   "reported_cost": 0.0006670000000000001,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "212 se",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 16,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 664,
+   "input_including_cache": 6023,
+   "input_uncached": 2183,
+   "output": 459,
+   "reasoning": 380,
+   "reported_cost": 0.0006762000000000001,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "212 se",
+   "mcp_calls": 4,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 17,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 660,
+   "input_including_cache": 7408,
+   "input_uncached": 2160,
+   "output": 489,
+   "reasoning": 384,
+   "reported_cost": 0.00070498,
+   "steps": 6,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "53 se",
+   "mcp_calls": 5,
+   "mcp_errors": 4,
+   "mcp_failures": {
+    "arguments": 2,
+    "budget": 2
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 17,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 6068,
+   "input_uncached": 5172,
+   "output": 55,
+   "reasoning": 0,
+   "reported_cost": 0.00055366,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "53 se",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 18,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 944,
+   "input_including_cache": 5875,
+   "input_uncached": 3955,
+   "output": 105,
+   "reasoning": 75,
+   "reported_cost": 0.0005047,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "retry 15",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 18,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 665,
+   "input_including_cache": 2595,
+   "input_uncached": 1187,
+   "output": 191,
+   "reasoning": 4,
+   "reported_cost": 0.00023028,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "retry 15",
+   "mcp_calls": 2,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 19,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 671,
+   "input_including_cache": 2569,
+   "input_uncached": 1161,
+   "output": 190,
+   "reasoning": 43,
+   "reported_cost": 0.00024668,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "pause 15",
+   "mcp_calls": 2,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 19,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 946,
+   "input_including_cache": 5899,
+   "input_uncached": 3979,
+   "output": 122,
+   "reasoning": 45,
+   "reported_cost": 0.0005006,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "pause 15",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 20,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 936,
+   "input_including_cache": 5276,
+   "input_uncached": 1820,
+   "output": 244,
+   "reasoning": 153,
+   "reported_cost": 0.00041506,
+   "steps": 4,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "```python\nreturn count * price + fee\n```",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 20,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 659,
+   "input_including_cache": 7254,
+   "input_uncached": 2006,
+   "output": 594,
+   "reasoning": 661,
+   "reported_cost": 0.0008805800000000001,
+   "steps": 6,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return count * price + fee",
+   "mcp_calls": 6,
+   "mcp_errors": 3,
+   "mcp_failures": {
+    "arguments": 3
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 21,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 659,
+   "input_including_cache": 1648,
+   "input_uncached": 1008,
+   "output": 120,
+   "reasoning": 239,
+   "reported_cost": 0.00028670000000000003,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return count * (price - fee)",
+   "mcp_calls": 2,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 21,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 936,
+   "input_including_cache": 3282,
+   "input_uncached": 2386,
+   "output": 149,
+   "reasoning": 102,
+   "reported_cost": 0.0003730600000000001,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "return (price - fee) * count",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 22,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 940,
+   "input_including_cache": 1987,
+   "input_uncached": 1091,
+   "output": 58,
+   "reasoning": 17,
+   "reported_cost": 0.00015556,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "dark 9",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 22,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 661,
+   "input_including_cache": 2266,
+   "input_uncached": 986,
+   "output": 128,
+   "reasoning": 18,
+   "reported_cost": 0.0001844,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "dark 9",
+   "mcp_calls": 2,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 23,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 661,
+   "input_including_cache": 1413,
+   "input_uncached": 773,
+   "output": 66,
+   "reasoning": 18,
+   "reported_cost": 0.00012570000000000002,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "light 6",
+   "mcp_calls": 1,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 23,
+   "repeat": 0,
+   "mode": "restricted",
+   "first_input": 940,
+   "input_including_cache": 3140,
+   "input_uncached": 1220,
+   "output": 127,
+   "reasoning": 0,
+   "reported_cost": 0.0002047,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "light 6",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 0,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 4526,
+   "input_uncached": 1710,
+   "output": 550,
+   "reasoning": 138,
+   "reported_cost": 0.00054316,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "```\nreturn count * price + fee\n```",
+   "mcp_calls": 6,
+   "mcp_errors": 3,
+   "mcp_failures": {
+    "arguments": 2,
+    "budget": 1
+   },
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 0,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 9947,
+   "input_uncached": 8027,
+   "output": 150,
+   "reasoning": 32,
+   "reported_cost": 0.0009129,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "return count * price + fee",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 1,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 937,
+   "input_including_cache": 17231,
+   "input_uncached": 8399,
+   "output": 252,
+   "reasoning": 228,
+   "reported_cost": 0.00116822,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "return price * count - fee",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 1,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 660,
+   "input_including_cache": 3855,
+   "input_uncached": 1423,
+   "output": 330,
+   "reasoning": 108,
+   "reported_cost": 0.00038562,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "```python\nreturn price * count - fee\n```",
+   "mcp_calls": 3,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "tool": 1
+   },
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 2,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 2452,
+   "input_uncached": 1044,
+   "output": 163,
+   "reasoning": 24,
+   "reported_cost": 0.00021198,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "`return (price + fee) // count`",
+   "mcp_calls": 2,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 2,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 939,
+   "input_including_cache": 8901,
+   "input_uncached": 8005,
+   "output": 143,
+   "reasoning": 40,
+   "reported_cost": 0.0009009600000000001,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "```python\nreturn (price + fee) // count\n```",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 3,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 937,
+   "input_including_cache": 8884,
+   "input_uncached": 7988,
+   "output": 133,
+   "reasoning": 39,
+   "reported_cost": 0.0008937600000000001,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "return price - count * fee",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 3,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 1554,
+   "input_uncached": 914,
+   "output": 84,
+   "reasoning": 47,
+   "reported_cost": 0.0001633,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "```python\nreturn price - count * fee\n```",
+   "mcp_calls": 1,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 4,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 664,
+   "input_including_cache": 5166,
+   "input_uncached": 1710,
+   "output": 489,
+   "reasoning": 232,
+   "reported_cost": 0.00056606,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "app.ts:48:5 TS2322",
+   "mcp_calls": 5,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 4,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 943,
+   "input_including_cache": 33647,
+   "input_uncached": 8815,
+   "output": 367,
+   "reasoning": 378,
+   "reported_cost": 0.0015023200000000001,
+   "steps": 5,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "app.ts:48:5 TS2322",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 5,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 7611,
+   "input_uncached": 3771,
+   "output": 249,
+   "reasoning": 192,
+   "reported_cost": 0.0006360000000000001,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "lib.rs:18:7 E0308",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 5,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 666,
+   "input_including_cache": 3824,
+   "input_uncached": 1520,
+   "output": 252,
+   "reasoning": 185,
+   "reported_cost": 0.00039354000000000006,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "lib.rs:18:7 E0308",
+   "mcp_calls": 2,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 6,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 664,
+   "input_including_cache": 8989,
+   "input_uncached": 2589,
+   "output": 558,
+   "reasoning": 644,
+   "reported_cost": 0.0009239000000000001,
+   "steps": 7,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "store.go:27:3 undefined: invalid reference",
+   "mcp_calls": 6,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 6,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 943,
+   "input_including_cache": 5841,
+   "input_uncached": 2385,
+   "output": 377,
+   "reasoning": 459,
+   "reported_cost": 0.0006910600000000001,
+   "steps": 4,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "store.go:27:3 undefined",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 7,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 945,
+   "input_including_cache": 16913,
+   "input_uncached": 8209,
+   "output": 234,
+   "reasoning": 53,
+   "reported_cost": 0.00105144,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "App.cs:38:12 CS0103",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 7,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 660,
+   "input_including_cache": 4861,
+   "input_uncached": 1533,
+   "output": 388,
+   "reasoning": 89,
+   "reported_cost": 0.00042508000000000004,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "App.cs:38:12 CS0103",
+   "mcp_calls": 4,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 8,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 666,
+   "input_including_cache": 5032,
+   "input_uncached": 2088,
+   "output": 418,
+   "reasoning": 44,
+   "reported_cost": 0.00046924,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "billing 503",
+   "mcp_calls": 5,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 8,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 3677,
+   "input_uncached": 1757,
+   "output": 259,
+   "reasoning": 87,
+   "reported_cost": 0.0003679,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "billing 503",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 9,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 945,
+   "input_including_cache": 16715,
+   "input_uncached": 8139,
+   "output": 141,
+   "reasoning": 83,
+   "reported_cost": 0.0010116600000000002,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "warehouse 429",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 9,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 666,
+   "input_including_cache": 7453,
+   "input_uncached": 3101,
+   "output": 575,
+   "reasoning": 234,
+   "reported_cost": 0.00075812,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "warehouse 429",
+   "mcp_calls": 7,
+   "mcp_errors": 3,
+   "mcp_failures": {
+    "arguments": 2,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 10,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 663,
+   "input_including_cache": 3754,
+   "input_uncached": 1450,
+   "output": 290,
+   "reasoning": 11,
+   "reported_cost": 0.00031854,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "limit 42",
+   "mcp_calls": 3,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 10,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 944,
+   "input_including_cache": 37791,
+   "input_uncached": 13343,
+   "output": 268,
+   "reasoning": 148,
+   "reported_cost": 0.00178678,
+   "steps": 4,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "limit 42",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 11,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 948,
+   "input_including_cache": 11900,
+   "input_uncached": 11004,
+   "output": 59,
+   "reasoning": 89,
+   "reported_cost": 0.0011833599999999998,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "workers 12",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 11,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 669,
+   "input_including_cache": 3846,
+   "input_uncached": 1414,
+   "output": 299,
+   "reasoning": 70,
+   "reported_cost": 0.00035022,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "workers 12",
+   "mcp_calls": 3,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 12,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 664,
+   "input_including_cache": 5440,
+   "input_uncached": 1984,
+   "output": 423,
+   "reasoning": 106,
+   "reported_cost": 0.00049746,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "409 guest",
+   "mcp_calls": 4,
+   "mcp_errors": 3,
+   "mcp_failures": {
+    "arguments": 2,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 12,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 943,
+   "input_including_cache": 4267,
+   "input_uncached": 2219,
+   "output": 243,
+   "reasoning": 60,
+   "reported_cost": 0.00039388000000000004,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "409 guest",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 13,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 4425,
+   "input_uncached": 2377,
+   "output": 224,
+   "reasoning": 134,
+   "reported_cost": 0.00043718,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "422 ok",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 13,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 666,
+   "input_including_cache": 2984,
+   "input_uncached": 1576,
+   "output": 174,
+   "reasoning": 98,
+   "reported_cost": 0.00030768,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "422 empty",
+   "mcp_calls": 2,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 14,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 671,
+   "input_including_cache": 5373,
+   "input_uncached": 2429,
+   "output": 757,
+   "reasoning": 400,
+   "reported_cost": 0.00085084,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "submit retry",
+   "mcp_calls": 9,
+   "mcp_errors": 4,
+   "mcp_failures": {
+    "arguments": 4
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 14,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 950,
+   "input_including_cache": 2147,
+   "input_uncached": 1251,
+   "output": 91,
+   "reasoning": 71,
+   "reported_cost": 0.00021506,
+   "steps": 2,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "submit retry",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 15,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 945,
+   "input_including_cache": 2197,
+   "input_uncached": 1301,
+   "output": 114,
+   "reasoning": 84,
+   "reported_cost": 0.00023806,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "accept close",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 15,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 672,
+   "input_including_cache": 1609,
+   "input_uncached": 969,
+   "output": 85,
+   "reasoning": 141,
+   "reported_cost": 0.0002163,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "accept close",
+   "mcp_calls": 1,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 16,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 660,
+   "input_including_cache": 7619,
+   "input_uncached": 1859,
+   "output": 462,
+   "reasoning": 206,
+   "reported_cost": 0.0005775,
+   "steps": 7,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "212 se",
+   "mcp_calls": 6,
+   "mcp_errors": 3,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 2
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 16,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 939,
+   "input_including_cache": 6279,
+   "input_uncached": 3719,
+   "output": 221,
+   "reasoning": 324,
+   "reported_cost": 0.00067,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "212 se",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 17,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 939,
+   "input_including_cache": 6062,
+   "input_uncached": 5166,
+   "output": 54,
+   "reasoning": 0,
+   "reported_cost": 0.00055256,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "53 se",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 17,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 5171,
+   "input_uncached": 1587,
+   "output": 375,
+   "reasoning": 142,
+   "reported_cost": 0.00045304000000000004,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "53 se",
+   "mcp_calls": 4,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 2
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 18,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 669,
+   "input_including_cache": 1682,
+   "input_uncached": 1042,
+   "output": 123,
+   "reasoning": 142,
+   "reported_cost": 0.0002431,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "retry 15",
+   "mcp_calls": 1,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 18,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 942,
+   "input_including_cache": 3825,
+   "input_uncached": 1777,
+   "output": 190,
+   "reasoning": 73,
+   "reported_cost": 0.00032968,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "retry 15",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 19,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 944,
+   "input_including_cache": 4726,
+   "input_uncached": 3830,
+   "output": 56,
+   "reasoning": 78,
+   "reported_cost": 0.00045896,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "pause 15",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 19,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 665,
+   "input_including_cache": 1680,
+   "input_uncached": 1040,
+   "output": 132,
+   "reasoning": 120,
+   "reported_cost": 0.0002364,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "pause 15",
+   "mcp_calls": 1,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 20,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 657,
+   "input_including_cache": 1526,
+   "input_uncached": 886,
+   "output": 123,
+   "reasoning": 137,
+   "reported_cost": 0.000225,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "```python\nreturn count * price + fee\n```",
+   "mcp_calls": 2,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 20,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 938,
+   "input_including_cache": 2150,
+   "input_uncached": 1254,
+   "output": 141,
+   "reasoning": 26,
+   "reported_cost": 0.00021786000000000003,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "`return count * price + fee`",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 21,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 936,
+   "input_including_cache": 2154,
+   "input_uncached": 1258,
+   "output": 142,
+   "reasoning": 54,
+   "reported_cost": 0.00023276000000000001,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "return (price - fee) * count",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 21,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 657,
+   "input_including_cache": 3780,
+   "input_uncached": 1348,
+   "output": 358,
+   "reasoning": 112,
+   "reported_cost": 0.00039412,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return (price - fee) * count",
+   "mcp_calls": 5,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "tool": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 22,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 661,
+   "input_including_cache": 2588,
+   "input_uncached": 1052,
+   "output": 159,
+   "reasoning": 70,
+   "reported_cost": 0.00023506000000000002,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "dark 9",
+   "mcp_calls": 1,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 22,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 940,
+   "input_including_cache": 1980,
+   "input_uncached": 1084,
+   "output": 58,
+   "reasoning": 0,
+   "reported_cost": 0.00014636,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "dark 9",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 23,
+   "repeat": 1,
+   "mode": "restricted",
+   "first_input": 940,
+   "input_including_cache": 1988,
+   "input_uncached": 1092,
+   "output": 58,
+   "reasoning": 8,
+   "reported_cost": 0.00015115999999999998,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "light 6",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 23,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 657,
+   "input_including_cache": 3017,
+   "input_uncached": 1353,
+   "output": 212,
+   "reasoning": 374,
+   "reported_cost": 0.00044494,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ]
+   ],
+   "answer": "light 6",
+   "mcp_calls": 3,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 0,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 939,
+   "input_including_cache": 9945,
+   "input_uncached": 8025,
+   "output": 147,
+   "reasoning": 70,
+   "reported_cost": 0.0009302000000000001,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "return count * price + fee",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 0,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 660,
+   "input_including_cache": 5790,
+   "input_uncached": 1950,
+   "output": 428,
+   "reasoning": 250,
+   "reported_cost": 0.0005724,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return count * price + fee",
+   "mcp_calls": 3,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "tool": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 1,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 2503,
+   "input_uncached": 1095,
+   "output": 193,
+   "reasoning": 21,
+   "reported_cost": 0.00023058,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return price * count - fee",
+   "mcp_calls": 2,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 1,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 939,
+   "input_including_cache": 18555,
+   "input_uncached": 8571,
+   "output": 265,
+   "reasoning": 114,
+   "reported_cost": 0.00114644,
+   "steps": 4,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "return price * count - fee",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 2,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 9950,
+   "input_uncached": 8030,
+   "output": 152,
+   "reasoning": 34,
+   "reported_cost": 0.0009152,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "return (price + fee) // count",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 2,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 664,
+   "input_including_cache": 2970,
+   "input_uncached": 1434,
+   "output": 289,
+   "reasoning": 145,
+   "reported_cost": 0.00037576000000000005,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return (price + fee) // count",
+   "mcp_calls": 3,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 3,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 1721,
+   "input_uncached": 1081,
+   "output": 189,
+   "reasoning": 21,
+   "reported_cost": 0.0002195,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return price - count * fee",
+   "mcp_calls": 3,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "test-fix",
+   "task": 3,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 18477,
+   "input_uncached": 8493,
+   "output": 268,
+   "reasoning": 47,
+   "reported_cost": 0.00110664,
+   "steps": 4,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "return price - count * fee",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 4,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 3409,
+   "input_uncached": 1489,
+   "output": 172,
+   "reasoning": 67,
+   "reported_cost": 0.00028760000000000005,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "app.ts:48:5 TS2322",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 4,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 2475,
+   "input_uncached": 1067,
+   "output": 179,
+   "reasoning": 165,
+   "reported_cost": 0.00029278,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "app.ts:48:5 TS2322",
+   "mcp_calls": 2,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 5,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 664,
+   "input_including_cache": 6377,
+   "input_uncached": 2025,
+   "output": 361,
+   "reasoning": 159,
+   "reported_cost": 0.00050602,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "lib.rs:18:7 E0308",
+   "mcp_calls": 4,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 5,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 941,
+   "input_including_cache": 8716,
+   "input_uncached": 7820,
+   "output": 50,
+   "reasoning": 113,
+   "reported_cost": 0.0008724600000000001,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "lib.rs:18:7 E0308",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 6,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 943,
+   "input_including_cache": 16731,
+   "input_uncached": 8155,
+   "output": 156,
+   "reasoning": 445,
+   "reported_cost": 0.00120176,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "store.go:27:3 undefined: invalid reference",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 6,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 666,
+   "input_including_cache": 4375,
+   "input_uncached": 1815,
+   "output": 423,
+   "reasoning": 393,
+   "reported_cost": 0.0006151,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "store.go:27:3 undefined",
+   "mcp_calls": 5,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 7,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 664,
+   "input_including_cache": 4119,
+   "input_uncached": 1943,
+   "output": 279,
+   "reasoning": 74,
+   "reported_cost": 0.00039256,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "App.cs:38:12 CS0103",
+   "mcp_calls": 3,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "build",
+   "task": 7,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 945,
+   "input_including_cache": 8734,
+   "input_uncached": 7838,
+   "output": 63,
+   "reasoning": 37,
+   "reported_cost": 0.0008427600000000001,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "App.cs:38:12 CS0103",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 8,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 945,
+   "input_including_cache": 9958,
+   "input_uncached": 8038,
+   "output": 106,
+   "reasoning": 119,
+   "reported_cost": 0.0009355000000000001,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "billing 503",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 8,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 668,
+   "input_including_cache": 4066,
+   "input_uncached": 1506,
+   "output": 335,
+   "reasoning": 193,
+   "reported_cost": 0.0004402,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "billing 503",
+   "mcp_calls": 4,
+   "mcp_errors": 3,
+   "mcp_failures": {
+    "arguments": 2,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 9,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 664,
+   "input_including_cache": 3591,
+   "input_uncached": 1287,
+   "output": 237,
+   "reasoning": 76,
+   "reported_cost": 0.00030824000000000004,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "warehouse 429",
+   "mcp_calls": 3,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "logs",
+   "task": 9,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 947,
+   "input_including_cache": 2044,
+   "input_uncached": 1148,
+   "output": 101,
+   "reasoning": 0,
+   "reported_cost": 0.00017425999999999997,
+   "steps": 2,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "warehouse 429",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 10,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 944,
+   "input_including_cache": 11824,
+   "input_uncached": 10928,
+   "output": 57,
+   "reasoning": 36,
+   "reported_cost": 0.0011482600000000003,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "limit 42",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 10,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 671,
+   "input_including_cache": 3919,
+   "input_uncached": 1615,
+   "output": 302,
+   "reasoning": 39,
+   "reported_cost": 0.00035504000000000004,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "limit 42",
+   "mcp_calls": 3,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 11,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 667,
+   "input_including_cache": 3536,
+   "input_uncached": 1232,
+   "output": 241,
+   "reasoning": 10,
+   "reported_cost": 0.00027174,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "workers=12",
+   "mcp_calls": 3,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 1
+   },
+   "format_ok": false,
+   "passed": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "diff",
+   "task": 11,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 942,
+   "input_including_cache": 11830,
+   "input_uncached": 10934,
+   "output": 56,
+   "reasoning": 39,
+   "reported_cost": 0.0011498600000000002,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "workers 12",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 12,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 945,
+   "input_including_cache": 3781,
+   "input_uncached": 1861,
+   "output": 156,
+   "reasoning": 251,
+   "reported_cost": 0.0004088,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "409 ok",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 12,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 5455,
+   "input_uncached": 2127,
+   "output": 359,
+   "reasoning": 542,
+   "reported_cost": 0.0006964800000000001,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "409 ok",
+   "mcp_calls": 4,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 2
+   },
+   "format_ok": false,
+   "passed": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 13,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 2896,
+   "input_uncached": 1616,
+   "output": 159,
+   "reasoning": 31,
+   "reported_cost": 0.00026940000000000004,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "422 empty",
+   "mcp_calls": 2,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "navigation",
+   "task": 13,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 943,
+   "input_including_cache": 4009,
+   "input_uncached": 2089,
+   "output": 154,
+   "reasoning": 18,
+   "reported_cost": 0.0003141,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "422 ok",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": false,
+   "passed": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 14,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 948,
+   "input_including_cache": 3927,
+   "input_uncached": 1751,
+   "output": 250,
+   "reasoning": 153,
+   "reported_cost": 0.00039836,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "submit retry",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 14,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 669,
+   "input_including_cache": 11716,
+   "input_uncached": 3652,
+   "output": 633,
+   "reasoning": 362,
+   "reported_cost": 0.00094334,
+   "steps": 6,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "submit retry",
+   "mcp_calls": 7,
+   "mcp_errors": 2,
+   "mcp_failures": {
+    "arguments": 2
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 15,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 670,
+   "input_including_cache": 7357,
+   "input_uncached": 2493,
+   "output": 614,
+   "reasoning": 253,
+   "reported_cost": 0.00073144,
+   "steps": 6,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "accept close",
+   "mcp_calls": 8,
+   "mcp_errors": 3,
+   "mcp_failures": {
+    "arguments": 3
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "refactor",
+   "task": 15,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 947,
+   "input_including_cache": 2064,
+   "input_uncached": 1168,
+   "output": 44,
+   "reasoning": 49,
+   "reported_cost": 0.00017226,
+   "steps": 2,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "accept close",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 16,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 943,
+   "input_including_cache": 7196,
+   "input_uncached": 5276,
+   "output": 106,
+   "reasoning": 0,
+   "reported_cost": 0.0005998,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "212 se",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 16,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 7736,
+   "input_uncached": 2360,
+   "output": 497,
+   "reasoning": 424,
+   "reported_cost": 0.00075026,
+   "steps": 6,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "212 se",
+   "mcp_calls": 5,
+   "mcp_errors": 4,
+   "mcp_failures": {
+    "arguments": 1,
+    "budget": 2,
+    "tool": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 17,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 2542,
+   "input_uncached": 1134,
+   "output": 174,
+   "reasoning": 38,
+   "reported_cost": 0.00023348,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "53 se",
+   "mcp_calls": 2,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "budget": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "configuration",
+   "task": 17,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 939,
+   "input_including_cache": 6072,
+   "input_uncached": 5176,
+   "output": 56,
+   "reasoning": 6,
+   "reported_cost": 0.00055756,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "53 se",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 18,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 946,
+   "input_including_cache": 10183,
+   "input_uncached": 4295,
+   "output": 263,
+   "reasoning": 33,
+   "reported_cost": 0.0006363800000000001,
+   "steps": 4,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "retry 15",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 18,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 667,
+   "input_including_cache": 2521,
+   "input_uncached": 1113,
+   "output": 191,
+   "reasoning": 0,
+   "reported_cost": 0.00022088,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "retry 15",
+   "mcp_calls": 2,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 19,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 665,
+   "input_including_cache": 6767,
+   "input_uncached": 2159,
+   "output": 583,
+   "reasoning": 103,
+   "reported_cost": 0.0006049800000000001,
+   "steps": 6,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "pause 15",
+   "mcp_calls": 7,
+   "mcp_errors": 3,
+   "mcp_failures": {
+    "arguments": 3
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "docs",
+   "task": 19,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 946,
+   "input_including_cache": 3663,
+   "input_uncached": 1615,
+   "output": 235,
+   "reasoning": 0,
+   "reported_cost": 0.00029948,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "pause 15",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 20,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 938,
+   "input_including_cache": 2157,
+   "input_uncached": 1261,
+   "output": 139,
+   "reasoning": 80,
+   "reported_cost": 0.00024456,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "return count * price + fee",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 20,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 657,
+   "input_including_cache": 3922,
+   "input_uncached": 1362,
+   "output": 337,
+   "reasoning": 205,
+   "reported_cost": 0.0004328,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return count * price + fee",
+   "mcp_calls": 4,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "arguments": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 21,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 655,
+   "input_including_cache": 2476,
+   "input_uncached": 1068,
+   "output": 204,
+   "reasoning": 92,
+   "reported_cost": 0.00026888,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "return (price - fee) * count",
+   "mcp_calls": 2,
+   "mcp_errors": 1,
+   "mcp_failures": {
+    "tool": 1
+   },
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "implementation",
+   "task": 21,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 938,
+   "input_including_cache": 3177,
+   "input_uncached": 1257,
+   "output": 115,
+   "reasoning": 91,
+   "reported_cost": 0.0002479,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "return (price - fee) * count",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 22,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 942,
+   "input_including_cache": 1986,
+   "input_uncached": 1090,
+   "output": 59,
+   "reasoning": 32,
+   "reported_cost": 0.00016346,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "dark 9",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 22,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 657,
+   "input_including_cache": 1423,
+   "input_uncached": 783,
+   "output": 66,
+   "reasoning": 29,
+   "reported_cost": 0.00013220000000000001,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "dark 9",
+   "mcp_calls": 1,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 23,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 663,
+   "input_including_cache": 3385,
+   "input_uncached": 1209,
+   "output": 210,
+   "reasoning": 73,
+   "reported_cost": 0.00028416,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "light 6",
+   "mcp_calls": 3,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small-file",
+   "task": 23,
+   "repeat": 2,
+   "mode": "restricted",
+   "first_input": 938,
+   "input_including_cache": 3228,
+   "input_uncached": 1308,
+   "output": 166,
+   "reasoning": 0,
+   "reported_cost": 0.000233,
+   "steps": 3,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "light 6",
+   "mcp_calls": 0,
+   "mcp_errors": 0,
+   "mcp_failures": {},
+   "format_ok": true,
+   "passed": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "0385a1047245aeb5bc003bae91cd585a8f0bbc7615edd9f6a59ebbde838a6241",
+   "run_id": "b280feda18b54c01bdf7e625e69b7d91"
+  }
+ ]
+}

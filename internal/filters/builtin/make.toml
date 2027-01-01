@@ -1,0 +1,13 @@
+[filters.make]
+description = "Shorten nested Make directory messages while retaining paths and job depth"
+match_command = '\Amake(?:[[:blank:]]|\z)'
+strip_ansi = true
+replace = [
+  { pattern = '(?m)^((?:g?make)(?:\[[0-9]+\])?): Entering directory (.+)$', replacement = "$1: cd $2" },
+  { pattern = '(?m)^((?:g?make)(?:\[[0-9]+\])?): Leaving directory (.+)$', replacement = "$1: left $2" },
+]
+
+[[tests.make]]
+name = "nested compilation"
+input = "make[7]: Entering directory '/build/tree'\nnet.o: undefined reference\nmake[7]: Leaving directory '/build/tree'"
+expected = "make[7]: cd '/build/tree'\nnet.o: undefined reference\nmake[7]: left '/build/tree'"

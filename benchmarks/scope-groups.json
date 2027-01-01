@@ -1,0 +1,17 @@
+{
+  "revision": "315643960648397cba7511483e8df44add98eeef",
+  "encoding": "o200k_base",
+  "groups": 63,
+  "questions": 212,
+  "full_tokens": 173059,
+  "separate_verified": 59,
+  "grouped_verified": 59,
+  "separate_tokens": 187711,
+  "grouped_tokens": 80541,
+  "smaller_than_separate": 63,
+  "at_least_90_vs_full": 1,
+  "separate_refused": 4,
+  "grouped_refused": 4,
+  "saved_percent_vs_full": 53.46,
+  "saved_percent_vs_separate": 57.09
+}

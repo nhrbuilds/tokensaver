@@ -1,0 +1,1 @@
+In bucket.py, create Bucket(10, 2) and call take with (now, count) (1,7), (2,6), (3,6), (4,2), (9,11), (10,10) in order. Return yes or no for each call joined by commas, then the final level, separated by | without spaces.

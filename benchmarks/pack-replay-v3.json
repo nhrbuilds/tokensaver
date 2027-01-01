@@ -1,0 +1,291 @@
+{
+  "cases": [
+    {
+      "calls": 1,
+      "file": "cargo-build.out",
+      "mcp": 267,
+      "native": 3774,
+      "original": 3770,
+      "packed": 252,
+      "refusal": null,
+      "sha256": "d2792a4a063c1a9ef2724deca5570d05024b61776bfc2d15ac942b99ef43fc71"
+    },
+    {
+      "calls": 1,
+      "file": "df.out",
+      "mcp": 1311,
+      "native": 1742,
+      "original": 1739,
+      "packed": 1297,
+      "refusal": null,
+      "sha256": "eeaa82071c8416e6efe1f08072cd119493d04e515bf32c602ccf365856043364"
+    },
+    {
+      "calls": 1,
+      "file": "docker-ps.out",
+      "mcp": 867,
+      "native": 2651,
+      "original": 2646,
+      "packed": 851,
+      "refusal": null,
+      "sha256": "d67f801cc776b68adab4da7eaf5578b47b865f5cc74b1b89777fc0fcfe481e6b"
+    },
+    {
+      "calls": 1,
+      "file": "du.out",
+      "mcp": 409,
+      "native": 5695,
+      "original": 5692,
+      "packed": 395,
+      "refusal": null,
+      "sha256": "c89b644dc0e26b23530d20cc0064475d8d2b104f196785d5f7a97b2dccbc62ca"
+    },
+    {
+      "calls": 2,
+      "file": "eslint.out",
+      "mcp": 4916,
+      "native": 46939,
+      "original": 46936,
+      "packed": 4817,
+      "refusal": null,
+      "sha256": "816c40e61654dd728f1905c9f4c81d7668fb183cead478b950c9d37579b98256"
+    },
+    {
+      "calls": 1,
+      "file": "gcc.out",
+      "mcp": 501,
+      "native": 4824,
+      "original": 4821,
+      "packed": 487,
+      "refusal": null,
+      "sha256": "8a2b679b6cdaab78568ea8ad0a3f6d80a7643691c9f3068a007cfebf345d3a79"
+    },
+    {
+      "calls": 1,
+      "file": "git-diff.out",
+      "mcp": 335,
+      "native": 8227,
+      "original": 8222,
+      "packed": 319,
+      "refusal": null,
+      "sha256": "b1624f51489ed4f8ac53eba0ec774a186365b2b7fa2a78fc60bd2558c6fc2e8b"
+    },
+    {
+      "calls": 2,
+      "file": "git-log.out",
+      "mcp": 3660,
+      "native": 3565,
+      "original": 3561,
+      "packed": 3561,
+      "refusal": null,
+      "sha256": "fd05caadd96486d126d5d30ccab70c9d04e1d34f4b2a984529fe562cede04ce8"
+    },
+    {
+      "calls": 1,
+      "file": "git-status.out",
+      "mcp": 147,
+      "native": 136,
+      "original": 132,
+      "packed": 132,
+      "refusal": null,
+      "sha256": "62d2d690eaabd4f0d0d3ead400db89be948de08aec3895b3ed8f312ce9edce40"
+    },
+    {
+      "calls": 1,
+      "file": "go-test.out",
+      "mcp": 180,
+      "native": 4466,
+      "original": 4462,
+      "packed": 165,
+      "refusal": null,
+      "sha256": "5685cdc1dbe8ff1fed2bcf8cb3481350d52c02b3bf7f2c7b3eb5d869ecf122a4"
+    },
+    {
+      "calls": 1,
+      "file": "grep.out",
+      "mcp": 577,
+      "native": 9043,
+      "original": 9040,
+      "packed": 563,
+      "refusal": null,
+      "sha256": "5e2bb9054810316736bb745de4b8ecea1e247ac25492ceec0ff58dea181965a5"
+    },
+    {
+      "calls": 1,
+      "file": "jq.out",
+      "mcp": 153,
+      "native": 17703,
+      "original": 17700,
+      "packed": 139,
+      "refusal": null,
+      "sha256": "a35e01e30ca174a3ed8fa5bde093ebfe9d7227f8916edcc68e517bd24cef1c08"
+    },
+    {
+      "calls": 1,
+      "file": "kubectl-describe.out",
+      "mcp": 850,
+      "native": 839,
+      "original": 833,
+      "packed": 833,
+      "refusal": null,
+      "sha256": "7005d3cc43c80521683eb8029b6d25debe35179655480e34b569b5ab95b990f9"
+    },
+    {
+      "calls": 1,
+      "file": "kubectl-get.out",
+      "mcp": 196,
+      "native": 3377,
+      "original": 3372,
+      "packed": 180,
+      "refusal": null,
+      "sha256": "6a43b8ff7a7ce61461a1abea5773c08dd6171de347eefe41f6277526eb7dbd13"
+    },
+    {
+      "calls": 1,
+      "file": "ls.out",
+      "mcp": 189,
+      "native": 9099,
+      "original": 9096,
+      "packed": 175,
+      "refusal": null,
+      "sha256": "b5528afb5f9f3b4bfa15915c00347aa437f7e1a5ffbf86fde5eb2efd53c40991"
+    },
+    {
+      "calls": 1,
+      "file": "make.out",
+      "mcp": 232,
+      "native": 3923,
+      "original": 3920,
+      "packed": 218,
+      "refusal": null,
+      "sha256": "78916509fb6a73f228bd264c486f07601c5d37310c9d7e08c2179135f7253c39"
+    },
+    {
+      "calls": 1,
+      "file": "npm-audit.out",
+      "mcp": 206,
+      "native": 195,
+      "original": 190,
+      "packed": 190,
+      "refusal": null,
+      "sha256": "45f5acf23a6328be4079c531c82157396756996e0caca8727d849d81e537ac5c"
+    },
+    {
+      "calls": 1,
+      "file": "npm-install.out",
+      "mcp": 105,
+      "native": 2649,
+      "original": 2645,
+      "packed": 90,
+      "refusal": null,
+      "sha256": "39bd0c5f1838a2e7f0bc28a00c0ffac46882251fc16549280261477c9619c05d"
+    },
+    {
+      "calls": 2,
+      "file": "pip-list.out",
+      "mcp": 2521,
+      "native": 2426,
+      "original": 2422,
+      "packed": 2422,
+      "refusal": null,
+      "sha256": "3ce50f5526f93553e1556a03b325ddea8c91a31c25bd92af2074627303144c86"
+    },
+    {
+      "calls": 1,
+      "file": "ps.out",
+      "mcp": 353,
+      "native": 3984,
+      "original": 3981,
+      "packed": 339,
+      "refusal": null,
+      "sha256": "c34ee516ec2374721a672b152ce4a9f01f1eb916389c182a27d17ae1901c3d5f"
+    },
+    {
+      "calls": 1,
+      "file": "pytest.out",
+      "mcp": 488,
+      "native": 2896,
+      "original": 2893,
+      "packed": 474,
+      "refusal": null,
+      "sha256": "3b0279a050dfa28023ed2f20b19f8773dcacc76810bd41d7541d449bb96ed8cf"
+    },
+    {
+      "calls": 1,
+      "file": "rsync.out",
+      "mcp": 1668,
+      "native": 2491,
+      "original": 2487,
+      "packed": 1653,
+      "refusal": null,
+      "sha256": "3b136fd62cdb077d8626c428a42defcef8ca8f503d07d422fcecfa18102a655c"
+    },
+    {
+      "calls": 1,
+      "file": "shellcheck.out",
+      "mcp": 171,
+      "native": 2404,
+      "original": 2400,
+      "packed": 156,
+      "refusal": null,
+      "sha256": "52eb1b13c8b9bbae76137c7e7dd277c1585a5845855f1063e71aa06bf336e413"
+    },
+    {
+      "calls": 1,
+      "file": "systemctl-status.out",
+      "mcp": 2809,
+      "native": 3598,
+      "original": 3593,
+      "packed": 2793,
+      "refusal": null,
+      "sha256": "7a525bacc74b670e6e56385f1e02c4f68aa41719374e2da22a7e81c3c08727ea"
+    },
+    {
+      "calls": 1,
+      "file": "terraform-plan.out",
+      "mcp": 222,
+      "native": 1436,
+      "original": 1432,
+      "packed": 207,
+      "refusal": null,
+      "sha256": "5d9b4b9891efa3d41ce2b2e4a3b6c2b0ba17e6a6cdd4bd11ef861464b3d4be3b"
+    },
+    {
+      "calls": 1,
+      "file": "tree.out",
+      "mcp": 748,
+      "native": 1617,
+      "original": 1614,
+      "packed": 734,
+      "refusal": null,
+      "sha256": "8cde2391e842ba22fd2c2a42f09ee46df1b2f2a3ed1952af3437dbf3506d4c02"
+    },
+    {
+      "calls": 1,
+      "file": "tsc.out",
+      "mcp": 612,
+      "native": 3464,
+      "original": 3460,
+      "packed": 597,
+      "refusal": null,
+      "sha256": "cbd223ea24c11be80d7933578f886c43f87da0fe26fb7e810a01426d44e34d6d"
+    }
+  ],
+  "cli_output": {
+    "median_percent": 89.74,
+    "original": 153059,
+    "returned": 24039,
+    "saved_90": 12,
+    "saved_percent": 84.29,
+    "smaller": 22
+  },
+  "encoding": "o200k_base",
+  "mcp_with_fallback": {
+    "median_percent": 89.53,
+    "original": 153163,
+    "returned": 24693,
+    "saved_90": 12,
+    "saved_percent": 83.88,
+    "smaller": 22
+  }
+}

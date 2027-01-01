@@ -1,0 +1,209 @@
+{
+ "totals": {
+  "o200k_base": {
+   "original": 68653,
+   "returned": 58471,
+   "reduction": 14.83
+  },
+  "cl100k_base": {
+   "original": 68650,
+   "returned": 58452,
+   "reduction": 14.86
+  },
+  "cases": 10,
+  "cases_with_lost_facts": 0,
+  "cases_90": 3
+ },
+ "rows": [
+  {
+   "name": "types-0",
+   "family": "types",
+   "sha256": "0a76e5fdb801c5a99d95854c0a4780d2f5c75d27ef1a397642da2677b3b76f72",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "699b68d385978ed5131543667e849f037ab093b66c831917dfc94eb1402ae2c9",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    3672,
+    3672
+   ],
+   "cl100k_base": [
+    3672,
+    3672
+   ]
+  },
+  {
+   "name": "lint-1",
+   "family": "lint",
+   "sha256": "a9de59ed7b9dd63efc83df34c23219372e973c17931022f8507687be16141a09",
+   "path": "eslint",
+   "recall": true,
+   "facts": 42,
+   "facts_sha256": "878d77cc5983556a48a5e98c2291f3a7e7e6a90ea9ccb7600f92b732e1d1c279",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1318,
+    131
+   ],
+   "cl100k_base": [
+    1318,
+    121
+   ]
+  },
+  {
+   "name": "build-2",
+   "family": "build",
+   "sha256": "f6c744e4b758faa5e1c14d14089b2ad9dd40ca93f03a9fd4fad7164ae0038e13",
+   "path": "guard",
+   "recall": false,
+   "facts": 4,
+   "facts_sha256": "eabc72389bb144cc480dd9d7ef93a5e258503013931fb3d3372d12afdf32f046",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    8458,
+    8458
+   ],
+   "cl100k_base": [
+    8458,
+    8458
+   ]
+  },
+  {
+   "name": "install-3",
+   "family": "install",
+   "sha256": "ed72213c0196642dce54de3ac456cfe7353b34690d4ff21d703bb7620d52b41d",
+   "path": "npm-install",
+   "recall": true,
+   "facts": 3,
+   "facts_sha256": "095c7f85e8e08bc438f13435f39d0ff560ba308f628394c7d1ded74689c1832e",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    5156,
+    79
+   ],
+   "cl100k_base": [
+    5156,
+    79
+   ]
+  },
+  {
+   "name": "tests-4",
+   "family": "tests",
+   "sha256": "4afe2455f3034442a9602c58653c56df3744a64dbed7e94e9d75adf060acf017",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "56943a665fe036631649ae02f1c6c55470304e0e58225e543808e1e73aa3a35b",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1474,
+    1474
+   ],
+   "cl100k_base": [
+    1473,
+    1473
+   ]
+  },
+  {
+   "name": "logs-5",
+   "family": "logs",
+   "sha256": "bf6d7b2974823bee31ee9f1bed7ebfba94ea8444862660c80372a238ce936196",
+   "path": "raw",
+   "recall": false,
+   "facts": 4,
+   "facts_sha256": "29726e16b7281523fd5abc7550537a28ab43e5c866bec804e2d670d80438222c",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    35200,
+    35200
+   ],
+   "cl100k_base": [
+    35200,
+    35200
+   ]
+  },
+  {
+   "name": "diff-6",
+   "family": "diff",
+   "sha256": "833cf41525dcfdcc295a63ac845c82462b3b907088fd3004d8ef00c8235c4fd6",
+   "path": "git-diff",
+   "recall": true,
+   "facts": 4,
+   "facts_sha256": "4bd4508309f9e1be408aef29b5c95f03882b879b408bf502af6c93930d42d7c0",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    4090,
+    156
+   ],
+   "cl100k_base": [
+    4088,
+    148
+   ]
+  },
+  {
+   "name": "plan-7",
+   "family": "plan",
+   "sha256": "a883abc9d1f31dce0bd9b3168822d878dcae5624bd2fb6b9e921b15efd63160c",
+   "path": "terraform-plan",
+   "recall": true,
+   "facts": 4,
+   "facts_sha256": "0e7e2482156bf7bd557427c341c7b59e514347795b9f929f5cc792678f92190e",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    3498,
+    3514
+   ],
+   "cl100k_base": [
+    3498,
+    3514
+   ]
+  },
+  {
+   "name": "search-8",
+   "family": "search",
+   "sha256": "93319f6d3207892abf34d9c908e68543fd76d3fa96e0eaaf31db49c24f7e6bdf",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "fe9dce2433ec076522434fe3d128b3aefa8e09cb941ab1d636ac642347e1a4ec",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    3009,
+    3009
+   ],
+   "cl100k_base": [
+    3009,
+    3009
+   ]
+  },
+  {
+   "name": "script-9",
+   "family": "script",
+   "sha256": "e592aeae1687b3a7fe2de9d5bf18b7f1a681698dce0530f2ec38e9280f4df34c",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "3f94a81f7f2211a8600a20709364ebdf2bb155d7c0a03f7bd42de56f5e242020",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    2778,
+    2778
+   ],
+   "cl100k_base": [
+    2778,
+    2778
+   ]
+  }
+ ]
+}

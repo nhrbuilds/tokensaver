@@ -1,0 +1,218 @@
+{
+  "encoding": "o200k_base",
+  "default": {
+    "original": 153059,
+    "returned": 80587,
+    "saved_percent": 47.35,
+    "median_percent": 11.55,
+    "smaller": 17,
+    "saved_90": 4
+  },
+  "opt_in": {
+    "original": 153059,
+    "returned": 14625,
+    "saved_percent": 90.44,
+    "median_percent": 93.38,
+    "smaller": 26,
+    "saved_90": 16
+  },
+  "increment": {
+    "original": 80587,
+    "returned": 14625,
+    "saved_percent": 81.85,
+    "median_percent": 62.3,
+    "smaller": 18,
+    "saved_90": 10
+  },
+  "cases": [
+    {
+      "file": "df.out",
+      "raw": 1739,
+      "default": 1598,
+      "opt_in": 661,
+      "packed": true
+    },
+    {
+      "file": "make.out",
+      "raw": 3920,
+      "default": 3820,
+      "opt_in": 201,
+      "packed": true
+    },
+    {
+      "file": "ps.out",
+      "raw": 3981,
+      "default": 3521,
+      "opt_in": 318,
+      "packed": true
+    },
+    {
+      "file": "shellcheck.out",
+      "raw": 2400,
+      "default": 2426,
+      "opt_in": 142,
+      "packed": true
+    },
+    {
+      "file": "terraform-plan.out",
+      "raw": 1432,
+      "default": 1151,
+      "opt_in": 184,
+      "packed": true
+    },
+    {
+      "file": "du.out",
+      "raw": 5692,
+      "default": 5692,
+      "opt_in": 377,
+      "packed": true
+    },
+    {
+      "file": "eslint.out",
+      "raw": 46936,
+      "default": 4803,
+      "opt_in": 1673,
+      "packed": true
+    },
+    {
+      "file": "gcc.out",
+      "raw": 4821,
+      "default": 468,
+      "opt_in": 468,
+      "packed": false
+    },
+    {
+      "file": "jq.out",
+      "raw": 17700,
+      "default": 17700,
+      "opt_in": 117,
+      "packed": true
+    },
+    {
+      "file": "rsync.out",
+      "raw": 2487,
+      "default": 2487,
+      "opt_in": 1075,
+      "packed": true
+    },
+    {
+      "file": "systemctl-status.out",
+      "raw": 3593,
+      "default": 3593,
+      "opt_in": 2774,
+      "packed": true
+    },
+    {
+      "file": "tsc.out",
+      "raw": 3460,
+      "default": 636,
+      "opt_in": 212,
+      "packed": true
+    },
+    {
+      "file": "cargo-build.out",
+      "raw": 3770,
+      "default": 3770,
+      "opt_in": 231,
+      "packed": true
+    },
+    {
+      "file": "docker-ps.out",
+      "raw": 2646,
+      "default": 1289,
+      "opt_in": 486,
+      "packed": true
+    },
+    {
+      "file": "git-diff.out",
+      "raw": 8222,
+      "default": 284,
+      "opt_in": 284,
+      "packed": false
+    },
+    {
+      "file": "git-log.out",
+      "raw": 3561,
+      "default": 1630,
+      "opt_in": 892,
+      "packed": true
+    },
+    {
+      "file": "git-status.out",
+      "raw": 132,
+      "default": 132,
+      "opt_in": 132,
+      "packed": false
+    },
+    {
+      "file": "go-test.out",
+      "raw": 4462,
+      "default": 103,
+      "opt_in": 103,
+      "packed": false
+    },
+    {
+      "file": "grep.out",
+      "raw": 9040,
+      "default": 7001,
+      "opt_in": 541,
+      "packed": true
+    },
+    {
+      "file": "kubectl-get.out",
+      "raw": 3372,
+      "default": 3372,
+      "opt_in": 158,
+      "packed": true
+    },
+    {
+      "file": "kubectl-describe.out",
+      "raw": 833,
+      "default": 479,
+      "opt_in": 479,
+      "packed": false
+    },
+    {
+      "file": "ls.out",
+      "raw": 9096,
+      "default": 9096,
+      "opt_in": 156,
+      "packed": true
+    },
+    {
+      "file": "tree.out",
+      "raw": 1614,
+      "default": 534,
+      "opt_in": 534,
+      "packed": false
+    },
+    {
+      "file": "npm-audit.out",
+      "raw": 190,
+      "default": 120,
+      "opt_in": 120,
+      "packed": false
+    },
+    {
+      "file": "npm-install.out",
+      "raw": 2645,
+      "default": 2645,
+      "opt_in": 70,
+      "packed": true
+    },
+    {
+      "file": "pip-list.out",
+      "raw": 2422,
+      "default": 2208,
+      "opt_in": 2208,
+      "packed": false
+    },
+    {
+      "file": "pytest.out",
+      "raw": 2893,
+      "default": 29,
+      "opt_in": 29,
+      "packed": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "atlas",
+  "dependencies": {
+    "widget-0": "2.0.0",
+    "widget-1": "2.1.0",
+    "@sample/queue": "3.7.5"
+  },
+  "devDependencies": {
+    "@sample/queue": "3.7.8"
+  }
+}

@@ -1,0 +1,21 @@
+m.py:2: error: Incompatible return value type (got "int", expected "str")  [return-value]
+m.py:4: error: Incompatible return value type (got "int", expected "str")  [return-value]
+m.py:6: error: Incompatible return value type (got "int", expected "str")  [return-value]
+m.py:8: error: Incompatible return value type (got "int", expected "str")  [return-value]
+m.py:10: error: Incompatible return value type (got "int", expected "str")  [return-value]
+m.py:12: error: Incompatible return value type (got "int", expected "str")  [return-value]
+m.py:14: error: Incompatible return value type (got "int", expected "str")  [return-value]
+m.py:16: error: Incompatible return value type (got "int", expected "str")  [return-value]
+m.py:17: error: Cannot find implementation or library stub for module named "nothing_here"  [import-not-found]
+m.py:17: note: See https://mypy.readthedocs.io/en/stable/running_mypy.html#missing-imports
+m.py:18: error: Cannot find implementation or library stub for module named "other_missing"  [import-not-found]
+m.py:26: error: No overload variant of "g" matches argument type "float"  [call-overload]
+m.py:26: note: Possible overload variants:
+m.py:26: note:     def g(a: int) -> int
+m.py:26: note:     def g(a: str) -> str
+m.py:27: error: No overload variant of "g" matches argument type "float"  [call-overload]
+m.py:27: note: Possible overload variants:
+m.py:27: note:     def g(a: int) -> int
+m.py:27: note:     def g(a: str) -> str
+m.py:28: error: Incompatible types in assignment (expression has type "str", variable has type "int")  [assignment]
+Found 13 errors in 1 file (checked 1 source file)

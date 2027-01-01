@@ -1,0 +1,1 @@
+Seek error text|ReadAt count|ReadAt error identifier|final r.i|final r.prevRune separated by | without padding

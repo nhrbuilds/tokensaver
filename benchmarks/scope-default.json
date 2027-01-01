@@ -1,0 +1,239 @@
+{
+  "revision": "315643960648397cba7511483e8df44add98eeef",
+  "encoding": "o200k_base",
+  "retry": false,
+  "files": 129,
+  "declarations": 747,
+  "questions": 200,
+  "function_questions": 140,
+  "literal_lines": 2752,
+  "required_lines": 57999,
+  "full_tokens": 1896721,
+  "source_diagnostic_and_retry_tokens": 1273,
+  "source_reply_tokens": 107389,
+  "source_verified": 158,
+  "source_tokens": 1482384,
+  "refs_diagnostic_and_retry_tokens": 210,
+  "refs_reply_tokens": 33094,
+  "refs_verified": 193,
+  "missing_function_tokens": 266006,
+  "refs_plus_functions_tokens": 1010049,
+  "refs_plus_context_tokens": 1013236,
+  "source_refused": 42,
+  "source_fallback_tokens": 1372582,
+  "refs_refused": 7,
+  "refs_fallback_tokens": 708092,
+  "error_questions": 60,
+  "full_median_percent": 71.42,
+  "full_smaller": 157,
+  "full_at_least_90": 22,
+  "full_saved_percent": 21.84,
+  "refs_plus_functions_median_percent": 1.45,
+  "refs_plus_functions_smaller": 133,
+  "refs_plus_functions_at_least_90": 0,
+  "refs_plus_functions_saved_percent": -46.76,
+  "refs_plus_context_median_percent": 1.89,
+  "refs_plus_context_smaller": 157,
+  "refs_plus_context_at_least_90": 0,
+  "refs_plus_context_saved_percent": -46.3,
+  "source_incomplete": 0,
+  "refs_incomplete": 0,
+  "failures": [
+    [
+      "Command",
+      "source_refused"
+    ],
+    [
+      "Command",
+      "refs_refused"
+    ],
+    [
+      "CurrentEvent",
+      "source_refused"
+    ],
+    [
+      "Entry",
+      "source_refused"
+    ],
+    [
+      "FinishChecked",
+      "source_refused"
+    ],
+    [
+      "HasDiagnostic",
+      "source_refused"
+    ],
+    [
+      "Kill",
+      "source_refused"
+    ],
+    [
+      "MatchString",
+      "source_refused"
+    ],
+    [
+      "MatchString",
+      "refs_refused"
+    ],
+    [
+      "ProjectRegistry",
+      "source_refused"
+    ],
+    [
+      "ReadState",
+      "source_refused"
+    ],
+    [
+      "ReplaceAll",
+      "source_refused"
+    ],
+    [
+      "Snapshot",
+      "source_refused"
+    ],
+    [
+      "Stop",
+      "source_refused"
+    ],
+    [
+      "Writer",
+      "source_refused"
+    ],
+    [
+      "analyticsCLI",
+      "source_refused"
+    ],
+    [
+      "apply",
+      "source_refused"
+    ],
+    [
+      "baseName",
+      "source_refused"
+    ],
+    [
+      "compile",
+      "source_refused"
+    ],
+    [
+      "connect",
+      "source_refused"
+    ],
+    [
+      "delegateCommand",
+      "source_refused"
+    ],
+    [
+      "filterName",
+      "source_refused"
+    ],
+    [
+      "finish",
+      "source_refused"
+    ],
+    [
+      "foldLines",
+      "source_refused"
+    ],
+    [
+      "initCommand",
+      "source_refused"
+    ],
+    [
+      "kind",
+      "source_refused"
+    ],
+    [
+      "limits",
+      "source_refused"
+    ],
+    [
+      "matches",
+      "source_refused"
+    ],
+    [
+      "matches",
+      "refs_refused"
+    ],
+    [
+      "mcpInit",
+      "source_refused"
+    ],
+    [
+      "name",
+      "source_refused"
+    ],
+    [
+      "name",
+      "refs_refused"
+    ],
+    [
+      "project",
+      "source_refused"
+    ],
+    [
+      "project",
+      "refs_refused"
+    ],
+    [
+      "proxyCommand",
+      "source_refused"
+    ],
+    [
+      "read",
+      "source_refused"
+    ],
+    [
+      "read",
+      "refs_refused"
+    ],
+    [
+      "recallCommand",
+      "source_refused"
+    ],
+    [
+      "remove",
+      "source_refused"
+    ],
+    [
+      "result",
+      "source_refused"
+    ],
+    [
+      "result",
+      "refs_refused"
+    ],
+    [
+      "rulesCommand",
+      "source_refused"
+    ],
+    [
+      "scan",
+      "source_refused"
+    ],
+    [
+      "subcommand",
+      "source_refused"
+    ],
+    [
+      "trayCommand",
+      "source_refused"
+    ],
+    [
+      "vibeInit",
+      "source_refused"
+    ],
+    [
+      "within",
+      "source_refused"
+    ],
+    [
+      "read failed",
+      "source_refused"
+    ],
+    [
+      "route target",
+      "source_refused"
+    ]
+  ]
+}

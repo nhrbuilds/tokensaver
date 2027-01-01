@@ -1,0 +1,262 @@
+name: CI
+
+on:
+  workflow_dispatch:
+  workflow_call:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: go test (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - name: gofmt
+        if: runner.os == 'Linux'
+        run: test -z "$(gofmt -l .)" || { gofmt -l .; exit 1; }
+      - name: go build
+        run: go build ./...
+      - name: go vet
+        run: go vet ./...
+      # staticcheck catches what go vet does not: unused declarations, dead
+      # assignments and no-op calls. The excluded checks are pre-existing and
+      # deliberate: SA1019 is the still-functional MCP roots deprecation, and
+      # the ST checks are stylistic.
+      - name: staticcheck
+        if: runner.os == 'Linux'
+        run: |
+          go install honnef.co/go/tools/cmd/staticcheck@latest
+          "$(go env GOPATH)/bin/staticcheck" -checks 'all,-ST1000,-ST1005,-ST1013,-ST1021,-SA1019' ./...
+      - name: go test
+        # Large capture tests and parser startup compete for CPU under -race.
+        # Keep the command timeouts and evidence assertions intact.
+        env:
+          GOFLAGS: -p=2
+        run: go test -race ./... -timeout 25m
+        if: runner.os == 'Linux'
+      - name: go test
+        run: go test ./...
+        if: runner.os != 'Linux'
+      - uses: actions/setup-python@v5
+        if: runner.os == 'Linux'
+        with:
+          python-version: "3.13"
+      - name: Check verbose captures, evidence and token report
+        if: runner.os == 'Linux'
+        run: |
+          python scripts/check-origin.py
+          python -m pip install -r benchmarks/requirements.txt
+          make build
+          TOKENSAVER_BINARY="$PWD/build/tokensaver" python -m unittest discover -s benchmarks
+          python benchmarks/measure.py > "$RUNNER_TEMP/verbose.md"
+          diff -u benchmarks/VERBOSE.md "$RUNNER_TEMP/verbose.md"
+      - name: govulncheck
+        if: runner.os == 'Linux'
+        run: go run golang.org/x/vuln/cmd/govulncheck@latest ./...
+      - name: fuzz smoke
+        if: runner.os == 'Linux'
+        run: |
+          go test -run '^$' -fuzz FuzzReducers -fuzztime 30s ./internal/analyze
+          go test -run '^$' -fuzz FuzzLiteralRead -fuzztime 15s ./internal/condense
+      - name: filters test
+        run: go run ./cmd/tokensaver filters test
+
+  build:
+    name: CLI (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - name: Build and check the native CLI
+        shell: bash
+        run: |
+          CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o ./build/ ./cmd/tokensaver
+          test ! -e tokensaver && test ! -e tokensaver.exe
+          exe=build/tokensaver
+          if [[ $RUNNER_OS == Windows ]]; then exe+=.exe; fi
+          "$exe" version
+          if [[ $RUNNER_OS == Linux ]]; then grep -q 'statically linked' <<< "$(file "$exe")"; fi
+          python_cmd=python3
+          if [[ $RUNNER_OS == Windows ]]; then python_cmd=python; fi
+          "$python_cmd" scripts/check-notices.py "$exe"
+          cp -R LICENSE THIRD_PARTY_NOTICES.md licenses build/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cli-${{ runner.os }}-${{ runner.arch }}
+          path: build/
+          if-no-files-found: error
+          retention-days: 7
+
+  desktop:
+    name: Desktop (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+          cache-dependency-path: |
+            go.sum
+            desktop/go.sum
+      - name: Install desktop build and smoke test dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgtk-3-dev libwebkit2gtk-4.1-dev xvfb xauth rpm dpkg-dev squashfs-tools librsvg2-bin desktop-file-utils
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Prepare offline tour and chart assets
+        run: python desktop/prepare.py
+      - name: Test Windows desktop
+        if: runner.os == 'Windows'
+        working-directory: desktop
+        env:
+          CGO_ENABLED: "0"
+        run: go test -tags "desktop,production" ./...
+      - name: Smoke test the Windows webview
+        if: runner.os == 'Windows'
+        run: pwsh -NoProfile -File desktop/smoke.ps1
+      - name: Test Linux desktop
+        if: runner.os == 'Linux'
+        working-directory: desktop
+        run: go test -race -tags desktop,production,webkit2_41 ./...
+      - name: Package Linux desktop
+        if: runner.os == 'Linux'
+        run: bash desktop/build.sh linux
+      - name: Verify Linux packages and run the native window
+        if: runner.os == 'Linux'
+        run: |
+          dpkg-deb -x dist/*.deb "$RUNNER_TEMP/deb"
+          rpm -qpl dist/*.rpm | grep -Fx /usr/bin/tokensaver
+          desktop-file-validate "$RUNNER_TEMP/deb/usr/share/applications/tokensaver.desktop"
+          test -s "$RUNNER_TEMP/deb/usr/share/icons/hicolor/256x256/apps/tokensaver.png"
+          "$RUNNER_TEMP/deb/usr/bin/tokensaver" version
+          python3 scripts/check-notices.py "$RUNNER_TEMP/deb/usr/bin/tokensaver"
+          images=(dist/*.AppImage)
+          APPIMAGE_EXTRACT_AND_RUN=1 "${images[0]}" doctor --inspect --no-cache
+          xvfb-run -a bash desktop/smoke.sh
+      - name: Prepare Windows icon tools
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          if (!(Get-Command windres.exe -ErrorAction SilentlyContinue)) {
+            choco install mingw -y --no-progress
+            if ($LASTEXITCODE) { throw "MinGW installation failed" }
+            "C:\ProgramData\mingw64\mingw64\bin" >> $env:GITHUB_PATH
+          }
+      - name: Package Windows desktop
+        if: runner.os == 'Windows'
+        shell: bash
+        run: bash desktop/build.sh windows
+      - name: Run the packaged Windows executable
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $zip = Get-Item dist/*_windows_amd64.zip
+          $dir = Join-Path $env:RUNNER_TEMP "desktop"
+          Expand-Archive -LiteralPath $zip.FullName -DestinationPath $dir
+          & "$dir\tokensaver.exe" version
+          if ($LASTEXITCODE) { throw "Packaged executable failed" }
+          python scripts/check-notices.py "$dir\tokensaver.exe"
+          if ($LASTEXITCODE) { throw "Notice check failed" }
+          if (!(Test-Path "$dir\THIRD_PARTY.txt")) { throw "Missing notices" }
+      - name: Test and package universal macOS desktop
+        if: runner.os == 'macOS'
+        run: |
+          go -C desktop test -tags desktop,production ./...
+          bash desktop/smoke.sh
+          bash desktop/build.sh darwin
+          ditto -x -k dist/*_darwin_universal.zip "$RUNNER_TEMP/unpacked"
+          app="$RUNNER_TEMP/unpacked/TokenSaver.app"
+          codesign --verify --strict --all-architectures "$app"
+          lipo "$app/Contents/MacOS/tokensaver" -verify_arch x86_64 arm64
+          test -s "$app/Contents/Resources/THIRD_PARTY.txt"
+          test -s "$app/Contents/Resources/$(plutil -extract CFBundleIconFile raw "$app/Contents/Info.plist")"
+          "$app/Contents/MacOS/tokensaver" version
+          for arch in arm64 x86_64; do
+            lipo "$app/Contents/MacOS/tokensaver" -thin "$arch" -output "$RUNNER_TEMP/$arch"
+            python3 scripts/check-notices.py "$RUNNER_TEMP/$arch"
+          done
+          "$app/Contents/MacOS/tokensaver" doctor --no-cache --inspect
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-${{ runner.os }}
+          path: dist/tokensaver-desktop_*
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
+
+  installer:
+    name: Build Windows installer
+    needs: desktop
+    runs-on: ubuntu-latest
+    container: debian:trixie-slim
+    steps:
+      - name: Install MSI packaging tools
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates git python3 msitools wixl
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v5
+        with:
+          name: desktop-Windows
+          path: dist
+      - name: Package the tested Windows executable and an upgrade fixture
+        run: |
+          python3 desktop/packaging/windows/installer.py dist/*_windows_amd64.zip
+          python3 desktop/packaging/windows/installer.py --test-upgrade dist/*_windows_amd64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-installer-test
+          path: |
+            dist/*.msi
+            dist/*.exe
+            build/previous.msi
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
+
+  installer-test:
+    name: Windows install, upgrade and uninstall
+    needs: installer
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v5
+        with:
+          name: windows-installer-test
+      - name: Check per-user installation on Windows
+        shell: pwsh
+        run: ./desktop/packaging/windows/test.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-Windows-Installer
+          path: |
+            dist/*.msi
+            dist/*.exe
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0

@@ -1,0 +1,4 @@
+{
+  "standard": {"minimum": 2000, "fee": 200},
+  "priority": {"minimum": 3500, "fee": 475}
+}

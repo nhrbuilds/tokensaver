@@ -1,0 +1,12 @@
+[filters.pre-commit]
+description = "Collapse dot padding between hook names and their results"
+match_command = '\Apre-commit[[:blank:]]+run(?:[[:blank:]]|\z)'
+strip_ansi = true
+replace = [
+  { pattern = '(?m)\.{5,}(Passed|Failed|Skipped)(\r?)$', replacement = " $1$2" },
+]
+
+[[tests.pre-commit]]
+name = "failing hook"
+input = "check local imports..........Failed\n- hook id: import-scan\nservice.py:17: bad path"
+expected = "check local imports Failed\n- hook id: import-scan\nservice.py:17: bad path"

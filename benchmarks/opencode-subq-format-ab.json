@@ -1,0 +1,233 @@
+{
+  "model": "subq/subq-savant-1.5",
+  "task": 6,
+  "old": "Read more if incomplete.",
+  "append": true,
+  "wording": "Reply with exactly the requested fields, copying no other words from the evidence.",
+  "binary_sha256": "eaec0611ee2e7df0b51aa58b31776bb29b469d7a60f2d7d52b4a84105f2ed202",
+  "script": "dcee1b7027c16463d1ed66660f80ffb3fb80f5fb32033f4b44acd07d0533e94a",
+  "run_id": "b9b538d6ada9432e9659671f782b4291",
+  "spent": 0.013741,
+  "rows": [
+    {
+      "arm": "current",
+      "n": 0,
+      "calls": 3,
+      "errors": 2,
+      "total": 4770,
+      "cost": 0.00043436000000000006,
+      "passed": true,
+      "format_ok": true,
+      "answer": "store.go:27:3 undefined"
+    },
+    {
+      "arm": "candidate",
+      "n": 0,
+      "calls": 2,
+      "errors": 1,
+      "total": 6305,
+      "cost": 0.00115562,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "current",
+      "n": 1,
+      "calls": 3,
+      "errors": 2,
+      "total": 5053,
+      "cost": 0.00046914,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "candidate",
+      "n": 1,
+      "calls": 5,
+      "errors": 4,
+      "total": 8514,
+      "cost": 0.0006965200000000001,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "current",
+      "n": 2,
+      "calls": 0,
+      "errors": 0,
+      "total": 1199,
+      "cost": 0.0002811,
+      "passed": true,
+      "format_ok": true,
+      "answer": "store.go:27:3 undefined"
+    },
+    {
+      "arm": "candidate",
+      "n": 2,
+      "calls": 3,
+      "errors": 2,
+      "total": 4741,
+      "cost": 0.00037986000000000004,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "current",
+      "n": 3,
+      "calls": 3,
+      "errors": 2,
+      "total": 7442,
+      "cost": 0.00121204,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "candidate",
+      "n": 3,
+      "calls": 6,
+      "errors": 3,
+      "total": 13515,
+      "cost": 0.00169262,
+      "passed": true,
+      "format_ok": true,
+      "answer": "store.go:27:3 undefined"
+    },
+    {
+      "arm": "current",
+      "n": 4,
+      "calls": 3,
+      "errors": 2,
+      "total": 4354,
+      "cost": 0.00053788,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "candidate",
+      "n": 4,
+      "calls": 4,
+      "errors": 1,
+      "total": 4952,
+      "cost": 0.00055256,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "current",
+      "n": 5,
+      "calls": 4,
+      "errors": 1,
+      "total": 7686,
+      "cost": 0.0006570800000000001,
+      "passed": true,
+      "format_ok": true,
+      "answer": "store.go:27:3 undefined"
+    },
+    {
+      "arm": "candidate",
+      "n": 5,
+      "calls": 4,
+      "errors": 1,
+      "total": 6100,
+      "cost": 0.00071704,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "current",
+      "n": 6,
+      "calls": 0,
+      "errors": 0,
+      "total": 964,
+      "cost": 0.0001644,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "candidate",
+      "n": 6,
+      "calls": 3,
+      "errors": 2,
+      "total": 6010,
+      "cost": 0.00061876,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "current",
+      "n": 7,
+      "calls": 4,
+      "errors": 3,
+      "total": 5227,
+      "cost": 0.00042741999999999997,
+      "passed": false,
+      "format_ok": false,
+      "answer": "store.go:27:3 invalid reference"
+    },
+    {
+      "arm": "candidate",
+      "n": 7,
+      "calls": 8,
+      "errors": 4,
+      "total": 17185,
+      "cost": 0.00213794,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "current",
+      "n": 8,
+      "calls": 4,
+      "errors": 1,
+      "total": 7022,
+      "cost": 0.0005912399999999999,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    },
+    {
+      "arm": "candidate",
+      "n": 8,
+      "calls": 0,
+      "errors": 0,
+      "total": 1337,
+      "cost": 0.0003441,
+      "passed": true,
+      "format_ok": true,
+      "answer": "store.go:27:3 undefined"
+    },
+    {
+      "arm": "current",
+      "n": 9,
+      "calls": 3,
+      "errors": 2,
+      "total": 4947,
+      "cost": 0.00050966,
+      "passed": true,
+      "format_ok": true,
+      "answer": "store.go:27:3 undefined"
+    },
+    {
+      "arm": "candidate",
+      "n": 9,
+      "calls": 0,
+      "errors": 0,
+      "total": 970,
+      "cost": 0.0001614,
+      "passed": true,
+      "format_ok": false,
+      "answer": "store.go:27:3 undefined: invalid reference"
+    }
+  ]
+}

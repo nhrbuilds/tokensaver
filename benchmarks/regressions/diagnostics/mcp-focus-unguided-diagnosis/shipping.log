@@ -1,0 +1,7 @@
+PASS check dispatch option 0000
+PASS check dispatch option 0001
+PASS check dispatch option 0818
+FAILED exact_threshold plan=priority subtotal=3500 expected=0 actual=475
+PASS check dispatch option 0820
+PASS check dispatch option 0821
+PASS check dispatch option 0822

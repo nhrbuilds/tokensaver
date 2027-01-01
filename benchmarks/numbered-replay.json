@@ -1,0 +1,156 @@
+{
+  "cases": 8,
+  "diffs_equal": true,
+  "encoding": "o200k_base",
+  "rows": [
+    {
+      "case": "shipping",
+      "diff_equal": true,
+      "edits": 2,
+      "files": 2,
+      "legacy": {
+        "prompt_tokens": 335,
+        "reply_tokens": 95,
+        "total_tokens": 430
+      },
+      "numbered": {
+        "prompt_tokens": 316,
+        "reply_tokens": 71,
+        "total_tokens": 387
+      },
+      "tokens_saved": 43
+    },
+    {
+      "case": "retry",
+      "diff_equal": true,
+      "edits": 2,
+      "files": 2,
+      "legacy": {
+        "prompt_tokens": 322,
+        "reply_tokens": 71,
+        "total_tokens": 393
+      },
+      "numbered": {
+        "prompt_tokens": 308,
+        "reply_tokens": 63,
+        "total_tokens": 371
+      },
+      "tokens_saved": 22
+    },
+    {
+      "case": "labels",
+      "diff_equal": true,
+      "edits": 2,
+      "files": 2,
+      "legacy": {
+        "prompt_tokens": 301,
+        "reply_tokens": 84,
+        "total_tokens": 385
+      },
+      "numbered": {
+        "prompt_tokens": 283,
+        "reply_tokens": 69,
+        "total_tokens": 352
+      },
+      "tokens_saved": 33
+    },
+    {
+      "case": "pagination",
+      "diff_equal": true,
+      "edits": 2,
+      "files": 2,
+      "legacy": {
+        "prompt_tokens": 329,
+        "reply_tokens": 80,
+        "total_tokens": 409
+      },
+      "numbered": {
+        "prompt_tokens": 308,
+        "reply_tokens": 65,
+        "total_tokens": 373
+      },
+      "tokens_saved": 36
+    },
+    {
+      "case": "migration",
+      "diff_equal": true,
+      "edits": 6,
+      "files": 6,
+      "legacy": {
+        "prompt_tokens": 525,
+        "reply_tokens": 327,
+        "total_tokens": 852
+      },
+      "numbered": {
+        "prompt_tokens": 496,
+        "reply_tokens": 229,
+        "total_tokens": 725
+      },
+      "tokens_saved": 127
+    },
+    {
+      "case": "reservation",
+      "diff_equal": true,
+      "edits": 3,
+      "files": 3,
+      "legacy": {
+        "prompt_tokens": 404,
+        "reply_tokens": 109,
+        "total_tokens": 513
+      },
+      "numbered": {
+        "prompt_tokens": 385,
+        "reply_tokens": 90,
+        "total_tokens": 475
+      },
+      "tokens_saved": 38
+    },
+    {
+      "case": "room_nights",
+      "diff_equal": true,
+      "edits": 3,
+      "files": 3,
+      "legacy": {
+        "prompt_tokens": 405,
+        "reply_tokens": 108,
+        "total_tokens": 513
+      },
+      "numbered": {
+        "prompt_tokens": 385,
+        "reply_tokens": 83,
+        "total_tokens": 468
+      },
+      "tokens_saved": 45
+    },
+    {
+      "case": "catalog_links",
+      "diff_equal": true,
+      "edits": 3,
+      "files": 3,
+      "legacy": {
+        "prompt_tokens": 447,
+        "reply_tokens": 171,
+        "total_tokens": 618
+      },
+      "numbered": {
+        "prompt_tokens": 431,
+        "reply_tokens": 121,
+        "total_tokens": 552
+      },
+      "tokens_saved": 66
+    }
+  ],
+  "tokens_saved": 410,
+  "totals": {
+    "legacy": {
+      "prompt_tokens": 3068,
+      "reply_tokens": 1045,
+      "total_tokens": 4113
+    },
+    "numbered": {
+      "prompt_tokens": 2912,
+      "reply_tokens": 791,
+      "total_tokens": 3703
+    }
+  }
+}

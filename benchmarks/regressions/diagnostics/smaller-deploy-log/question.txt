@@ -1,0 +1,1 @@
+Inspect deploy.log. Give the trace ID for upload=024, the elapsed_ms for upload=086, then every non-accepted upload number and its reason in file order. Return only the fields separated by | with no spaces, preserving zero padding. Example format for one exception: abc123|49|001|conflict. Read only. No edits, network or other files.

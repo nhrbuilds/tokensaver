@@ -1,0 +1,2290 @@
+{
+ "model": "subq/subq-savant-1.5",
+ "spent": 0.038596,
+ "rows": [
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 0,
+   "repeat": 0,
+   "mode": "native",
+   "first_input": 5011,
+   "input_including_cache": 10247,
+   "input_uncached": 4871,
+   "output": 62,
+   "reasoning": 277,
+   "reported_cost": 0.0007103599999999999,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "5,7|9,2|3",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 0,
+   "repeat": 0,
+   "mode": "preload",
+   "first_input": 857,
+   "input_including_cache": 857,
+   "input_uncached": 857,
+   "output": 11,
+   "reasoning": 269,
+   "reported_cost": 0.00022569999999999998,
+   "steps": 1,
+   "calls": [],
+   "answer": "5,7|9,2|3",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 0,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 715,
+   "input_including_cache": 2644,
+   "input_uncached": 1236,
+   "output": 150,
+   "reasoning": 329,
+   "reported_cost": 0.00037718,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "5,7|9,2|3",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 1,
+   "repeat": 0,
+   "mode": "native",
+   "first_input": 5014,
+   "input_including_cache": 15442,
+   "input_uncached": 5074,
+   "output": 109,
+   "reasoning": 280,
+   "reported_cost": 0.0008055800000000001,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "yes,no,yes,yes,no,yes|0",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 1,
+   "repeat": 0,
+   "mode": "preload",
+   "first_input": 851,
+   "input_including_cache": 851,
+   "input_uncached": 851,
+   "output": 15,
+   "reasoning": 368,
+   "reported_cost": 0.0002766,
+   "steps": 1,
+   "calls": [],
+   "answer": "yes,no,yes,yes,no,yes|0",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 1,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 718,
+   "input_including_cache": 1616,
+   "input_uncached": 976,
+   "output": 75,
+   "reasoning": 259,
+   "reported_cost": 0.000271,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "yes,no,yes,yes,no,yes|0",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 2,
+   "repeat": 0,
+   "mode": "native",
+   "first_input": 5004,
+   "input_including_cache": 15368,
+   "input_uncached": 5000,
+   "output": 110,
+   "reasoning": 216,
+   "reported_cost": 0.00076668,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "0|12|16|too heavy for remote|5",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 2,
+   "repeat": 0,
+   "mode": "preload",
+   "first_input": 837,
+   "input_including_cache": 837,
+   "input_uncached": 837,
+   "output": 14,
+   "reasoning": 177,
+   "reported_cost": 0.0001792,
+   "steps": 1,
+   "calls": [],
+   "answer": "0|12|16|too heavy for remote|5",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 2,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 702,
+   "input_including_cache": 1576,
+   "input_uncached": 936,
+   "output": 75,
+   "reasoning": 156,
+   "reported_cost": 0.00021550000000000003,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "0|12|16|too heavy for remote|5",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 3,
+   "repeat": 0,
+   "mode": "native",
+   "first_input": 4984,
+   "input_including_cache": 15431,
+   "input_uncached": 5063,
+   "output": 138,
+   "reasoning": 191,
+   "reported_cost": 0.00077448,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "deny|challenge|allow|deny|allow",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 3,
+   "repeat": 0,
+   "mode": "preload",
+   "first_input": 807,
+   "input_including_cache": 807,
+   "input_uncached": 807,
+   "output": 14,
+   "reasoning": 117,
+   "reported_cost": 0.00014619999999999998,
+   "steps": 1,
+   "calls": [],
+   "answer": "deny|challenge|allow|deny|allow",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 3,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 686,
+   "input_including_cache": 2417,
+   "input_uncached": 1009,
+   "output": 257,
+   "reasoning": 183,
+   "reported_cost": 0.00033498,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "`deny|challenge|allow|deny|allow`\n\n- Suspended admin with MFA reading \u2192 `deny` (the suspension check returns first, before any role/action logic)\n- Admin without MFA writing \u2192 `challenge` (not suspended, not a read, admin with no MFA)\n- Non-suspended owner user writing \u2192 `allow` (`action == \"write\"` and `owner` is truthy)\n- Same owner deleting \u2192 `deny` (delete is not read/write; role isn't admin; falls through)\n- Guest reading \u2192 `allow` (not suspended, and any read is allowed regardless of role)",
+   "passed": false,
+   "format_ok": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 4,
+   "repeat": 0,
+   "mode": "native",
+   "first_input": 4977,
+   "input_including_cache": 32389,
+   "input_uncached": 13957,
+   "output": 137,
+   "reasoning": 124,
+   "reported_cost": 0.00171052,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "6|E12,E40,E77|1031,1388,1871",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 4,
+   "repeat": 0,
+   "mode": "preload",
+   "first_input": 983,
+   "input_including_cache": 983,
+   "input_uncached": 983,
+   "output": 19,
+   "reasoning": 179,
+   "reported_cost": 0.0001973,
+   "steps": 1,
+   "calls": [],
+   "answer": "6|E12,E40,E77|1031,1388,1871",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 4,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 681,
+   "input_including_cache": 4409,
+   "input_uncached": 1849,
+   "output": 388,
+   "reasoning": 369,
+   "reported_cost": 0.000589,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "6|E12,E40,E77|1031,1388,1871",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 5,
+   "repeat": 0,
+   "mode": "native",
+   "first_input": 4972,
+   "input_including_cache": 27916,
+   "input_uncached": 10124,
+   "output": 1934,
+   "reasoning": 180,
+   "reported_cost": 0.00224732,
+   "steps": 4,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "7|m01.py,m07.py,m13.py,m19.py,m25.py,m31.py,m37.py",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 5,
+   "repeat": 0,
+   "mode": "preload",
+   "first_input": 965,
+   "input_including_cache": 965,
+   "input_uncached": 965,
+   "output": 38,
+   "reasoning": 507,
+   "reported_cost": 0.000369,
+   "steps": 1,
+   "calls": [],
+   "answer": "7|src/m01.py,src/m07.py,src/m13.py,src/m19.py,src/m25.py,src/m31.py,src/m37.py",
+   "passed": false,
+   "format_ok": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 5,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 670,
+   "input_including_cache": 8612,
+   "input_uncached": 4004,
+   "output": 2081,
+   "reasoning": 209,
+   "reported_cost": 0.00159148,
+   "steps": 5,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "7|m01.py,m07.py,m13.py,m19.py,m25.py,m31.py,m37.py",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 6,
+   "repeat": 0,
+   "mode": "native",
+   "first_input": 4948,
+   "input_including_cache": 15097,
+   "input_uncached": 4857,
+   "output": 97,
+   "reasoning": 0,
+   "reported_cost": 0.0006366000000000001,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "90",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 6,
+   "repeat": 0,
+   "mode": "preload",
+   "first_input": 710,
+   "input_including_cache": 710,
+   "input_uncached": 710,
+   "output": 3,
+   "reasoning": 28,
+   "reported_cost": 8.65e-05,
+   "steps": 1,
+   "calls": [],
+   "answer": "90",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 6,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 656,
+   "input_including_cache": 2533,
+   "input_uncached": 1125,
+   "output": 219,
+   "reasoning": 92,
+   "reported_cost": 0.00028208000000000004,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "90",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 7,
+   "repeat": 0,
+   "mode": "native",
+   "first_input": 4958,
+   "input_including_cache": 10002,
+   "input_uncached": 3730,
+   "output": 46,
+   "reasoning": 51,
+   "reported_cost": 0.00048422,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "3, 12",
+   "passed": true,
+   "format_ok": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 7,
+   "repeat": 0,
+   "mode": "preload",
+   "first_input": 704,
+   "input_including_cache": 704,
+   "input_uncached": 704,
+   "output": 5,
+   "reasoning": 86,
+   "reported_cost": 0.00011590000000000001,
+   "steps": 1,
+   "calls": [],
+   "answer": "3,12",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 7,
+   "repeat": 0,
+   "mode": "focus",
+   "first_input": 662,
+   "input_including_cache": 2383,
+   "input_uncached": 975,
+   "output": 143,
+   "reasoning": 102,
+   "reported_cost": 0.00023408,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "3,12",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 0,
+   "repeat": 1,
+   "mode": "native",
+   "first_input": 5015,
+   "input_including_cache": 10265,
+   "input_uncached": 4889,
+   "output": 50,
+   "reasoning": 231,
+   "reported_cost": 0.00068316,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "5,7|9,3|3",
+   "passed": false,
+   "format_ok": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 0,
+   "repeat": 1,
+   "mode": "preload",
+   "first_input": 857,
+   "input_including_cache": 857,
+   "input_uncached": 857,
+   "output": 247,
+   "reasoning": 348,
+   "reported_cost": 0.0003832,
+   "steps": 1,
+   "calls": [],
+   "answer": "Simulating `Ring` (capacity 3, dedupe-on-push, `dropped` counts evictions):\n\n- push(4) \u2192 `[4]`\n- push(7) \u2192 `[4,7]`\n- push(4) \u2192 `[7,4]` (existing 4 removed, re-appended)\n- push(9) \u2192 `[7,4,9]`\n- push(2) \u2192 `[4,9,2]`, dropped=1 (evicted 7)\n- push(7) \u2192 `[9,2,7]`, dropped=2 (evicted 4)\n- push(5) \u2192 `[2,7,5]`, dropped=3 (evicted 9)\n- pop() \u2192 5, items `[2,7]`\n- pop() \u2192 7, items `[2]`\n- push(9) \u2192 `[2,9]`, no eviction, dropped=3\n\nPopped: `5,7` | last item: `9`, count: `2` | dropped: `3`\n\n**5,7|9,2|3**",
+   "passed": false,
+   "format_ok": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 0,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 717,
+   "input_including_cache": 1603,
+   "input_uncached": 963,
+   "output": 71,
+   "reasoning": 222,
+   "reported_cost": 0.0002492,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "5,7|9,2|3",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 1,
+   "repeat": 1,
+   "mode": "native",
+   "first_input": 5016,
+   "input_including_cache": 10353,
+   "input_uncached": 4977,
+   "output": 109,
+   "reasoning": 321,
+   "reported_cost": 0.0007664600000000001,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "yes,no,yes,yes,no,yes|0",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 1,
+   "repeat": 1,
+   "mode": "preload",
+   "first_input": 849,
+   "input_including_cache": 849,
+   "input_uncached": 849,
+   "output": 15,
+   "reasoning": 286,
+   "reported_cost": 0.0002354,
+   "steps": 1,
+   "calls": [],
+   "answer": "yes,no,yes,yes,no,yes|0",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 1,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 714,
+   "input_including_cache": 1627,
+   "input_uncached": 987,
+   "output": 88,
+   "reasoning": 249,
+   "reported_cost": 0.00027360000000000004,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "yes,no,yes,yes,no,yes|0",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 2,
+   "repeat": 1,
+   "mode": "native",
+   "first_input": 5002,
+   "input_including_cache": 15420,
+   "input_uncached": 5052,
+   "output": 109,
+   "reasoning": 195,
+   "reported_cost": 0.00076088,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "0|12|16|too heavy for remote|5",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 2,
+   "repeat": 1,
+   "mode": "preload",
+   "first_input": 839,
+   "input_including_cache": 839,
+   "input_uncached": 839,
+   "output": 14,
+   "reasoning": 241,
+   "reported_cost": 0.00021140000000000002,
+   "steps": 1,
+   "calls": [],
+   "answer": "0|12|16|too heavy for remote|5",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 2,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 702,
+   "input_including_cache": 1634,
+   "input_uncached": 994,
+   "output": 87,
+   "reasoning": 181,
+   "reported_cost": 0.00023979999999999997,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "0|12|16|too heavy for remote|5",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 3,
+   "repeat": 1,
+   "mode": "native",
+   "first_input": 4986,
+   "input_including_cache": 15351,
+   "input_uncached": 4087,
+   "output": 107,
+   "reasoning": 155,
+   "reported_cost": 0.00065234,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "deny|challenge|allow|deny|allow",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 3,
+   "repeat": 1,
+   "mode": "preload",
+   "first_input": 805,
+   "input_including_cache": 805,
+   "input_uncached": 805,
+   "output": 14,
+   "reasoning": 117,
+   "reported_cost": 0.000146,
+   "steps": 1,
+   "calls": [],
+   "answer": "deny|challenge|allow|deny|allow",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 3,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 686,
+   "input_including_cache": 1601,
+   "input_uncached": 961,
+   "output": 94,
+   "reasoning": 201,
+   "reported_cost": 0.00025,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "deny|challenge|allow|deny|allow",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 4,
+   "repeat": 1,
+   "mode": "native",
+   "first_input": 4977,
+   "input_including_cache": 36859,
+   "input_uncached": 13435,
+   "output": 195,
+   "reasoning": 49,
+   "reported_cost": 0.00169974,
+   "steps": 4,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "6|E12,E40,E77|1031,1388,1871",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 4,
+   "repeat": 1,
+   "mode": "preload",
+   "first_input": 979,
+   "input_including_cache": 979,
+   "input_uncached": 979,
+   "output": 19,
+   "reasoning": 62,
+   "reported_cost": 0.0001384,
+   "steps": 1,
+   "calls": [],
+   "answer": "6|E12,E40,E77|1031,1388,1871",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 4,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 681,
+   "input_including_cache": 4279,
+   "input_uncached": 1591,
+   "output": 347,
+   "reasoning": 206,
+   "reported_cost": 0.00046248000000000003,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "6|E12,E40,E77|1031,1388,1871",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 5,
+   "repeat": 1,
+   "mode": "native",
+   "first_input": 4972,
+   "input_including_cache": 10472,
+   "input_uncached": 5224,
+   "output": 99,
+   "reasoning": 232,
+   "reported_cost": 0.00074038,
+   "steps": 2,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ]
+   ],
+   "answer": "7|m01.py,m07.py,m13.py,m19.py,m25.py,m31.py,m37.py",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 5,
+   "repeat": 1,
+   "mode": "preload",
+   "first_input": 965,
+   "input_including_cache": 965,
+   "input_uncached": 965,
+   "output": 38,
+   "reasoning": 182,
+   "reported_cost": 0.0002065,
+   "steps": 1,
+   "calls": [],
+   "answer": "7|src/m01.py,src/m07.py,src/m13.py,src/m19.py,src/m25.py,src/m31.py,src/m37.py",
+   "passed": false,
+   "format_ok": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 5,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 672,
+   "input_including_cache": 3251,
+   "input_uncached": 1843,
+   "output": 673,
+   "reasoning": 56,
+   "reported_cost": 0.00056288,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "7|src/m01.py,src/m07.py,src/m13.py,src/m19.py,src/m25.py,src/m31.py,src/m37.py",
+   "passed": false,
+   "format_ok": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 6,
+   "repeat": 1,
+   "mode": "native",
+   "first_input": 4952,
+   "input_including_cache": 15117,
+   "input_uncached": 4877,
+   "output": 99,
+   "reasoning": 28,
+   "reported_cost": 0.0006536000000000001,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "90",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 6,
+   "repeat": 1,
+   "mode": "preload",
+   "first_input": 706,
+   "input_including_cache": 706,
+   "input_uncached": 706,
+   "output": 3,
+   "reasoning": 6,
+   "reported_cost": 7.510000000000001e-05,
+   "steps": 1,
+   "calls": [],
+   "answer": "90",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 6,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 652,
+   "input_including_cache": 4109,
+   "input_uncached": 1549,
+   "output": 381,
+   "reasoning": 203,
+   "reported_cost": 0.0004725,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "90",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 7,
+   "repeat": 1,
+   "mode": "native",
+   "first_input": 4958,
+   "input_including_cache": 15237,
+   "input_uncached": 4997,
+   "output": 99,
+   "reasoning": 108,
+   "reported_cost": 0.0007056,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "3,12",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 7,
+   "repeat": 1,
+   "mode": "preload",
+   "first_input": 702,
+   "input_including_cache": 702,
+   "input_uncached": 702,
+   "output": 5,
+   "reasoning": 76,
+   "reported_cost": 0.00011070000000000001,
+   "steps": 1,
+   "calls": [],
+   "answer": "3,12",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 7,
+   "repeat": 1,
+   "mode": "focus",
+   "first_input": 658,
+   "input_including_cache": 1404,
+   "input_uncached": 764,
+   "output": 66,
+   "reasoning": 47,
+   "reported_cost": 0.0001393,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "3,12",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 0,
+   "repeat": 2,
+   "mode": "native",
+   "first_input": 5011,
+   "input_including_cache": 10247,
+   "input_uncached": 4871,
+   "output": 62,
+   "reasoning": 369,
+   "reported_cost": 0.00075636,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "5,7|9,2|3",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 0,
+   "repeat": 2,
+   "mode": "preload",
+   "first_input": 859,
+   "input_including_cache": 859,
+   "input_uncached": 859,
+   "output": 220,
+   "reasoning": 355,
+   "reported_cost": 0.00037339999999999997,
+   "steps": 1,
+   "calls": [],
+   "answer": "5,7|9,2|3\n\nTrace:\n- push(4) \u2192 [4]\n- push(7) \u2192 [4,7]\n- push(4) \u2192 remove existing 4, append \u2192 [7,4]\n- push(9) \u2192 [7,4,9]\n- push(2) \u2192 [7,4,9,2] \u2192 drop 7 \u2192 [4,9,2], dropped=1\n- push(7) \u2192 [4,9,2,7] \u2192 drop 4 \u2192 [9,2,7], dropped=2\n- push(5) \u2192 [9,2,7,5] \u2192 drop 9 \u2192 [2,7,5], dropped=3\n- pop() \u2192 5, items=[2,7]\n- pop() \u2192 7, items=[2]\n- push(9) \u2192 [2,9], dropped=3\n\nPopped: 5,7 \u00b7 last item: 9 \u00b7 count: 2 \u00b7 dropped: 3",
+   "passed": false,
+   "format_ok": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 0,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 713,
+   "input_including_cache": 1654,
+   "input_uncached": 1014,
+   "output": 71,
+   "reasoning": 303,
+   "reported_cost": 0.0002948,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "5,7|9,2|3",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 1,
+   "repeat": 2,
+   "mode": "native",
+   "first_input": 5008,
+   "input_including_cache": 15424,
+   "input_uncached": 5056,
+   "output": 104,
+   "reasoning": 311,
+   "reported_cost": 0.0008167799999999999,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "yes,no,yes,yes,no,yes|0",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 1,
+   "repeat": 2,
+   "mode": "preload",
+   "first_input": 849,
+   "input_including_cache": 849,
+   "input_uncached": 849,
+   "output": 15,
+   "reasoning": 372,
+   "reported_cost": 0.0002784,
+   "steps": 1,
+   "calls": [],
+   "answer": "yes,no,yes,yes,no,yes|0",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "stateful",
+   "task": 1,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 714,
+   "input_including_cache": 1634,
+   "input_uncached": 994,
+   "output": 75,
+   "reasoning": 312,
+   "reported_cost": 0.0002993,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "yes,no,yes,yes,no,yes|0",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 2,
+   "repeat": 2,
+   "mode": "native",
+   "first_input": 5000,
+   "input_including_cache": 10265,
+   "input_uncached": 4889,
+   "output": 66,
+   "reasoning": 260,
+   "reported_cost": 0.0007056600000000001,
+   "steps": 2,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "0|12|16|too heavy for remote|5",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 2,
+   "repeat": 2,
+   "mode": "preload",
+   "first_input": 839,
+   "input_including_cache": 839,
+   "input_uncached": 839,
+   "output": 14,
+   "reasoning": 306,
+   "reported_cost": 0.0002439,
+   "steps": 1,
+   "calls": [],
+   "answer": "0|12|16|too heavy for remote|5",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 2,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 704,
+   "input_including_cache": 1710,
+   "input_uncached": 1070,
+   "output": 88,
+   "reasoning": 321,
+   "reported_cost": 0.0003179,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "0|12|16|too heavy for remote|5",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 3,
+   "repeat": 2,
+   "mode": "native",
+   "first_input": 4984,
+   "input_including_cache": 15383,
+   "input_uncached": 4119,
+   "output": 106,
+   "reasoning": 182,
+   "reported_cost": 0.00066854,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "deny|challenge|allow|deny|allow",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 3,
+   "repeat": 2,
+   "mode": "preload",
+   "first_input": 805,
+   "input_including_cache": 805,
+   "input_uncached": 805,
+   "output": 14,
+   "reasoning": 220,
+   "reported_cost": 0.0001975,
+   "steps": 1,
+   "calls": [],
+   "answer": "deny|challenge|allow|deny|allow",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "conditions",
+   "task": 3,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 686,
+   "input_including_cache": 1527,
+   "input_uncached": 887,
+   "output": 74,
+   "reasoning": 48,
+   "reported_cost": 0.0001561,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "deny|challenge|allow|deny|allow",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 4,
+   "repeat": 2,
+   "mode": "native",
+   "first_input": 4979,
+   "input_including_cache": 32540,
+   "input_uncached": 31388,
+   "output": 139,
+   "reasoning": 138,
+   "reported_cost": 0.00328882,
+   "steps": 3,
+   "calls": [
+    [
+     "read",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "6|E12,E40,E77|1031,1388,1871",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 4,
+   "repeat": 2,
+   "mode": "preload",
+   "first_input": 979,
+   "input_including_cache": 979,
+   "input_uncached": 979,
+   "output": 19,
+   "reasoning": 182,
+   "reported_cost": 0.0001984,
+   "steps": 1,
+   "calls": [],
+   "answer": "6|E12,E40,E77|1031,1388,1871",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 4,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 679,
+   "input_including_cache": 10998,
+   "input_uncached": 9590,
+   "output": 588,
+   "reasoning": 138,
+   "reported_cost": 0.00133608,
+   "steps": 3,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "6|E12,E40,E77|1031,1388,1871",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 5,
+   "repeat": 2,
+   "mode": "native",
+   "first_input": 4968,
+   "input_including_cache": 11064,
+   "input_uncached": 5816,
+   "output": 112,
+   "reasoning": 252,
+   "reported_cost": 0.0008160800000000001,
+   "steps": 2,
+   "calls": [
+    [
+     "grep",
+     "completed"
+    ],
+    [
+     "glob",
+     "completed"
+    ]
+   ],
+   "answer": "7|m01.py,m07.py,m13.py,m19.py,m25.py,m31.py,m37.py",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 5,
+   "repeat": 2,
+   "mode": "preload",
+   "first_input": 969,
+   "input_including_cache": 969,
+   "input_uncached": 969,
+   "output": 38,
+   "reasoning": 200,
+   "reported_cost": 0.00021590000000000002,
+   "steps": 1,
+   "calls": [],
+   "answer": "7|src/m01.py,src/m07.py,src/m13.py,src/m19.py,src/m25.py,src/m31.py,src/m37.py",
+   "passed": false,
+   "format_ok": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "exhaustive",
+   "task": 5,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 674,
+   "input_including_cache": 7186,
+   "input_uncached": 3474,
+   "output": 1653,
+   "reasoning": 392,
+   "reported_cost": 0.00140702,
+   "steps": 4,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "error"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ],
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "7|src/m01.py,src/m07.py,src/m13.py,src/m19.py,src/m25.py,src/m31.py,src/m37.py",
+   "passed": false,
+   "format_ok": false,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 6,
+   "repeat": 2,
+   "mode": "native",
+   "first_input": 4954,
+   "input_including_cache": 15127,
+   "input_uncached": 4503,
+   "output": 100,
+   "reasoning": 0,
+   "reported_cost": 0.00060654,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "90",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 6,
+   "repeat": 2,
+   "mode": "preload",
+   "first_input": 712,
+   "input_including_cache": 712,
+   "input_uncached": 712,
+   "output": 3,
+   "reasoning": 42,
+   "reported_cost": 9.37e-05,
+   "steps": 1,
+   "calls": [],
+   "answer": "90",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 6,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 660,
+   "input_including_cache": 1416,
+   "input_uncached": 776,
+   "output": 65,
+   "reasoning": 27,
+   "reported_cost": 0.00013000000000000002,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "90",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 7,
+   "repeat": 2,
+   "mode": "native",
+   "first_input": 4958,
+   "input_including_cache": 15115,
+   "input_uncached": 4875,
+   "output": 99,
+   "reasoning": 47,
+   "reported_cost": 0.0006629,
+   "steps": 3,
+   "calls": [
+    [
+     "glob",
+     "completed"
+    ],
+    [
+     "read",
+     "completed"
+    ]
+   ],
+   "answer": "3,12",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 7,
+   "repeat": 2,
+   "mode": "preload",
+   "first_input": 704,
+   "input_including_cache": 704,
+   "input_uncached": 704,
+   "output": 5,
+   "reasoning": 69,
+   "reported_cost": 0.00010740000000000001,
+   "steps": 1,
+   "calls": [],
+   "answer": "3,12",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  },
+  {
+   "model": "subq/subq-savant-1.5",
+   "family": "small",
+   "task": 7,
+   "repeat": 2,
+   "mode": "focus",
+   "first_input": 658,
+   "input_including_cache": 1465,
+   "input_uncached": 825,
+   "output": 77,
+   "reasoning": 102,
+   "reported_cost": 0.0001784,
+   "steps": 2,
+   "calls": [
+    [
+     "tokensaver_condense",
+     "completed"
+    ]
+   ],
+   "answer": "3,12",
+   "passed": true,
+   "format_ok": true,
+   "binary_sha256": "90b28643ed169959ae7322db0c8cf80608336d818b6dd20bccaad69be401396f",
+   "script": "47b274a32868eda33a4f0e7d3dbb91d683b54554aca9ce2ef6dd76015bad2ad4",
+   "run_id": "cfcfa7540ed3406cab0d55420f8878bd"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+strings.Reader.Seek: negative position|1|io.EOF|2|-1

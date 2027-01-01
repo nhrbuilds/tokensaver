@@ -1,0 +1,17 @@
+[filters.playwright-test]
+description = "Drop passing test lines and blank lines from playwright test"
+match_command = "^(npx\\s+)?playwright\\s+test(\\s|$|[;|&()<>])"
+# --ui and --debug open a session that must stream.
+exclude_command = "(^|\\s)--(ui|ui-host|ui-port|debug)(\\s|=|$)"
+strip_ansi = true
+# Failed, skipped and flaky tests, test output, error blocks and the summary
+# are kept. The recall hint leads back to the passing test names.
+strip_lines_matching = [
+  "\\A[ \\t\\r\\f]*\\z",
+  "^\\s+✓\\s+\\d+ (\\[[^\\]]*\\] › )?\\S+:\\d+:\\d+ › .*\\(\\d+(\\.\\d+)?(ms|s|m)\\)$",
+]
+
+[[tests.playwright-test]]
+name = "keeps failures, test output and the summary"
+input = "\nRunning 4 tests using 1 worker\n\n  ✓   1 tests/a.spec.js:2:24 › adds item number 0 (4ms)\n  ✓   2 [chromium] › tests/a.spec.js:2:24 › adds item number 1 (1.2s)\ndebug: total computed\n  ✘   3 tests/a.spec.js:3:1 › totals the receipt (4ms)\n  -   4 tests/a.spec.js:4:6 › not yet\n  ✓   5 tests/a.spec.js:5:10 › flaky one (retry #1) (4ms)\n\n\n  1) tests/a.spec.js:3:1 › totals the receipt ──────\n\n    Error: expect(received).toBe(expected) // Object.is equality\n\n    Expected: 4229\n    Received: 6119\n        at /tmp/nx/tests/a.spec.js:3:89\n\n  1 failed\n    tests/a.spec.js:3:1 › totals the receipt ───────\n  1 flaky\n    tests/a.spec.js:5:10 › flaky one ───────────────\n  1 skipped\n  2 passed (1.7s)\n"
+expected = "Running 4 tests using 1 worker\ndebug: total computed\n  ✘   3 tests/a.spec.js:3:1 › totals the receipt (4ms)\n  -   4 tests/a.spec.js:4:6 › not yet\n  1) tests/a.spec.js:3:1 › totals the receipt ──────\n    Error: expect(received).toBe(expected) // Object.is equality\n    Expected: 4229\n    Received: 6119\n        at /tmp/nx/tests/a.spec.js:3:89\n  1 failed\n    tests/a.spec.js:3:1 › totals the receipt ───────\n  1 flaky\n    tests/a.spec.js:5:10 › flaky one ───────────────\n  1 skipped\n  2 passed (1.7s)"

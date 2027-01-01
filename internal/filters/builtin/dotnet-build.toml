@@ -1,0 +1,10 @@
+[filters.dotnet-build]
+description = "Omit standard restore progress and keep project results, warnings and totals"
+match_command = '\Adotnet[[:blank:]]+build(?:[[:blank:]]|\z)'
+strip_ansi = true
+strip_lines_matching = ['\A[\t ]*Determining projects to restore[.]{3}\r?\z', '\A[\t ]*All projects are up-to-date for restore[.]\r?\z']
+
+[[tests.dotnet-build]]
+name = "restore with diagnostic"
+input = "  Determining projects to restore...\n  All projects are up-to-date for restore.\nClock.cs(7,4): warning CS0168: unused variable\nBuild succeeded."
+expected = "Clock.cs(7,4): warning CS0168: unused variable\nBuild succeeded."

@@ -1,0 +1,247 @@
+{
+ "totals": {
+  "o200k_base": {
+   "original": 8657,
+   "returned": 5900,
+   "reduction": 31.85
+  },
+  "cl100k_base": {
+   "original": 8578,
+   "returned": 5849,
+   "reduction": 31.81
+  },
+  "cases": 12,
+  "cases_with_lost_facts": 0,
+  "cases_90": 0
+ },
+ "rows": [
+  {
+   "name": "bug-diagnosis-0",
+   "family": "bug-diagnosis",
+   "sha256": "d177cfecd04307e35062ab55f60eaee90a948236677464e35851db17c9f8e273",
+   "path": "pytest",
+   "recall": true,
+   "facts": 5,
+   "facts_sha256": "c5a7cd937778ce7e5fedede34260902646576709daf6dceb5222c7b8db9b3e07",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    634,
+    178
+   ],
+   "cl100k_base": [
+    628,
+    173
+   ]
+  },
+  {
+   "name": "bug-diagnosis-1",
+   "family": "bug-diagnosis",
+   "sha256": "35f9bbfb7d1b74e681255fad9673a3a2a4fdc92bf2d94209de15d83b62b96449",
+   "path": "unittest",
+   "recall": true,
+   "facts": 4,
+   "facts_sha256": "2b5fc457f6a953312d371d0f23d412d047ecd4a0a0fb41e25ed268ea59e6abd1",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    535,
+    174
+   ],
+   "cl100k_base": [
+    499,
+    164
+   ]
+  },
+  {
+   "name": "bug-diagnosis-2",
+   "family": "bug-diagnosis",
+   "sha256": "898583cab406d5d11b9b60b5e632451e1de681390580896cca4ad0e2f02fe7fe",
+   "path": "raw",
+   "recall": false,
+   "facts": 5,
+   "facts_sha256": "46b278de84abdec011d88da1876ac28ea7b5e7d035af42f14d5f5563d1fe2826",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    359,
+    359
+   ],
+   "cl100k_base": [
+    357,
+    357
+   ]
+  },
+  {
+   "name": "bug-diagnosis-3",
+   "family": "bug-diagnosis",
+   "sha256": "df3e896d5aa87d349b2d0f495d92c17d988e82cea4d2f869262f717e54dd8cb6",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "c299c6cff1f0fa41dd3268a04e1d983ae539408c4e8c75aa247758f6d539635f",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1594,
+    1594
+   ],
+   "cl100k_base": [
+    1594,
+    1594
+   ]
+  },
+  {
+   "name": "multi-file-change-0",
+   "family": "multi-file-change",
+   "sha256": "bcf5fd2c985f7f5033b2c5964a34565f9392b23de556e3f459c9190a014fd813",
+   "path": "git-diff",
+   "recall": true,
+   "facts": 18,
+   "facts_sha256": "6ebbde2fe0b1382ea5859109fc5211f251607daa4863a3795f4c87df925e3260",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1884,
+    700
+   ],
+   "cl100k_base": [
+    1878,
+    694
+   ]
+  },
+  {
+   "name": "multi-file-change-1",
+   "family": "multi-file-change",
+   "sha256": "53fa7414c4d1d65e7e42fd0a795b4a9a3225a07448589cc6584694df0594fefa",
+   "path": "raw",
+   "recall": false,
+   "facts": 6,
+   "facts_sha256": "68b3fed62521a412c7545965b2c4471d7b87c06973070efc43abb7b86fbed470",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    110,
+    110
+   ],
+   "cl100k_base": [
+    108,
+    108
+   ]
+  },
+  {
+   "name": "multi-file-change-2",
+   "family": "multi-file-change",
+   "sha256": "ac30fbba2534401e628034799a3ccd8ec5862045abd6e8c43affc6d45bc6b9cc",
+   "path": "raw",
+   "recall": false,
+   "facts": 5,
+   "facts_sha256": "0298456c021489eef997fe54b2b995e4ee4a678828cf22f19af2dd7b8e8e41d8",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    312,
+    312
+   ],
+   "cl100k_base": [
+    286,
+    286
+   ]
+  },
+  {
+   "name": "multi-file-change-3",
+   "family": "multi-file-change",
+   "sha256": "d24389b480c86c2d6991b8ab56a14b6dbff3c56c04ef1e80b353a3f19e3a80d4",
+   "path": "raw",
+   "recall": false,
+   "facts": 3,
+   "facts_sha256": "b8114a6dede18614797040141b6136a007f00c129186ea145a41e12800d7751e",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    780,
+    780
+   ],
+   "cl100k_base": [
+    780,
+    780
+   ]
+  },
+  {
+   "name": "infrastructure-0",
+   "family": "infrastructure",
+   "sha256": "222117f18143bcac0862a6fa52786edfbc60efd8f6bd843009fc580b743e9213",
+   "path": "terraform-plan",
+   "recall": true,
+   "facts": 7,
+   "facts_sha256": "449fd97623383d83d433a15c041899f805749b172972e4218d8b880347937ca6",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1102,
+    898
+   ],
+   "cl100k_base": [
+    1102,
+    898
+   ]
+  },
+  {
+   "name": "infrastructure-1",
+   "family": "infrastructure",
+   "sha256": "2aacc93d4dc136d86dccd2d94d7d2971e7e7ba5310ba1070b023be1b8b049e30",
+   "path": "raw",
+   "recall": false,
+   "facts": 4,
+   "facts_sha256": "9f60b465252b5cd84a4a73aaf12804ebda44e19073d94fe75ef76b9d7a73fb29",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    52,
+    52
+   ],
+   "cl100k_base": [
+    52,
+    52
+   ]
+  },
+  {
+   "name": "infrastructure-2",
+   "family": "infrastructure",
+   "sha256": "38f73bab0e1c5b7dcec3766b0bbf423caa144075d32f5806514e072765a0343e",
+   "path": "raw",
+   "recall": false,
+   "facts": 5,
+   "facts_sha256": "836375aac5fff6dbbdefa1db6ee766dda187c153dcb61384d7e4ffb71a6c0ec4",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    132,
+    132
+   ],
+   "cl100k_base": [
+    132,
+    132
+   ]
+  },
+  {
+   "name": "infrastructure-3",
+   "family": "infrastructure",
+   "sha256": "c8da053d57594ef9a2d045b10faa1cc8b170b0f1a4051afacdf411a75ea9b8cd",
+   "path": "docker-ps",
+   "recall": true,
+   "facts": 4,
+   "facts_sha256": "f1dc215b9f169c7f3951813df9bf9e203b8e509bb05c0fbeaf4a54f0d81993b5",
+   "lost": 0,
+   "lost_sample": [],
+   "o200k_base": [
+    1163,
+    611
+   ],
+   "cl100k_base": [
+    1162,
+    611
+   ]
+  }
+ ]
+}

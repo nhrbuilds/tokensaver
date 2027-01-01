@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=TokenSaver
+Comment=TokenSaver: search project files and connect coding agents
+Exec=tokensaver desktop
+Icon=tokensaver
+Terminal=false
+Categories=Development;
+StartupWMClass=tokensaver

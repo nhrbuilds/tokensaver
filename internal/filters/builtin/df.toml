@@ -1,0 +1,12 @@
+[filters.df]
+description = "Reduce padding after a device path without hiding any mounts"
+match_command = '\Adf(?:[[:blank:]]|\z)'
+replace = [
+  { pattern = '(?m)^(/[^\s]+)[ \t]+([0-9.]+[KMGTPE]?)[ \t]+([0-9.]+[KMGTPE]?)[ \t]+([0-9.]+[KMGTPE]?)[ \t]+([0-9]+%)', replacement = "$1 $2 $3 $4 $5" },
+  { pattern = '(?m)^(/[^\s]+)[\t ]{2,}([0-9])', replacement = "$1 $2" },
+]
+
+[[tests.df]]
+name = "two mount points"
+input = "/dev/mapper/lab      60G 10G 50G 17% /srv/lab\n/dev/z      2G 2G 0 100% /full"
+expected = "/dev/mapper/lab 60G 10G 50G 17% /srv/lab\n/dev/z 2G 2G 0 100% /full"

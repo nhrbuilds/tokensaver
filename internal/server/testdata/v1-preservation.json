@@ -1,0 +1,129 @@
+{
+  "default {\"end_line\":2,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":-1}": {
+    "text": "require 1 \u003c= start_line \u003c= end_line. No replacement call keeps this request.",
+    "error": true,
+    "kind": "condensed_read:arguments"
+  },
+  "default {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":1}": {
+    "text": "1: A\n2: B\n3: C\n4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "default {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":2}": {
+    "text": "2: B\n3: C\n4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "default {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":3}": {
+    "text": "3: C\n4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "default {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":4}": {
+    "text": "4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "default {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":5}": {
+    "text": "5: E\n",
+    "kind": "condensed_read:"
+  },
+  "default {\"op\":\"read\",\"path\":\"rows.txt\"}": {
+    "text": "A\nB\nC\nD\nE\n",
+    "kind": "condensed_read:"
+  },
+  "focus {\"end_line\":2,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":-1}": {
+    "text": "require 1 \u003c= start_line \u003c= end_line. No replacement call keeps this request.",
+    "error": true,
+    "kind": "condensed_read:arguments"
+  },
+  "focus {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":1}": {
+    "text": "1: A\n2: B\n3: C\n4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "focus {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":2}": {
+    "text": "2: B\n3: C\n4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "focus {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":3}": {
+    "text": "3: C\n4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "focus {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":4}": {
+    "text": "4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "focus {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":5}": {
+    "text": "5: E\n",
+    "kind": "condensed_read:"
+  },
+  "focus {\"end_line\":5,\"op\":\"select\",\"path\":\"rows.txt\",\"start_line\":1}": {
+    "text": "\"rows.txt\"\nL1-5\nA\nB\nC\nD\nE\n",
+    "kind": "select:"
+  },
+  "focus {\"end_line\":5,\"op\":\"select\",\"path\":\"rows.txt\",\"start_line\":2}": {
+    "text": "\"rows.txt\"\nL2-5\nB\nC\nD\nE\n",
+    "kind": "select:"
+  },
+  "focus {\"end_line\":5,\"op\":\"select\",\"path\":\"rows.txt\",\"start_line\":3}": {
+    "text": "\"rows.txt\"\nL3-5\nC\nD\nE\n",
+    "kind": "select:"
+  },
+  "focus {\"end_line\":5,\"op\":\"select\",\"path\":\"rows.txt\",\"start_line\":4}": {
+    "text": "\"rows.txt\"\nL4-5\nD\nE\n",
+    "kind": "select:"
+  },
+  "focus {\"end_line\":5,\"op\":\"select\",\"path\":\"rows.txt\",\"start_line\":5}": {
+    "text": "\"rows.txt\"\nL5-5\nE\n",
+    "kind": "select:"
+  },
+  "focus {\"op\":\"read\",\"path\":\"rows.txt\"}": {
+    "text": "A\nB\nC\nD\nE\n",
+    "kind": "condensed_read:"
+  },
+  "inspect {\"end_line\":2,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":-1}": {
+    "text": "require 1 \u003c= start_line \u003c= end_line. No replacement call keeps this request.",
+    "error": true,
+    "kind": "condensed_read:arguments"
+  },
+  "inspect {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":1}": {
+    "text": "1: A\n2: B\n3: C\n4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "inspect {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":2}": {
+    "text": "2: B\n3: C\n4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "inspect {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":3}": {
+    "text": "3: C\n4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "inspect {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":4}": {
+    "text": "4: D\n5: E\n",
+    "kind": "condensed_read:"
+  },
+  "inspect {\"end_line\":5,\"op\":\"read\",\"path\":\"rows.txt\",\"start_line\":5}": {
+    "text": "5: E\n",
+    "kind": "condensed_read:"
+  },
+  "inspect {\"end_line\":5,\"op\":\"select\",\"path\":\"rows.txt\",\"start_line\":1}": {
+    "text": "\"rows.txt\"\nL1-5\nA\nB\nC\nD\nE\n",
+    "kind": "select:"
+  },
+  "inspect {\"end_line\":5,\"op\":\"select\",\"path\":\"rows.txt\",\"start_line\":2}": {
+    "text": "\"rows.txt\"\nL2-5\nB\nC\nD\nE\n",
+    "kind": "select:"
+  },
+  "inspect {\"end_line\":5,\"op\":\"select\",\"path\":\"rows.txt\",\"start_line\":3}": {
+    "text": "\"rows.txt\"\nL3-5\nC\nD\nE\n",
+    "kind": "select:"
+  },
+  "inspect {\"end_line\":5,\"op\":\"select\",\"path\":\"rows.txt\",\"start_line\":4}": {
+    "text": "\"rows.txt\"\nL4-5\nD\nE\n",
+    "kind": "select:"
+  },
+  "inspect {\"end_line\":5,\"op\":\"select\",\"path\":\"rows.txt\",\"start_line\":5}": {
+    "text": "\"rows.txt\"\nL5-5\nE\n",
+    "kind": "select:"
+  },
+  "inspect {\"op\":\"read\",\"path\":\"rows.txt\"}": {
+    "text": "A\nB\nC\nD\nE\n",
+    "kind": "condensed_read:"
+  }
+}

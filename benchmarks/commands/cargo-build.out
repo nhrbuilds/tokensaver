@@ -1,0 +1,260 @@
+   Compiling crate-1 v1.1.0
+    Finished release [optimized] target(s) in 2.01s
+   Compiling crate-2 v1.2.0
+    Finished release [optimized] target(s) in 3.02s
+   Compiling crate-3 v1.3.0
+    Finished release [optimized] target(s) in 4.03s
+   Compiling crate-4 v1.4.0
+    Finished release [optimized] target(s) in 5.04s
+   Compiling crate-5 v1.5.0
+    Finished release [optimized] target(s) in 6.05s
+   Compiling crate-6 v1.6.0
+    Finished release [optimized] target(s) in 7.06s
+   Compiling crate-7 v1.7.0
+    Finished release [optimized] target(s) in 1.07s
+   Compiling crate-8 v1.8.0
+    Finished release [optimized] target(s) in 2.08s
+   Compiling crate-9 v1.0.0
+    Finished release [optimized] target(s) in 3.09s
+   Compiling crate-10 v1.1.0
+    Finished release [optimized] target(s) in 4.10s
+   Compiling crate-11 v1.2.0
+    Finished release [optimized] target(s) in 5.11s
+   Compiling crate-12 v1.3.0
+    Finished release [optimized] target(s) in 6.12s
+   Compiling crate-13 v1.4.0
+    Finished release [optimized] target(s) in 7.13s
+   Compiling crate-14 v1.5.0
+    Finished release [optimized] target(s) in 1.14s
+   Compiling crate-15 v1.6.0
+    Finished release [optimized] target(s) in 2.15s
+   Compiling crate-16 v1.7.0
+    Finished release [optimized] target(s) in 3.16s
+   Compiling crate-17 v1.8.0
+    Finished release [optimized] target(s) in 4.17s
+   Compiling crate-18 v1.0.0
+    Finished release [optimized] target(s) in 5.18s
+   Compiling crate-19 v1.1.0
+    Finished release [optimized] target(s) in 6.19s
+   Compiling crate-20 v1.2.0
+    Finished release [optimized] target(s) in 7.20s
+   Compiling crate-21 v1.3.0
+    Finished release [optimized] target(s) in 1.21s
+   Compiling crate-22 v1.4.0
+    Finished release [optimized] target(s) in 2.22s
+   Compiling crate-23 v1.5.0
+    Finished release [optimized] target(s) in 3.23s
+   Compiling crate-24 v1.6.0
+    Finished release [optimized] target(s) in 4.24s
+   Compiling crate-25 v1.7.0
+    Finished release [optimized] target(s) in 5.25s
+   Compiling crate-26 v1.8.0
+    Finished release [optimized] target(s) in 6.26s
+   Compiling crate-27 v1.0.0
+    Finished release [optimized] target(s) in 7.27s
+   Compiling crate-28 v1.1.0
+    Finished release [optimized] target(s) in 1.28s
+   Compiling crate-29 v1.2.0
+    Finished release [optimized] target(s) in 2.29s
+   Compiling crate-30 v1.3.0
+    Finished release [optimized] target(s) in 3.30s
+   Compiling crate-31 v1.4.0
+    Finished release [optimized] target(s) in 4.31s
+   Compiling crate-32 v1.5.0
+    Finished release [optimized] target(s) in 5.32s
+   Compiling crate-33 v1.6.0
+    Finished release [optimized] target(s) in 6.33s
+   Compiling crate-34 v1.7.0
+    Finished release [optimized] target(s) in 7.34s
+   Compiling crate-35 v1.8.0
+    Finished release [optimized] target(s) in 1.35s
+   Compiling crate-36 v1.0.0
+    Finished release [optimized] target(s) in 2.36s
+   Compiling crate-37 v1.1.0
+    Finished release [optimized] target(s) in 3.37s
+   Compiling crate-38 v1.2.0
+    Finished release [optimized] target(s) in 4.38s
+   Compiling crate-39 v1.3.0
+    Finished release [optimized] target(s) in 5.39s
+   Compiling crate-40 v1.4.0
+    Finished release [optimized] target(s) in 6.40s
+   Compiling crate-41 v1.5.0
+    Finished release [optimized] target(s) in 7.41s
+   Compiling crate-42 v1.6.0
+    Finished release [optimized] target(s) in 1.42s
+   Compiling crate-43 v1.7.0
+    Finished release [optimized] target(s) in 2.43s
+   Compiling crate-44 v1.8.0
+    Finished release [optimized] target(s) in 3.44s
+   Compiling crate-45 v1.0.0
+    Finished release [optimized] target(s) in 4.45s
+   Compiling crate-46 v1.1.0
+    Finished release [optimized] target(s) in 5.46s
+   Compiling crate-47 v1.2.0
+    Finished release [optimized] target(s) in 6.47s
+   Compiling crate-48 v1.3.0
+    Finished release [optimized] target(s) in 7.48s
+   Compiling crate-49 v1.4.0
+    Finished release [optimized] target(s) in 1.49s
+   Compiling crate-50 v1.5.0
+    Finished release [optimized] target(s) in 2.50s
+   Compiling crate-51 v1.6.0
+    Finished release [optimized] target(s) in 3.51s
+   Compiling crate-52 v1.7.0
+    Finished release [optimized] target(s) in 4.52s
+   Compiling crate-53 v1.8.0
+    Finished release [optimized] target(s) in 5.53s
+   Compiling crate-54 v1.0.0
+    Finished release [optimized] target(s) in 6.54s
+   Compiling crate-55 v1.1.0
+    Finished release [optimized] target(s) in 7.55s
+   Compiling crate-56 v1.2.0
+    Finished release [optimized] target(s) in 1.56s
+   Compiling crate-57 v1.3.0
+    Finished release [optimized] target(s) in 2.57s
+   Compiling crate-58 v1.4.0
+    Finished release [optimized] target(s) in 3.58s
+   Compiling crate-59 v1.5.0
+    Finished release [optimized] target(s) in 4.59s
+   Compiling crate-60 v1.6.0
+    Finished release [optimized] target(s) in 5.60s
+   Compiling crate-61 v1.7.0
+    Finished release [optimized] target(s) in 6.61s
+   Compiling crate-62 v1.8.0
+    Finished release [optimized] target(s) in 7.62s
+   Compiling crate-63 v1.0.0
+    Finished release [optimized] target(s) in 1.63s
+   Compiling crate-64 v1.1.0
+    Finished release [optimized] target(s) in 2.64s
+   Compiling crate-65 v1.2.0
+    Finished release [optimized] target(s) in 3.65s
+   Compiling crate-66 v1.3.0
+    Finished release [optimized] target(s) in 4.66s
+   Compiling crate-67 v1.4.0
+    Finished release [optimized] target(s) in 5.67s
+   Compiling crate-68 v1.5.0
+    Finished release [optimized] target(s) in 6.68s
+   Compiling crate-69 v1.6.0
+    Finished release [optimized] target(s) in 7.69s
+   Compiling crate-70 v1.7.0
+    Finished release [optimized] target(s) in 1.70s
+   Compiling crate-71 v1.8.0
+    Finished release [optimized] target(s) in 2.71s
+   Compiling crate-72 v1.0.0
+    Finished release [optimized] target(s) in 3.72s
+   Compiling crate-73 v1.1.0
+    Finished release [optimized] target(s) in 4.73s
+   Compiling crate-74 v1.2.0
+    Finished release [optimized] target(s) in 5.74s
+   Compiling crate-75 v1.3.0
+    Finished release [optimized] target(s) in 6.75s
+   Compiling crate-76 v1.4.0
+    Finished release [optimized] target(s) in 7.76s
+   Compiling crate-77 v1.5.0
+    Finished release [optimized] target(s) in 1.77s
+   Compiling crate-78 v1.6.0
+    Finished release [optimized] target(s) in 2.78s
+   Compiling crate-79 v1.7.0
+    Finished release [optimized] target(s) in 3.79s
+   Compiling crate-80 v1.8.0
+    Finished release [optimized] target(s) in 4.80s
+   Compiling crate-81 v1.0.0
+    Finished release [optimized] target(s) in 5.81s
+   Compiling crate-82 v1.1.0
+    Finished release [optimized] target(s) in 6.82s
+   Compiling crate-83 v1.2.0
+    Finished release [optimized] target(s) in 7.83s
+   Compiling crate-84 v1.3.0
+    Finished release [optimized] target(s) in 1.84s
+   Compiling crate-85 v1.4.0
+    Finished release [optimized] target(s) in 2.85s
+   Compiling crate-86 v1.5.0
+    Finished release [optimized] target(s) in 3.86s
+   Compiling crate-87 v1.6.0
+    Finished release [optimized] target(s) in 4.87s
+   Compiling crate-88 v1.7.0
+    Finished release [optimized] target(s) in 5.88s
+   Compiling crate-89 v1.8.0
+    Finished release [optimized] target(s) in 6.89s
+   Compiling crate-90 v1.0.0
+    Finished release [optimized] target(s) in 7.90s
+   Compiling crate-91 v1.1.0
+    Finished release [optimized] target(s) in 1.91s
+   Compiling crate-92 v1.2.0
+    Finished release [optimized] target(s) in 2.92s
+   Compiling crate-93 v1.3.0
+    Finished release [optimized] target(s) in 3.93s
+   Compiling crate-94 v1.4.0
+    Finished release [optimized] target(s) in 4.94s
+   Compiling crate-95 v1.5.0
+    Finished release [optimized] target(s) in 5.95s
+   Compiling crate-96 v1.6.0
+    Finished release [optimized] target(s) in 6.96s
+   Compiling crate-97 v1.7.0
+    Finished release [optimized] target(s) in 7.97s
+   Compiling crate-98 v1.8.0
+    Finished release [optimized] target(s) in 1.98s
+   Compiling crate-99 v1.0.0
+    Finished release [optimized] target(s) in 2.99s
+   Compiling crate-100 v1.1.0
+    Finished release [optimized] target(s) in 3.00s
+   Compiling crate-101 v1.2.0
+    Finished release [optimized] target(s) in 4.01s
+   Compiling crate-102 v1.3.0
+    Finished release [optimized] target(s) in 5.02s
+   Compiling crate-103 v1.4.0
+    Finished release [optimized] target(s) in 6.03s
+   Compiling crate-104 v1.5.0
+    Finished release [optimized] target(s) in 7.04s
+   Compiling crate-105 v1.6.0
+    Finished release [optimized] target(s) in 1.05s
+   Compiling crate-106 v1.7.0
+    Finished release [optimized] target(s) in 2.06s
+   Compiling crate-107 v1.8.0
+    Finished release [optimized] target(s) in 3.07s
+   Compiling crate-108 v1.0.0
+    Finished release [optimized] target(s) in 4.08s
+   Compiling crate-109 v1.1.0
+    Finished release [optimized] target(s) in 5.09s
+   Compiling crate-110 v1.2.0
+    Finished release [optimized] target(s) in 6.10s
+   Compiling crate-111 v1.3.0
+    Finished release [optimized] target(s) in 7.11s
+   Compiling crate-112 v1.4.0
+    Finished release [optimized] target(s) in 1.12s
+   Compiling crate-113 v1.5.0
+    Finished release [optimized] target(s) in 2.13s
+   Compiling crate-114 v1.6.0
+    Finished release [optimized] target(s) in 3.14s
+   Compiling crate-115 v1.7.0
+    Finished release [optimized] target(s) in 4.15s
+   Compiling crate-116 v1.8.0
+    Finished release [optimized] target(s) in 5.16s
+   Compiling crate-117 v1.0.0
+    Finished release [optimized] target(s) in 6.17s
+   Compiling crate-118 v1.1.0
+    Finished release [optimized] target(s) in 7.18s
+   Compiling crate-119 v1.2.0
+    Finished release [optimized] target(s) in 1.19s
+   Compiling crate-120 v1.3.0
+    Finished release [optimized] target(s) in 2.20s
+   Compiling crate-121 v1.4.0
+    Finished release [optimized] target(s) in 3.21s
+   Compiling crate-122 v1.5.0
+    Finished release [optimized] target(s) in 4.22s
+   Compiling crate-123 v1.6.0
+    Finished release [optimized] target(s) in 5.23s
+   Compiling crate-124 v1.7.0
+    Finished release [optimized] target(s) in 6.24s
+   Compiling crate-125 v1.8.0
+    Finished release [optimized] target(s) in 7.25s
+   Compiling crate-126 v1.0.0
+    Finished release [optimized] target(s) in 1.26s
+   Compiling crate-127 v1.1.0
+    Finished release [optimized] target(s) in 2.27s
+   Compiling crate-128 v1.2.0
+    Finished release [optimized] target(s) in 3.28s
+   Compiling crate-129 v1.3.0
+    Finished release [optimized] target(s) in 4.29s
+   Compiling crate-130 v1.4.0
+    Finished release [optimized] target(s) in 5.30s

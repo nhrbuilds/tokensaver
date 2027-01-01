@@ -1,0 +1,18 @@
+[
+  {
+    "tools": [],
+    "input": 4165,
+    "output": 373,
+    "reasoning": 3524,
+    "total": 8062,
+    "usd": 0,
+    "case": "migration",
+    "fixture": "81a1dc086de9143d7b5bdadd610d811528c8045acd051c6dfacfef493d146300",
+    "agent": "opencode",
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "effort": null,
+    "enabled": true,
+    "applied": true,
+    "passed": true
+  }
+]

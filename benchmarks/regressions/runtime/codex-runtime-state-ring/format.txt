@@ -1,0 +1,1 @@
+a,b|last,count|dropped separated by | without spaces

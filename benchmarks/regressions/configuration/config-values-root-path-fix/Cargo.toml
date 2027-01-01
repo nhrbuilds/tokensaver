@@ -1,0 +1,11 @@
+[package]
+name='atlas'
+version='1.0.0'
+
+[dependencies]
+worker-0 = '0.0.1'
+worker-1 = '0.1.1'
+[dependencies.queue]
+version = '3.7.6'
+[dev-dependencies.queue]
+version = '3.7.9'
